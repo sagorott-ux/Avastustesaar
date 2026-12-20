@@ -1,0 +1,395 @@
+{
+ "versioon": 1,
+ "allikas": "tools/saar/kuressaare/lugu/linn.py",
+ "otsused": [
+  "O-280",
+  "O-281"
+ ],
+ "klotsid": {
+  "puit": "PUIT",
+  "kivi": "KIVI",
+  "klaas": "KLAAS",
+  "katusekivi": "KATUSEKIVI"
+ },
+ "tookoda": [
+  {
+   "kes": "tonu",
+   "tekst": "Tere, sõber! Mina olen ehitaja Tõnu.",
+   "ekraan": "TERE, SÕBER! MINA OLEN EHITAJA TÕNU.",
+   "voti": "@tonu:Tere, sõber! Mina olen ehitaja Tõnu.",
+   "markus": "esimesel korral; Tõnu töökoja ees platsi serval"
+  },
+  {
+   "kes": "tonu",
+   "tekst": "Siin on retsept. Vaata, mitu klotsi on vaja.",
+   "ekraan": "SIIN ON RETSEPT. VAATA, MITU KLOTSI ON VAJA.",
+   "voti": "@tonu:Siin on retsept. Vaata, mitu klotsi on vaja.",
+   "markus": "retsept: klotsi pilt + arv (P → A)"
+  },
+  {
+   "kes": "tonu",
+   "tekst": "Loe klotsid kokku. Pane need kärusse.",
+   "ekraan": "LOE KLOTSID KOKKU. PANE NEED KÄRUSSE.",
+   "voti": "@tonu:Loe klotsid kokku. Pane need kärusse.",
+   "markus": "K: laps lohistab klotse, hääl loeb kaasa"
+  },
+  {
+   "kes": "tonu",
+   "tekst": "Mitu klotsi on kärus?",
+   "ekraan": "MITU KLOTSI ON KÄRUS?",
+   "voti": "@tonu:Mitu klotsi on kärus?",
+   "markus": "A: 3 valikut"
+  },
+  {
+   "kes": "tonu",
+   "tekst": "Täpselt! Nüüd on meil kõik olemas.",
+   "ekraan": "TÄPSELT! NÜÜD ON MEIL KÕIK OLEMAS.",
+   "voti": "@tonu:Täpselt! Nüüd on meil kõik olemas.",
+   "markus": ""
+  },
+  {
+   "kes": "tonu",
+   "tekst": "Loeme koos uuesti. Puuduta iga klotsi.",
+   "ekraan": "LOEME KOOS UUESTI. PUUDUTA IGA KLOTSI.",
+   "voti": "@tonu:Loeme koos uuesti. Puuduta iga klotsi.",
+   "markus": "vale vastus: klotsid helendavad ükshaaval"
+  },
+  {
+   "kes": "tonu",
+   "tekst": "Meil on klotse puudu. Tee veel üks palve, siis saad uusi klotse.",
+   "ekraan": "MEIL ON KLOTSE PUUDU. TEE VEEL ÜKS PALVE, SIIS SAAD UUSI KLOTSE.",
+   "voti": "@tonu:Meil on klotse puudu. Tee veel üks palve, siis saad uusi klotse.",
+   "markus": "kui klotse ei jätku"
+  },
+  {
+   "kes": "tonu",
+   "tekst": "Mitu klotsi on veel puudu?",
+   "ekraan": "MITU KLOTSI ON VEEL PUUDU?",
+   "voti": "@tonu:Mitu klotsi on veel puudu?",
+   "markus": "Klotsisaar 1 „Mitu veel?“: vaja − olemas"
+  },
+  {
+   "kes": "tonu",
+   "tekst": "Ehitame kummituse järgi. Pane klots täpselt kummituse peale.",
+   "ekraan": "EHITAME KUMMITUSE JÄRGI. PANE KLOTS TÄPSELT KUMMITUSE PEALE.",
+   "voti": "@tonu:Ehitame kummituse järgi. Pane klots täpselt kummituse peale.",
+   "markus": "Lohesaare mall"
+  },
+  {
+   "kes": "tonu",
+   "tekst": "Kõigepealt alus, siis seinad, siis katus.",
+   "ekraan": "KÕIGEPEALT ALUS, SIIS SEINAD, SIIS KATUS.",
+   "voti": "@tonu:Kõigepealt alus, siis seinad, siis katus.",
+   "markus": "järjestus: kihid"
+  },
+  {
+   "kes": "tonu",
+   "tekst": "Üks osa on valmis. Ülejäänu ehitame järgmisel korral.",
+   "ekraan": "ÜKS OSA ON VALMIS. ÜLEJÄÄNU EHITAME JÄRGMISEL KORRAL.",
+   "voti": "@tonu:Üks osa on valmis. Ülejäänu ehitame järgmisel korral.",
+   "markus": "O-280: keskendumine otsas, ehitis jääb alles"
+  },
+  {
+   "kes": "tonu",
+   "tekst": "Valmis! Vaata, mida sa ehitasid!",
+   "ekraan": "VALMIS! VAATA, MIDA SA EHITASID!",
+   "voti": "@tonu:Valmis! Vaata, mida sa ehitasid!",
+   "markus": "kaamera tiir ümber ehitise, konfetid"
+  },
+  {
+   "kes": "klotsu",
+   "tekst": "Linn kasvab! Sinu ehitatud.",
+   "ekraan": "LINN KASVAB! SINU EHITATUD.",
+   "voti": "Linn kasvab! Sinu ehitatud.",
+   "markus": "linna kaardile tuleb uus tähis"
+  }
+ ],
+ "ehitised": [
+  {
+   "id": "paadisild",
+   "nimi": "PAADISILD",
+   "koht": "vallikraavi kallas linnuse pargis",
+   "tanab": "august",
+   "retsept": {
+    "puit": {
+     "vaike": 6,
+     "suur": 12
+    },
+    "kivi": {
+     "vaike": 2,
+     "suur": 4
+    }
+   },
+   "kihid": [
+    "postid",
+    "laudis",
+    "piire"
+   ],
+   "avab": "paadisõit vallikraavis (vaba aeg)",
+   "read": [
+    {
+     "kes": "tonu",
+     "tekst": "Vallikraavil pole ühtegi paadisilda. Ehitame selle!",
+     "ekraan": "VALLIKRAAVIL POLE ÜHTEGI PAADISILDA. EHITAME SELLE!",
+     "voti": "@tonu:Vallikraavil pole ühtegi paadisilda. Ehitame selle!",
+     "markus": "kummituskuju kraavi kaldal"
+    },
+    {
+     "kes": "august",
+     "tekst": "Kui sild on valmis, toon oma paadi siia.",
+     "ekraan": "KUI SILD ON VALMIS, TOON OMA PAADI SIIA.",
+     "voti": "@august:Kui sild on valmis, toon oma paadi siia.",
+     "markus": ""
+    },
+    {
+     "kes": "august",
+     "tekst": "Aitäh! Nüüd saame vallikraavil paadiga sõita.",
+     "ekraan": "AITÄH! NÜÜD SAAME VALLIKRAAVIL PAADIGA SÕITA.",
+     "voti": "@august:Aitäh! Nüüd saame vallikraavil paadiga sõita.",
+     "markus": "paat sildub; nupp „SÕIDA PAADIGA“"
+    }
+   ]
+  },
+  {
+   "id": "manguvaljak",
+   "nimi": "MÄNGUVÄLJAK",
+   "koht": "park raekoja lähedal",
+   "tanab": "mari",
+   "retsept": {
+    "puit": {
+     "vaike": 4,
+     "suur": 10
+    },
+    "kivi": {
+     "vaike": 2,
+     "suur": 6
+    }
+   },
+   "kihid": [
+    "liivakast",
+    "kiik",
+    "liumägi"
+   ],
+   "avab": "kiiged ja liumägi, laste palved (järjekord)",
+   "read": [
+    {
+     "kes": "tonu",
+     "tekst": "Linna lapsed tahavad mänguväljakut. Ehitame kiige ja liumäe!",
+     "ekraan": "LINNA LAPSED TAHAVAD MÄNGUVÄLJAKUT. EHITAME KIIGE JA LIUMÄE!",
+     "voti": "@tonu:Linna lapsed tahavad mänguväljakut. Ehitame kiige ja liumäe!",
+     "markus": ""
+    },
+    {
+     "kes": "rasmus",
+     "tekst": "Kas seal on ka kiik? Ma tahan kiikuda!",
+     "ekraan": "KAS SEAL ON KA KIIK? MA TAHAN KIIKUDA!",
+     "voti": "@rasmus:Kas seal on ka kiik? Ma tahan kiikuda!",
+     "markus": ""
+    },
+    {
+     "kes": "mari",
+     "tekst": "Mina ka! Me saame kordamööda kiikuda.",
+     "ekraan": "MINA KA! ME SAAME KORDAMÖÖDA KIIKUDA.",
+     "voti": "@mari:Mina ka! Me saame kordamööda kiikuda.",
+     "markus": "järjekorra mõte enne tüli-palvet"
+    },
+    {
+     "kes": "mari",
+     "tekst": "Aitäh! See on kõige ilusam mänguväljak.",
+     "ekraan": "AITÄH! SEE ON KÕIGE ILUSAM MÄNGUVÄLJAK.",
+     "voti": "@mari:Aitäh! See on kõige ilusam mänguväljak.",
+     "markus": "lapsed jooksevad kiigele"
+    }
+   ]
+  },
+  {
+   "id": "raamatukapp",
+   "nimi": "RAAMATUKAPP",
+   "koht": "park (pink tamme all)",
+   "tanab": "leeni",
+   "retsept": {
+    "puit": {
+     "vaike": 3,
+     "suur": 8
+    },
+    "klaas": {
+     "vaike": 1,
+     "suur": 2
+    }
+   },
+   "kihid": [
+    "kapp",
+    "uks"
+   ],
+   "avab": "Leeni toob uued raamatud (lohe kasvab)",
+   "read": [
+    {
+     "kes": "tonu",
+     "tekst": "Leeni tahab pargi raamatukappi. Siis saab igaüks raamatut laenata.",
+     "ekraan": "LEENI TAHAB PARGI RAAMATUKAPPI. SIIS SAAB IGAÜKS RAAMATUT LAENATA.",
+     "voti": "@tonu:Leeni tahab pargi raamatukappi. Siis saab igaüks raamatut laenata.",
+     "markus": ""
+    },
+    {
+     "kes": "leeni",
+     "tekst": "Aitäh! Nüüd on raamatud alati pargis sinu jaoks olemas.",
+     "ekraan": "AITÄH! NÜÜD ON RAAMATUD ALATI PARGIS SINU JAOKS OLEMAS.",
+     "voti": "@leeni:Aitäh! Nüüd on raamatud alati pargis sinu jaoks olemas.",
+     "markus": "kapis 3 uut raamatut"
+    }
+   ]
+  },
+  {
+   "id": "laternad",
+   "nimi": "LATERNAD",
+   "koht": "pargi rada",
+   "tanab": "leopold",
+   "retsept": {
+    "klaas": {
+     "vaike": 3,
+     "suur": 6
+    },
+    "kivi": {
+     "vaike": 2,
+     "suur": 4
+    }
+   },
+   "kihid": [
+    "postid",
+    "laternad"
+   ],
+   "avab": "öine linn: laternarada pargis",
+   "read": [
+    {
+     "kes": "tonu",
+     "tekst": "Õhtul on pargis pime. Ehitame laternad!",
+     "ekraan": "ÕHTUL ON PARGIS PIME. EHITAME LATERNAD!",
+     "voti": "@tonu:Õhtul on pargis pime. Ehitame laternad!",
+     "markus": ""
+    },
+    {
+     "kes": "leopold",
+     "tekst": "Vaata, kui ilus! Nüüd on õhtul pargis valge.",
+     "ekraan": "VAATA, KUI ILUS! NÜÜD ON ÕHTUL PARGIS VALGE.",
+     "voti": "@leopold:Vaata, kui ilus! Nüüd on õhtul pargis valge.",
+     "markus": "laternad süttivad ükshaaval"
+    }
+   ]
+  },
+  {
+   "id": "tuuleveski",
+   "nimi": "TUULEVESKI",
+   "koht": "linna serv mere poole",
+   "tanab": "muhv",
+   "retsept": {
+    "puit": {
+     "vaike": 8,
+     "suur": 16
+    },
+    "kivi": {
+     "vaike": 4,
+     "suur": 8
+    },
+    "katusekivi": {
+     "vaike": 2,
+     "suur": 4
+    }
+   },
+   "kihid": [
+    "alus",
+    "keha",
+    "katus",
+    "tiivad"
+   ],
+   "avab": "jahu Muhvile, uued saiapalved",
+   "read": [
+    {
+     "kes": "tonu",
+     "tekst": "Muhvil on jahu otsas. Tuuleveski jahvatab viljast jahu.",
+     "ekraan": "MUHVIL ON JAHU OTSAS. TUULEVESKI JAHVATAB VILJAST JAHU.",
+     "voti": "@tonu:Muhvil on jahu otsas. Tuuleveski jahvatab viljast jahu.",
+     "markus": ""
+    },
+    {
+     "kes": "muhv",
+     "tekst": "Kui veski on valmis, saan jälle küpsetada.",
+     "ekraan": "KUI VESKI ON VALMIS, SAAN JÄLLE KÜPSETADA.",
+     "voti": "@muhv:Kui veski on valmis, saan jälle küpsetada.",
+     "markus": ""
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Pööra tiivad tuule poole. Vaata tuulelippu!",
+     "ekraan": "PÖÖRA TIIVAD TUULE POOLE. VAATA TUULELIPPU!",
+     "voti": "Pööra tiivad tuule poole. Vaata tuulelippu!",
+     "markus": "tuulelipp näitab suunda; laps pöörab"
+    },
+    {
+     "kes": "muhv",
+     "tekst": "Tiivad käivad! Nüüd on mul jahu. Aitäh!",
+     "ekraan": "TIIVAD KÄIVAD! NÜÜD ON MUL JAHU. AITÄH!",
+     "voti": "@muhv:Tiivad käivad! Nüüd on mul jahu. Aitäh!",
+     "markus": "jahukotid veskist pagari juurde"
+    }
+   ]
+  },
+  {
+   "id": "lohetorn",
+   "nimi": "LOHE TORN",
+   "koht": "kodu hoov (roheline maja)",
+   "tanab": "klotsu",
+   "retsept": {
+    "kivi": {
+     "vaike": 8,
+     "suur": 16
+    },
+    "puit": {
+     "vaike": 4,
+     "suur": 8
+    },
+    "katusekivi": {
+     "vaike": 4,
+     "suur": 8
+    }
+   },
+   "kihid": [
+    "alus",
+    "sein",
+    "sein",
+    "katus"
+   ],
+   "avab": "lohe magamiskoht ja stardiplats (lohe järk 3)",
+   "read": [
+    {
+     "kes": "tonu",
+     "tekst": "Lohe kasvab suureks. Ta vajab oma torni!",
+     "ekraan": "LOHE KASVAB SUUREKS. TA VAJAB OMA TORNI!",
+     "voti": "@tonu:Lohe kasvab suureks. Ta vajab oma torni!",
+     "markus": "kui lohel on 3 raamatut"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Lohe vaatab torni ja lehvitab tiibu.",
+     "ekraan": "LOHE VAATAB TORNI JA LEHVITAB TIIBU.",
+     "voti": "Lohe vaatab torni ja lehvitab tiibu.",
+     "markus": ""
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Lohel on nüüd oma torn. Siit saab ta lendu tõusta!",
+     "ekraan": "LOHEL ON NÜÜD OMA TORN. SIIT SAAB TA LENDU TÕUSTA!",
+     "voti": "Lohel on nüüd oma torn. Siit saab ta lendu tõusta!",
+     "markus": "lohe ronib torni, lend avaneb"
+    }
+   ]
+  }
+ ],
+ "jarjekord": [
+  "paadisild",
+  "manguvaljak",
+  "raamatukapp",
+  "laternad",
+  "tuuleveski",
+  "lohetorn"
+ ]
+}

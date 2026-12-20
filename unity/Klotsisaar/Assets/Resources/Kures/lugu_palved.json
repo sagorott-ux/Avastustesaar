@@ -1,0 +1,688 @@
+{
+ "versioon": 1,
+ "allikas": "tools/saar/kuressaare/lugu/palved.py",
+ "otsused": [
+  "O-279",
+  "O-280",
+  "O-281"
+ ],
+ "kes": {
+  "klotsu": {
+   "nimi": "Klotsu / jutustaja",
+   "loom": "",
+   "kola": "pro"
+  },
+  "beriti": {
+   "nimi": "Beriti",
+   "loom": "koll",
+   "kola": "vc:0jI3hF2ldLU1uhU9Y7QM"
+  },
+  "kilpkonn": {
+   "nimi": "Vana Kilpkonn",
+   "loom": "kilpkonn, rändkaupmees (välimus O-223)",
+   "kola": "rb:-4:0.9"
+  },
+  "leeni": {
+   "nimi": "Raamatukoguhoidja Leeni",
+   "loom": "kaelkirjak",
+   "kola": "sts:cMmt8maXzU1yT7g2n5Ax"
+  },
+  "tuuli": {
+   "nimi": "Postiljon Tuuli",
+   "loom": "jänes",
+   "kola": "sts:KrSbNq604oyZQNbaO9ec"
+  },
+  "muhv": {
+   "nimi": "Pagar Muhv",
+   "loom": "karu",
+   "kola": "sts:vmIBEHhIGEszKt2mvl2U"
+  },
+  "leopold": {
+   "nimi": "Linnapea Leopold",
+   "loom": "kapibaara",
+   "kola": "rb:-1:0.95:f"
+  },
+  "tonu": {
+   "nimi": "Ehitaja Tõnu",
+   "loom": "kobras",
+   "kola": "sts:AfoZNvlfvbxsyMtUmRPq"
+  },
+  "august": {
+   "nimi": "Kalur August",
+   "loom": "kormoran",
+   "kola": "rb:-2:0.95:f"
+  },
+  "rasmus": {
+   "nimi": "Rasmus",
+   "loom": "kutsikas (laps)",
+   "kola": "rb:5:1.03"
+  },
+  "mari": {
+   "nimi": "Mari",
+   "loom": "kassipoeg (laps)",
+   "kola": "rb:7:1.04"
+  },
+  "hoiu": {
+   "nimi": "Kaupmees Hoiu (Vaekoda)",
+   "loom": "hamster",
+   "kola": "sts:1hctvc7eQnyaD5rZv9dL"
+  },
+  "ken": {
+   "nimi": "Kellalööja Ken",
+   "loom": "tiiger",
+   "kola": "rb:-3:0.97:f"
+  },
+  "kustav": {
+   "nimi": "Linnuse valvur Kustav",
+   "loom": "bernhardiini koer",
+   "kola": "sts:Y7Wws77mHwU1uyIE763o"
+  },
+  "salme": {
+   "nimi": "Vanaema Salme (pargis)",
+   "loom": "küülik",
+   "kola": "rb:1:0.93:f"
+  }
+ },
+ "palved": [
+  {
+   "id": "kaal",
+   "kes": "hoiu",
+   "ala": "math",
+   "tahvel": "VAEKOJA KAAL",
+   "kuula": {
+    "kes": "hoiu",
+    "tekst": "Aita mul kaal tasakaalu panna!",
+    "ekraan": "AITA MUL KAAL TASAKAALU PANNA!",
+    "voti": "@hoiu:Aita mul kaal tasakaalu panna!"
+   },
+   "pikkus": [
+    2,
+    6,
+    "kaalumine"
+   ],
+   "oskus": "rohkem/vähem/võrdne: vaekausid; raskemad pooled alla (K: kotid kaussides → A: märk)",
+   "andmed": {
+    "kotid": [
+     "vili",
+     "sool",
+     "kartul",
+     "õunad"
+    ],
+    "kaalud": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "tasu": {
+    "mundid": 1,
+    "klotsid": {
+     "kivi": 2
+    }
+   },
+   "read": [
+    {
+     "kes": "hoiu",
+     "tekst": "Tere! Siin Vaekojas kaalume kaupa.",
+     "ekraan": "TERE! SIIN VAEKOJAS KAALUME KAUPA.",
+     "voti": "@hoiu:Tere! Siin Vaekojas kaalume kaupa.",
+     "markus": "Hoiu Vaekoja ukse ees, vana kaal"
+    },
+    {
+     "kes": "hoiu",
+     "tekst": "Vanasti pidi iga kott enne müüki siia kaalule tulema.",
+     "ekraan": "VANASTI PIDI IGA KOTT ENNE MÜÜKI SIIA KAALULE TULEMA.",
+     "voti": "@hoiu:Vanasti pidi iga kott enne müüki siia kaalule tulema.",
+     "markus": "Avastuste raamatusse: Vaekoda"
+    },
+    {
+     "kes": "hoiu",
+     "tekst": "Kumb kott on raskem?",
+     "ekraan": "KUMB KOTT ON RASKEM?",
+     "voti": "@hoiu:Kumb kott on raskem?",
+     "markus": "kaks kotti kaussides, raskem kauss vajub alla"
+    },
+    {
+     "kes": "hoiu",
+     "tekst": "Raskem kauss vajub alla. Vaata, kumb pool on all.",
+     "ekraan": "RASKEM KAUSS VAJUB ALLA. VAATA, KUMB POOL ON ALL.",
+     "voti": "@hoiu:Raskem kauss vajub alla. Vaata, kumb pool on all.",
+     "markus": "vale vastus: kauss kõigub aeglaselt"
+    },
+    {
+     "kes": "hoiu",
+     "tekst": "Pane kaal tasakaalu. Lisa kotte, kuni kausid on ühe kõrgusel.",
+     "ekraan": "PANE KAAL TASAKAALU. LISA KOTTE, KUNI KAUSID ON ÜHE KÕRGUSEL.",
+     "voti": "@hoiu:Pane kaal tasakaalu. Lisa kotte, kuni kausid on ühe kõrgusel.",
+     "markus": "raskem tase: võrdseks"
+    },
+    {
+     "kes": "hoiu",
+     "tekst": "Tasakaalus! Mõlemal pool on sama palju.",
+     "ekraan": "TASAKAALUS! MÕLEMAL POOL ON SAMA PALJU.",
+     "voti": "@hoiu:Tasakaalus! Mõlemal pool on sama palju.",
+     "markus": ""
+    },
+    {
+     "kes": "hoiu",
+     "tekst": "Aitäh! Nüüd tean, et keegi ei saa petta.",
+     "ekraan": "AITÄH! NÜÜD TEAN, ET KEEGI EI SAA PETTA.",
+     "voti": "@hoiu:Aitäh! Nüüd tean, et keegi ei saa petta.",
+     "markus": "palve ✓"
+    }
+   ]
+  },
+  {
+   "id": "tornikell",
+   "kes": "ken",
+   "ala": "math",
+   "tahvel": "TORNIKELL",
+   "kuula": {
+    "kes": "ken",
+    "tekst": "Raekoja kell käib valesti!",
+    "ekraan": "RAEKOJA KELL KÄIB VALESTI!",
+    "voti": "@ken:Raekoja kell käib valesti!"
+   },
+   "pikkus": [
+    1,
+    4,
+    "kell"
+   ],
+   "oskus": "kellaaeg: täistunnid → pooltunnid; osuti keeramine (O-208 õppeleht)",
+   "andmed": {
+    "ajad": [
+     "kell üks",
+     "kell kolm",
+     "kell kuus",
+     "kell üheksa",
+     "pool neli"
+    ]
+   },
+   "tasu": {
+    "mundid": 1,
+    "klotsid": {
+     "katusekivi": 2
+    }
+   },
+   "read": [
+    {
+     "kes": "ken",
+     "tekst": "Tere! Mina olen kellalööja Ken. Mina löön raekoja kella.",
+     "ekraan": "TERE! MINA OLEN KELLALÖÖJA KEN. MINA LÖÖN RAEKOJA KELLA.",
+     "voti": "@ken:Tere! Mina olen kellalööja Ken. Mina löön raekoja kella.",
+     "markus": "Ken raekoja tornijalal, haamer"
+    },
+    {
+     "kes": "ken",
+     "tekst": "Oi häda, kell käib valesti! Kohe peab kell lööma.",
+     "ekraan": "OI HÄDA, KELL KÄIB VALESTI! KOHE PEAB KELL LÖÖMA.",
+     "voti": "@ken:Oi häda, kell käib valesti! Kohe peab kell lööma.",
+     "markus": "tornikell suureks"
+    },
+    {
+     "kes": "ken",
+     "tekst": "Vaata, siin on hammasrattad. Üks ratas keerab teist.",
+     "ekraan": "VAATA, SIIN ON HAMMASRATTAD. ÜKS RATAS KEERAB TEIST.",
+     "voti": "@ken:Vaata, siin on hammasrattad. Üks ratas keerab teist.",
+     "markus": "kella sisemus (Avastuste raamat)"
+    },
+    {
+     "kes": "ken",
+     "tekst": "Keera osutit. Pane kell õigeks.",
+     "ekraan": "KEERA OSUTIT. PANE KELL ÕIGEKS.",
+     "voti": "@ken:Keera osutit. Pane kell õigeks.",
+     "markus": "laps keerab sõrmega; aeg kõlab"
+    },
+    {
+     "kes": "ken",
+     "tekst": "Lühike osuti näitab tunde, pikk osuti minuteid.",
+     "ekraan": "LÜHIKE OSUTI NÄITAB TUNDE, PIKK OSUTI MINUTEID.",
+     "voti": "@ken:Lühike osuti näitab tunde, pikk osuti minuteid.",
+     "markus": "vihje vale vastuse järel"
+    },
+    {
+     "kes": "ken",
+     "tekst": "Õige aeg! Nüüd võib kell lüüa.",
+     "ekraan": "ÕIGE AEG! NÜÜD VÕIB KELL LÜÜA.",
+     "voti": "@ken:Õige aeg! Nüüd võib kell lüüa.",
+     "markus": "BIMM-BOMM üle linna, tuvid lendavad"
+    },
+    {
+     "kes": "ken",
+     "tekst": "Aitäh, abiline! Kogu linn teab jälle, mis kell on.",
+     "ekraan": "AITÄH, ABILINE! KOGU LINN TEAB JÄLLE, MIS KELL ON.",
+     "voti": "@ken:Aitäh, abiline! Kogu linn teab jälle, mis kell on.",
+     "markus": "palve ✓"
+    }
+   ]
+  },
+  {
+   "id": "turg_myyk",
+   "kes": "kilpkonn",
+   "ala": "math",
+   "tahvel": "KILPKONNA LETT",
+   "kuula": {
+    "kes": "kilpkonn",
+    "tekst": "Aita mul turul müüa!",
+    "ekraan": "AITA MUL TURUL MÜÜA!",
+    "voti": "@kilpkonn:Aita mul turul müüa!"
+   },
+   "pikkus": [
+    2,
+    5,
+    "ostja"
+   ],
+   "oskus": "raha: hind, maksmine, tagasiandmine (R1–R3, O-209/O-211); CPA mündid käes → pilt → number",
+   "andmed": {
+    "kaubad": [
+     [
+      "õun",
+      1
+     ],
+     [
+      "kala",
+      2
+     ],
+     [
+      "sai",
+      2
+     ],
+     [
+      "lill",
+      3
+     ]
+    ]
+   },
+   "tasu": {
+    "mundid": 2,
+    "klotsid": {
+     "klaas": 1
+    }
+   },
+   "read": [
+    {
+     "kes": "kilpkonn",
+     "tekst": "Täna oled sina minu leti taga, noor kaupmees.",
+     "ekraan": "TÄNA OLED SINA MINU LETI TAGA, NOOR KAUPMEES.",
+     "voti": "@kilpkonn:Täna oled sina minu leti taga, noor kaupmees.",
+     "markus": "laps leti taga, ostjad tulevad"
+    },
+    {
+     "kes": "kilpkonn",
+     "tekst": "Ostja tahab osta. Vaata hinda.",
+     "ekraan": "OSTJA TAHAB OSTA. VAATA HINDA.",
+     "voti": "@kilpkonn:Ostja tahab osta. Vaata hinda.",
+     "markus": "hinnasilt pildi ja mündiga"
+    },
+    {
+     "kes": "kilpkonn",
+     "tekst": "Ostja andis rohkem münte. Kui palju anname tagasi?",
+     "ekraan": "OSTJA ANDIS ROHKEM MÜNTE. KUI PALJU ANNAME TAGASI?",
+     "voti": "@kilpkonn:Ostja andis rohkem münte. Kui palju anname tagasi?",
+     "markus": "tagasiandmine (raskem tase)"
+    },
+    {
+     "kes": "kilpkonn",
+     "tekst": "Loeme mündid koos üle. Üks münt korraga.",
+     "ekraan": "LOEME MÜNDID KOOS ÜLE. ÜKS MÜNT KORRAGA.",
+     "voti": "@kilpkonn:Loeme mündid koos üle. Üks münt korraga.",
+     "markus": "vale vastus: mündid helendavad"
+    },
+    {
+     "kes": "kilpkonn",
+     "tekst": "Õige! Ostja on rõõmus.",
+     "ekraan": "ÕIGE! OSTJA ON RÕÕMUS.",
+     "voti": "@kilpkonn:Õige! Ostja on rõõmus.",
+     "markus": ""
+    },
+    {
+     "kes": "kilpkonn",
+     "tekst": "Sa lugesid nagu tõeline kaupmees!",
+     "ekraan": "SA LUGESID NAGU TÕELINE KAUPMEES!",
+     "voti": "@kilpkonn:Sa lugesid nagu tõeline kaupmees!",
+     "markus": "palve ✓"
+    }
+   ]
+  },
+  {
+   "id": "peidetud_tahed",
+   "kes": "kustav",
+   "ala": "read",
+   "tahvel": "LINNUSE TÄHED",
+   "kuula": {
+    "kes": "kustav",
+    "tekst": "Keegi peitis tähed ära!",
+    "ekraan": "KEEGI PEITIS TÄHED ÄRA!",
+    "voti": "@kustav:Keegi peitis tähed ära!"
+   },
+   "pikkus": [
+    3,
+    8,
+    "täht"
+   ],
+   "oskus": "tähed tähestiku järjekorras; leitud tähtedest sõna (häälik haaval)",
+   "andmed": {
+    "sonad": [
+     "LOSS",
+     "MÜÜR",
+     "TORN",
+     "VALL"
+    ]
+   },
+   "tasu": {
+    "mundid": 1,
+    "klotsid": {
+     "kivi": 2
+    }
+   },
+   "read": [
+    {
+     "kes": "kustav",
+     "tekst": "Tere! Mina valvan linnust.",
+     "ekraan": "TERE! MINA VALVAN LINNUST.",
+     "voti": "@kustav:Tere! Mina valvan linnust.",
+     "markus": "Kustav linnuse värava juures"
+    },
+    {
+     "kes": "kustav",
+     "tekst": "Vallikraavi äärde on peidetud kuldsed tähed.",
+     "ekraan": "VALLIKRAAVI ÄÄRDE ON PEIDETUD KULDSED TÄHED.",
+     "voti": "@kustav:Vallikraavi äärde on peidetud kuldsed tähed.",
+     "markus": "tähed helgivad rohu sees"
+    },
+    {
+     "kes": "kustav",
+     "tekst": "Korja tähed tähestiku järjekorras.",
+     "ekraan": "KORJA TÄHED TÄHESTIKU JÄRJEKORRAS.",
+     "voti": "@kustav:Korja tähed tähestiku järjekorras.",
+     "markus": "järgmine täht vilgub tahvlil"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "See täht tuleb hiljem. Otsi enne teist.",
+     "ekraan": "SEE TÄHT TULEB HILJEM. OTSI ENNE TEIST.",
+     "voti": "See täht tuleb hiljem. Otsi enne teist.",
+     "markus": "vale täht: sõbralik vihje"
+    },
+    {
+     "kes": "kustav",
+     "tekst": "Kõik tähed on koos! Mis sõna neist tuleb?",
+     "ekraan": "KÕIK TÄHED ON KOOS! MIS SÕNA NEIST TULEB?",
+     "voti": "@kustav:Kõik tähed on koos! Mis sõna neist tuleb?",
+     "markus": "tähed lendavad ritta"
+    },
+    {
+     "kes": "kustav",
+     "tekst": "Loe sõna häälik haaval.",
+     "ekraan": "LOE SÕNA HÄÄLIK HAAVAL.",
+     "voti": "@kustav:Loe sõna häälik haaval.",
+     "markus": "lugemisülesanne"
+    },
+    {
+     "kes": "kustav",
+     "tekst": "Õige! Sa oled tubli linnuse abiline.",
+     "ekraan": "ÕIGE! SA OLED TUBLI LINNUSE ABILINE.",
+     "voti": "@kustav:Õige! Sa oled tubli linnuse abiline.",
+     "markus": "palve ✓"
+    }
+   ]
+  },
+  {
+   "id": "kiik",
+   "kes": "mari",
+   "ala": "tunded",
+   "tahvel": "TÜLI KIIGE PÄRAST",
+   "kuula": {
+    "kes": "mari",
+    "tekst": "Aita meid, me tülitseme!",
+    "ekraan": "AITA MEID, ME TÜLITSEME!",
+    "voti": "@mari:Aita meid, me tülitseme!"
+   },
+   "pikkus": [
+    1,
+    2,
+    "tüli"
+   ],
+   "oskus": "tunde nimetamine, rahunemine (3 hingetõmmet), järjekord ja koos tegemine (põhilugu)",
+   "andmed": {
+    "lahendused": [
+     "kordamööda",
+     "koos",
+     "liivakast vahepeal"
+    ]
+   },
+   "tasu": {
+    "mundid": 1,
+    "klotsid": {
+     "puit": 2
+    }
+   },
+   "read": [
+    {
+     "kes": "rasmus",
+     "tekst": "See on minu kiik! Mina olin esimene!",
+     "ekraan": "SEE ON MINU KIIK! MINA OLIN ESIMENE!",
+     "voti": "@rasmus:See on minu kiik! Mina olin esimene!",
+     "markus": "mänguväljakul (kui ehitatud), muidu pargis"
+    },
+    {
+     "kes": "mari",
+     "tekst": "Ei ole! Mina tahan ka kiikuda!",
+     "ekraan": "EI OLE! MINA TAHAN KA KIIKUDA!",
+     "voti": "@mari:Ei ole! Mina tahan ka kiikuda!",
+     "markus": ""
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Mõlemad on pahased. Hingame enne koos.",
+     "ekraan": "MÕLEMAD ON PAHASED. HINGAME ENNE KOOS.",
+     "voti": "Mõlemad on pahased. Hingame enne koos.",
+     "markus": "Stopp-tuli PUNANE, hingamisring"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Hinga sisse.",
+     "ekraan": "HINGA SISSE.",
+     "voti": "Hinga sisse.",
+     "markus": ""
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Hinga välja.",
+     "ekraan": "HINGA VÄLJA.",
+     "voti": "Hinga välja.",
+     "markus": ""
+    },
+    {
+     "kes": "rasmus",
+     "tekst": "Ma kartsin, et ma ei saa üldse kiikuda.",
+     "ekraan": "MA KARTSIN, ET MA EI SAA ÜLDSE KIIKUDA.",
+     "voti": "@rasmus:Ma kartsin, et ma ei saa üldse kiikuda.",
+     "markus": "Stopp-tuli KOLLANE"
+    },
+    {
+     "kes": "mari",
+     "tekst": "Mina ka.",
+     "ekraan": "MINA KA.",
+     "voti": "@mari:Mina ka.",
+     "markus": ""
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Mida saaks teha? Vali, mis aitab.",
+     "ekraan": "MIDA SAAKS TEHA? VALI, MIS AITAB.",
+     "voti": "Mida saaks teha? Vali, mis aitab.",
+     "markus": "valik: kordamööda / koos / liivakast vahepeal"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Proovime. Vaata, kas mõlemad on rahul.",
+     "ekraan": "PROOVIME. VAATA, KAS MÕLEMAD ON RAHUL.",
+     "voti": "Proovime. Vaata, kas mõlemad on rahul.",
+     "markus": "kui valik ei sobi, proovitakse teist teed"
+    },
+    {
+     "kes": "mari",
+     "tekst": "Kordamööda on hea! Sina kiigud, siis mina.",
+     "ekraan": "KORDAMÖÖDA ON HEA! SINA KIIGUD, SIIS MINA.",
+     "voti": "@mari:Kordamööda on hea! Sina kiigud, siis mina.",
+     "markus": "Stopp-tuli ROHELINE"
+    },
+    {
+     "kes": "rasmus",
+     "tekst": "Aitäh, et aitasid meil leppida.",
+     "ekraan": "AITÄH, ET AITASID MEIL LEPPIDA.",
+     "voti": "@rasmus:Aitäh, et aitasid meil leppida.",
+     "markus": "palve ✓"
+    }
+   ]
+  },
+  {
+   "id": "oravad",
+   "kes": "salme",
+   "ala": "world",
+   "tahvel": "PARGI ORAVAD",
+   "kuula": {
+    "kes": "salme",
+    "tekst": "Kas aitad oravaid loendada?",
+    "ekraan": "KAS AITAD ORAVAID LOENDADA?",
+    "voti": "@salme:Kas aitad oravaid loendada?"
+   },
+   "pikkus": [
+    2,
+    6,
+    "orav"
+   ],
+   "oskus": "loendamine, aastaajad (päris kalender), loodus: mida orav sööb, kuhu peidab",
+   "andmed": {
+    "aastaajad": [
+     "kevad",
+     "suvi",
+     "sügis",
+     "talv"
+    ]
+   },
+   "tasu": {
+    "mundid": 1,
+    "klotsid": {
+     "puit": 2
+    }
+   },
+   "read": [
+    {
+     "kes": "salme",
+     "tekst": "Tere, kullake! Mina toidan pargis oravaid.",
+     "ekraan": "TERE, KULLAKE! MINA TOIDAN PARGIS ORAVAID.",
+     "voti": "@salme:Tere, kullake! Mina toidan pargis oravaid.",
+     "markus": "Salme pingil, pähklikott"
+    },
+    {
+     "kes": "salme",
+     "tekst": "Mitu oravat sa puu otsas näed?",
+     "ekraan": "MITU ORAVAT SA PUU OTSAS NÄED?",
+     "voti": "@salme:Mitu oravat sa puu otsas näed?",
+     "markus": "oravad hüppavad oksal"
+    },
+    {
+     "kes": "salme",
+     "tekst": "Oravad hüppavad ringi. Loeme aeglaselt, ühe kaupa.",
+     "ekraan": "ORAVAD HÜPPAVAD RINGI. LOEME AEGLASELT, ÜHE KAUPA.",
+     "voti": "@salme:Oravad hüppavad ringi. Loeme aeglaselt, ühe kaupa.",
+     "markus": "vale vastus: oravad jäävad seisma"
+    },
+    {
+     "kes": "salme",
+     "tekst": "Sügisel peidab orav pähkleid maa sisse, et talvel süüa.",
+     "ekraan": "SÜGISEL PEIDAB ORAV PÄHKLEID MAA SISSE, ET TALVEL SÜÜA.",
+     "voti": "@salme:Sügisel peidab orav pähkleid maa sisse, et talvel süüa.",
+     "markus": "aastaaja järgi vahetuv lause"
+    },
+    {
+     "kes": "salme",
+     "tekst": "Mis aastaaeg praegu on? Vaata puid.",
+     "ekraan": "MIS AASTAAEG PRAEGU ON? VAATA PUID.",
+     "voti": "@salme:Mis aastaaeg praegu on? Vaata puid.",
+     "markus": "puud päris kalendri järgi"
+    },
+    {
+     "kes": "salme",
+     "tekst": "Aitäh, kullake! Oravad on rõõmsad.",
+     "ekraan": "AITÄH, KULLAKE! ORAVAD ON RÕÕMSAD.",
+     "voti": "@salme:Aitäh, kullake! Oravad on rõõmsad.",
+     "markus": "palve ✓"
+    }
+   ]
+  },
+  {
+   "id": "katus",
+   "kes": "tonu",
+   "ala": "logic",
+   "tahvel": "KATUSEKIVID",
+   "kuula": {
+    "kes": "tonu",
+    "tekst": "Aita mul katust laduda!",
+    "ekraan": "AITA MUL KATUST LADUDA!",
+    "voti": "@tonu:Aita mul katust laduda!"
+   },
+   "pikkus": [
+    4,
+    10,
+    "kivi"
+   ],
+   "oskus": "muster ja järjestus: punane, punane, hall… mis tuleb järgmiseks",
+   "andmed": {
+    "mustrid": [
+     "AB",
+     "AAB",
+     "ABC",
+     "AABB"
+    ]
+   },
+   "tasu": {
+    "mundid": 1,
+    "klotsid": {
+     "katusekivi": 3
+    }
+   },
+   "read": [
+    {
+     "kes": "tonu",
+     "tekst": "Vaekoja katusel on auk. Laome uued kivid.",
+     "ekraan": "VAEKOJA KATUSEL ON AUK. LAOME UUED KIVID.",
+     "voti": "@tonu:Vaekoja katusel on auk. Laome uued kivid.",
+     "markus": "katus muster, auk"
+    },
+    {
+     "kes": "tonu",
+     "tekst": "Vaata mustrit. Mis kivi tuleb järgmiseks?",
+     "ekraan": "VAATA MUSTRIT. MIS KIVI TULEB JÄRGMISEKS?",
+     "voti": "@tonu:Vaata mustrit. Mis kivi tuleb järgmiseks?",
+     "markus": "mustri ülesanne"
+    },
+    {
+     "kes": "tonu",
+     "tekst": "Vaata veel kord algusest. Mis kordub?",
+     "ekraan": "VAATA VEEL KORD ALGUSEST. MIS KORDUB?",
+     "voti": "@tonu:Vaata veel kord algusest. Mis kordub?",
+     "markus": "vale vastus: muster vilgub kordusena"
+    },
+    {
+     "kes": "tonu",
+     "tekst": "Täpselt! Muster on jälle terve.",
+     "ekraan": "TÄPSELT! MUSTER ON JÄLLE TERVE.",
+     "voti": "@tonu:Täpselt! Muster on jälle terve.",
+     "markus": ""
+    },
+    {
+     "kes": "tonu",
+     "tekst": "Katus on valmis. Nüüd sajab vihma ainult katusele!",
+     "ekraan": "KATUS ON VALMIS. NÜÜD SAJAB VIHMA AINULT KATUSELE!",
+     "voti": "@tonu:Katus on valmis. Nüüd sajab vihma ainult katusele!",
+     "markus": "vihm, tilgad katusel; palve ✓"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,859 @@
+{
+ "versioon": 1,
+ "allikas": "Claude 05.12 (O-308): tähtpäevad, Oti 11. soov; hääled Voice/index_puhad",
+ "puhad": [
+  {
+   "id": "joulud",
+   "nimi": "JÕULUD",
+   "kleebis": "🎄",
+   "alg": "12-01",
+   "lopp": "01-06",
+   "peatykid": [
+    {
+     "uudis": {
+      "e": "🎄",
+      "pealkiri": "PLATSIL ON JÕULUKUUSK",
+      "lause": "Raekoja platsile toodi suur jõulukuusk. Aga kuusel pole veel ühtegi ehet!"
+     },
+     "sammud": [
+      {
+       "t": "mine",
+       "kuhu": "kuusk",
+       "ekraan": "MINE JÕULUKUUSE JUURDE",
+       "haal": "Mine jõulukuuse juurde. See on raekoja platsil."
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Vaata, kui suur kuusk! Aga ehted on veel karbis."
+       ]
+      },
+      {
+       "t": "puuduta",
+       "e": "🔴",
+       "r": [
+        "Puuduta iga ehet. Lohepoeg viib need kuusele."
+       ],
+       "mitu": "Mitu ehet sa leidsid?",
+       "min": 4,
+       "max": 7
+      },
+      {
+       "t": "pane",
+       "k": "kuusk"
+      },
+      {
+       "t": "konfetid"
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Nüüd on kuusk ehitud!",
+        "Kuusel on ka tuled. Kui läheb pimedaks, siis need säravad."
+       ]
+      }
+     ]
+    },
+    {
+     "uudis": {
+      "e": "🍪",
+      "pealkiri": "PIPARKOOK PANI PLEHKU",
+      "lause": "Pagar Muhv küpsetas piparkooke. Üks piparkoogimees hüppas plaadilt maha ja jooksis linna!"
+     },
+     "sammud": [
+      {
+       "t": "kohtu",
+       "kes": "muhv",
+       "r": [
+        "@muhv:Oi-oi! Mu piparkoogimees jooksis ära.",
+        "@muhv:Ta on väike ja kiire. Palun leia ta üles!"
+       ],
+       "ekraan": "MINE PAGARI JUURDE",
+       "haal": "Mine pagar Muhvi juurde."
+      },
+      {
+       "t": "olend",
+       "id": "pipar",
+       "kus": "peidus",
+       "tuju": 1
+      },
+      {
+       "t": "otsi",
+       "ekraan": "OTSI PIPARKOOGIMEEST",
+       "haal": "Lohepoeg nuusutab. Piparkook lõhnab nii hästi!"
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@pipar:Hihii! Püüa mind kinni, kui suudad!"
+       ]
+      },
+      {
+       "t": "jookse"
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Ta jooksis jälle ära. Otsime edasi!"
+       ]
+      },
+      {
+       "t": "olend",
+       "id": "pipar",
+       "kus": "peidus",
+       "tuju": 1
+      },
+      {
+       "t": "otsi",
+       "ekraan": "OTSI PIPARKOOGIMEEST",
+       "haal": "Lohepoeg nuusutab. Piparkook lõhnab nii hästi!"
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@pipar:Sa leidsid mu jälle!",
+        "@pipar:Ma ei taha karpi minna. Ma tahan jõule näha!"
+       ]
+      },
+      {
+       "t": "vali",
+       "leht": "KUHU MINNA?",
+       "r": "Kuhu me piparkoogimehe viime?",
+       "v": [
+        "🎄",
+        "📦",
+        "🏠"
+       ],
+       "o": 0,
+       "vihje": "Ta tahab jõule näha.",
+       "oige": "@pipar:Jaa! Jõulukuuse juurde!"
+      },
+      {
+       "t": "mine",
+       "kuhu": "kuusk",
+       "ekraan": "MINE KUUSE JUURDE",
+       "haal": "Mine koos piparkoogimehega jõulukuuse juurde."
+      },
+      {
+       "t": "olend",
+       "id": "pipar",
+       "kus": "ees",
+       "tuju": 1
+      },
+      {
+       "t": "vaade"
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@pipar:Kui ilus! Nüüd ma näen jõule.",
+        "@pipar:Ma jään siia kuuse alla."
+       ]
+      },
+      {
+       "t": "konfetid"
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Piparkoogimees on nüüd õnnelik."
+       ]
+      }
+     ]
+    },
+    {
+     "uudis": {
+      "e": "🎅",
+      "pealkiri": "JÕULUVANA KOTT ON KATKI",
+      "lause": "Jõuluvana tuli Kuressaarde. Aga tema kotil oli auk ja kingid kukkusid teele!"
+     },
+     "sammud": [
+      {
+       "t": "olend",
+       "id": "jouluvana",
+       "kus": "ees",
+       "tuju": -1
+      },
+      {
+       "t": "vaade"
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@jouluvana:Oi-oi! Mu kotil on auk.",
+        "@jouluvana:Kingid kukkusid välja. Kas sa aitad mind?"
+       ]
+      },
+      {
+       "t": "puuduta",
+       "e": "🎁",
+       "r": [
+        "Korjame kingid kokku. Puuduta iga kinki."
+       ],
+       "mitu": "Mitu kinki sa leidsid?",
+       "min": 3,
+       "max": 6
+      },
+      {
+       "t": "tuju",
+       "v": 1
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@jouluvana:Aitäh! Nüüd viime kingid sõpradele."
+       ]
+      },
+      {
+       "t": "kohtu",
+       "kes": "tuuli",
+       "r": [
+        "@tuuli:Kingitus mulle? Aitäh, lohepoeg!"
+       ],
+       "ekraan": "VII KINK TUULILE",
+       "haal": "Vii kink postiljon Tuulile."
+      },
+      {
+       "t": "kohtu",
+       "kes": "leeni",
+       "r": [
+        "@leeni:Oi, uus raamat! Häid jõule!"
+       ],
+       "ekraan": "VII KINK LEENILE",
+       "haal": "Vii kink Leenile."
+      },
+      {
+       "t": "kohtu",
+       "kes": "muhv",
+       "r": [
+        "@muhv:Kingitus! Ma annan sulle vastu piparkoogi."
+       ],
+       "ekraan": "VII KINK MUHVILE",
+       "haal": "Vii kink pagar Muhvile."
+      },
+      {
+       "t": "konfetid"
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Kõik said kingi. Jõuluvana on väga rõõmus.",
+        "Häid jõule!"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vabariik",
+   "nimi": "EESTI SÜNNIPÄEV",
+   "kleebis": "🇪🇪",
+   "alg": "02-23",
+   "lopp": "02-25",
+   "peatykid": [
+    {
+     "uudis": {
+      "e": "🇪🇪",
+      "pealkiri": "EESTI SÜNNIPÄEV",
+      "lause": "Täna on Eesti sünnipäev! Linnas lehvivad sinimustvalged lipud."
+     },
+     "sammud": [
+      {
+       "t": "kohtu",
+       "kes": "leeni",
+       "r": [
+        "@leeni:Head Eesti sünnipäeva!",
+        "@leeni:Meie lipp on sinine, must ja valge."
+       ],
+       "ekraan": "MINE LEENI JUURDE",
+       "haal": "Mine Leeni juurde."
+      },
+      {
+       "t": "jarjesta",
+       "leht": "LIPU VÄRVID",
+       "r": "Pane lipu värvid õigesse järjekorda. Ülevalt alla.",
+       "v": [
+        "🟦",
+        "⬛",
+        "⬜"
+       ],
+       "vihje": "Kõige üleval on sinine."
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Sinine on nagu taevas. Must on nagu muld. Valge on nagu lumi."
+       ]
+      },
+      {
+       "t": "konfetid"
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Palju õnne, Eesti!"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vastlad",
+   "nimi": "VASTLAPÄEV",
+   "kleebis": "🛷",
+   "alg": "L-47",
+   "lopp": "L-46",
+   "peatykid": [
+    {
+     "uudis": {
+      "e": "🛷",
+      "pealkiri": "VASTLAPÄEV",
+      "lause": "Täna on vastlapäev. Lapsed lasevad liugu ja söövad vastlakukleid."
+     },
+     "sammud": [
+      {
+       "t": "mine",
+       "kuhu": "linnus",
+       "ekraan": "MINE LINNUSE JUURDE",
+       "haal": "Mine linnuse juurde. Seal on liumägi."
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Vastlapäeval lastakse liugu. Mida pikem liug, seda pikemad linad kasvavad. Nii öeldakse."
+       ]
+      },
+      {
+       "t": "puuduta",
+       "e": "🛷",
+       "r": [
+        "Puuduta kelke. Kes läheb liugu laskma?"
+       ],
+       "mitu": "Mitu kelku sa leidsid?",
+       "min": 3,
+       "max": 6
+      },
+      {
+       "t": "kohtu",
+       "kes": "muhv",
+       "r": [
+        "@muhv:Vastlakuklid on valmis! Vahukoorega."
+       ],
+       "ekraan": "MINE PAGARI JUURDE",
+       "haal": "Mine pagar Muhvi juurde."
+      },
+      {
+       "t": "konfetid"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lihavotted",
+   "nimi": "LIHAVÕTTED",
+   "kleebis": "🐰",
+   "alg": "L-2",
+   "lopp": "L+1",
+   "peatykid": [
+    {
+     "uudis": {
+      "e": "🥚",
+      "pealkiri": "MUNADEJAHT",
+      "lause": "Lihavõttepühad! Keegi peitis linna värvilised munad."
+     },
+     "sammud": [
+      {
+       "t": "kohtu",
+       "kes": "salme",
+       "r": [
+        "@salme:Ma värvisin mune sibulakoortega. Aga jänes peitis need ära!",
+        "@salme:Kas sa leiad need üles?"
+       ],
+       "ekraan": "MINE SALME JUURDE",
+       "haal": "Mine Salme juurde."
+      },
+      {
+       "t": "puuduta",
+       "e": "🥚",
+       "r": [
+        "Puuduta iga muna."
+       ],
+       "mitu": "Mitu muna sa leidsid?",
+       "min": 4,
+       "max": 7
+      },
+      {
+       "t": "kohtu",
+       "kes": "salme",
+       "r": [
+        "@salme:Kui palju mune! Aitäh!",
+        "@salme:Lihavõttepühadel koksitakse mune. Kelle muna jääb terveks, see võidab."
+       ]
+      },
+      {
+       "t": "konfetid"
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Häid lihavõttepühi!"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jaanid",
+   "nimi": "JAANIPÄEV",
+   "kleebis": "🔥",
+   "alg": "06-22",
+   "lopp": "06-24",
+   "peatykid": [
+    {
+     "uudis": {
+      "e": "🔥",
+      "pealkiri": "JAANIÕHTU",
+      "lause": "Täna on jaanilaupäev. Linnuse juures tehakse suur jaanituli."
+     },
+     "sammud": [
+      {
+       "t": "mine",
+       "kuhu": "linnus",
+       "ekraan": "MINE LINNUSE JUURDE",
+       "haal": "Mine linnuse juurde."
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Jaanitule jaoks on vaja puid."
+       ]
+      },
+      {
+       "t": "puuduta",
+       "e": "🪵",
+       "r": [
+        "Korjame puid. Puuduta iga halgu."
+       ],
+       "mitu": "Mitu halgu sa leidsid?",
+       "min": 3,
+       "max": 6
+      },
+      {
+       "t": "pane",
+       "k": "jaanituli"
+      },
+      {
+       "t": "konfetid"
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Jaanituli põleb!",
+        "Jaaniõhtul lauldakse ja otsitakse sõnajalaõit."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mardid",
+   "nimi": "MARDIPÄEV",
+   "kleebis": "🎶",
+   "alg": "11-09",
+   "lopp": "11-10",
+   "peatykid": [
+    {
+     "uudis": {
+      "e": "🎶",
+      "pealkiri": "MARDIPÄEV",
+      "lause": "Täna on mardipäev. Mardisandid käivad uksest uksesse ja laulavad."
+     },
+     "sammud": [
+      {
+       "t": "talk",
+       "r": [
+        "Lähme ka mardiks! Laulame ja soovime head."
+       ]
+      },
+      {
+       "t": "kohtu",
+       "kes": "muhv",
+       "r": [
+        "@muhv:Mardisandid! Tulge sisse!",
+        "@muhv:Te laulsite nii ilusti. Siin on teile kommi."
+       ],
+       "ekraan": "MINE PAGARI JUURDE",
+       "haal": "Mine pagar Muhvi juurde."
+      },
+      {
+       "t": "kohtu",
+       "kes": "leeni",
+       "r": [
+        "@leeni:Oo, mardid tulid! Aitäh laulu eest."
+       ],
+       "ekraan": "MINE LEENI JUURDE",
+       "haal": "Mine Leeni juurde."
+      },
+      {
+       "t": "puuduta",
+       "e": "🍬",
+       "r": [
+        "Puuduta iga kommi."
+       ],
+       "mitu": "Mitu kommi sa said?",
+       "min": 3,
+       "max": 6
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Mardid soovivad, et talv tuleks hea ja aasta õnnelik."
+       ]
+      },
+      {
+       "t": "konfetid"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kadrid",
+   "nimi": "KADRIPÄEV",
+   "kleebis": "🕯️",
+   "alg": "11-24",
+   "lopp": "11-25",
+   "peatykid": [
+    {
+     "uudis": {
+      "e": "🕯️",
+      "pealkiri": "KADRIPÄEV",
+      "lause": "Täna on kadripäev. Kadrid käivad valgetes riietes ja soovivad õnne."
+     },
+     "sammud": [
+      {
+       "t": "talk",
+       "r": [
+        "Kadrid soovivad, et lambad ja lehmad oleksid terved."
+       ]
+      },
+      {
+       "t": "kohtu",
+       "kes": "salme",
+       "r": [
+        "@salme:Kadrid tulid! Kui valged riided!",
+        "@salme:Aitäh heade soovide eest."
+       ],
+       "ekraan": "MINE SALME JUURDE",
+       "haal": "Mine Salme juurde."
+      },
+      {
+       "t": "kohtu",
+       "kes": "ken",
+       "r": [
+        "@ken:Tere, kadrid! Siin on teile õunu."
+       ],
+       "ekraan": "MINE KENI JUURDE",
+       "haal": "Mine Keni juurde."
+      },
+      {
+       "t": "puuduta",
+       "e": "🍎",
+       "r": [
+        "Puuduta iga õuna."
+       ],
+       "mitu": "Mitu õuna sa said?",
+       "min": 3,
+       "max": 6
+      },
+      {
+       "t": "konfetid"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "olendid": [
+  {
+   "id": "pipar",
+   "s100": 55,
+   "nagu": [
+    0,
+    1.02,
+    0.2
+   ],
+   "keha": [
+    {
+     "b": [
+      0,
+      0.62,
+      0,
+      0.32,
+      0.36,
+      0.14
+     ],
+     "v": "Puit"
+    },
+    {
+     "b": [
+      0,
+      1.02,
+      0,
+      0.26,
+      0.26,
+      0.13
+     ],
+     "v": "Puit"
+    },
+    {
+     "b": [
+      -0.36,
+      0.7,
+      0,
+      0.16,
+      0.09,
+      0.1
+     ],
+     "v": "Puit"
+    },
+    {
+     "b": [
+      0.36,
+      0.7,
+      0,
+      0.16,
+      0.09,
+      0.1
+     ],
+     "v": "Puit"
+    },
+    {
+     "b": [
+      -0.15,
+      0.2,
+      0,
+      0.11,
+      0.2,
+      0.11
+     ],
+     "v": "Puit"
+    },
+    {
+     "b": [
+      0.15,
+      0.2,
+      0,
+      0.11,
+      0.2,
+      0.11
+     ],
+     "v": "Puit"
+    },
+    {
+     "b": [
+      0,
+      0.75,
+      0.13,
+      0.05,
+      0.05,
+      0.03
+     ],
+     "v": "KlotsPun"
+    },
+    {
+     "b": [
+      0,
+      0.58,
+      0.13,
+      0.05,
+      0.05,
+      0.03
+     ],
+     "v": "KlotsPun"
+    },
+    {
+     "b": [
+      0,
+      0.9,
+      0.12,
+      0.12,
+      0.025,
+      0.03
+     ],
+     "v": "Vaht"
+    },
+    {
+     "b": [
+      -0.36,
+      0.7,
+      0.08,
+      0.1,
+      0.02,
+      0.03
+     ],
+     "v": "Vaht"
+    },
+    {
+     "b": [
+      0.36,
+      0.7,
+      0.08,
+      0.1,
+      0.02,
+      0.03
+     ],
+     "v": "Vaht"
+    }
+   ]
+  },
+  {
+   "id": "jouluvana",
+   "s100": 115,
+   "nagu": [
+    0,
+    1.5,
+    0.3
+   ],
+   "keha": [
+    {
+     "b": [
+      0,
+      0.75,
+      0,
+      0.48,
+      0.55,
+      0.42
+     ],
+     "v": "KlotsPun"
+    },
+    {
+     "b": [
+      0,
+      0.6,
+      0,
+      0.5,
+      0.07,
+      0.44
+     ],
+     "v": "Must"
+    },
+    {
+     "b": [
+      0,
+      1.45,
+      0,
+      0.28,
+      0.28,
+      0.27
+     ],
+     "v": "Krohv7"
+    },
+    {
+     "b": [
+      0,
+      1.2,
+      0.2,
+      0.26,
+      0.3,
+      0.14
+     ],
+     "v": "Vaht"
+    },
+    {
+     "b": [
+      0,
+      1.75,
+      0,
+      0.27,
+      0.1,
+      0.26
+     ],
+     "v": "Vaht"
+    },
+    {
+     "b": [
+      0,
+      1.9,
+      -0.05,
+      0.2,
+      0.22,
+      0.2
+     ],
+     "v": "KlotsPun"
+    },
+    {
+     "b": [
+      0.15,
+      2.1,
+      -0.15,
+      0.09,
+      0.09,
+      0.09
+     ],
+     "v": "Vaht"
+    },
+    {
+     "b": [
+      -0.5,
+      0.85,
+      0,
+      0.16,
+      0.36,
+      0.16
+     ],
+     "v": "KlotsPun"
+    },
+    {
+     "b": [
+      0.5,
+      0.85,
+      0,
+      0.16,
+      0.36,
+      0.16
+     ],
+     "v": "KlotsPun"
+    },
+    {
+     "b": [
+      -0.2,
+      0.15,
+      0.05,
+      0.14,
+      0.15,
+      0.2
+     ],
+     "v": "Must"
+    },
+    {
+     "b": [
+      0.2,
+      0.15,
+      0.05,
+      0.14,
+      0.15,
+      0.2
+     ],
+     "v": "Must"
+    },
+    {
+     "b": [
+      0,
+      0.9,
+      -0.6,
+      0.38,
+      0.42,
+      0.3
+     ],
+     "v": "Puit"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+unity/Klotsisaar/Library/
+unity/Klotsisaar/Temp/
+unity/Klotsisaar/Logs/
+unity/Klotsisaar/obj/
+unity/Klotsisaar/UserSettings/
+unity/Klotsisaar/*.keystore
+build/
+*.apk
+*.aab
+*.log

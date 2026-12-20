@@ -1,0 +1,444 @@
+{
+ "versioon": 1,
+ "allikas": "tools/saar/kuressaare/lugu/avastused.py",
+ "uus_kleebis": {
+  "kes": "klotsu",
+  "tekst": "Uus kleebis Avastuste raamatus!",
+  "ekraan": "UUS KLEEBIS AVASTUSTE RAAMATUS!",
+  "voti": "Uus kleebis Avastuste raamatus!"
+ },
+ "avastused": [
+  {
+   "id": "linnus",
+   "kleebis": "LINNUS",
+   "kus": "linnuse värav",
+   "avaneb": "esimene kord linnuse juures",
+   "fakt": [
+    {
+     "kes": "klotsu",
+     "tekst": "See linnus on üle kuuesaja aasta vana.",
+     "ekraan": "SEE LINNUS ON ÜLE KUUESAJA AASTA VANA.",
+     "voti": "See linnus on üle kuuesaja aasta vana."
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Selle müürid on laotud kivist, mis murti siitsamast saarelt.",
+     "ekraan": "SELLE MÜÜRID ON LAOTUD KIVIST, MIS MURTI SIITSAMAST SAARELT.",
+     "voti": "Selle müürid on laotud kivist, mis murti siitsamast saarelt."
+    }
+   ],
+   "tegevus": {
+    "kes": "klotsu",
+    "tekst": "Koputa müürile. Kuula, kui paks see on!",
+    "ekraan": "KOPUTA MÜÜRILE. KUULA, KUI PAKS SEE ON!",
+    "voti": "Koputa müürile. Kuula, kui paks see on!",
+    "markus": "koputus kajab tuhmilt"
+   }
+  },
+  {
+   "id": "vallikraav",
+   "kleebis": "VALLIKRAAV",
+   "kus": "vallikraavi kallas",
+   "avaneb": "linnuse pargis",
+   "fakt": [
+    {
+     "kes": "klotsu",
+     "tekst": "Linnust ümbritseb vallikraav.",
+     "ekraan": "LINNUST ÜMBRITSEB VALLIKRAAV.",
+     "voti": "Linnust ümbritseb vallikraav."
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Vanasti hoidis vesi vaenlased müürist eemal.",
+     "ekraan": "VANASTI HOIDIS VESI VAENLASED MÜÜRIST EEMAL.",
+     "voti": "Vanasti hoidis vesi vaenlased müürist eemal."
+    }
+   ],
+   "tegevus": {
+    "kes": "klotsu",
+    "tekst": "Viska kivike vette. Vaata ringe!",
+    "ekraan": "VISKA KIVIKE VETTE. VAATA RINGE!",
+    "voti": "Viska kivike vette. Vaata ringe!",
+    "markus": "veeringid"
+   }
+  },
+  {
+   "id": "kivilovid",
+   "kleebis": "KIVILÕVID",
+   "kus": "raekoja uks",
+   "avaneb": "teisel korral raekoja juures",
+   "fakt": [
+    {
+     "kes": "klotsu",
+     "tekst": "Raekoja ukse ees valvavad kaks kivist lõvi.",
+     "ekraan": "RAEKOJA UKSE EES VALVAVAD KAKS KIVIST LÕVI.",
+     "voti": "Raekoja ukse ees valvavad kaks kivist lõvi."
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Nad on seal valvanud juba väga kaua.",
+     "ekraan": "NAD ON SEAL VALVANUD JUBA VÄGA KAUA.",
+     "voti": "Nad on seal valvanud juba väga kaua."
+    }
+   ],
+   "tegevus": {
+    "kes": "klotsu",
+    "tekst": "Silita lõvi lakka.",
+    "ekraan": "SILITA LÕVI LAKKA.",
+    "voti": "Silita lõvi lakka.",
+    "markus": "lõvi „naeratab“, sädemed"
+   }
+  },
+  {
+   "id": "raekoja_kell",
+   "kleebis": "TORNIKELL",
+   "kus": "raekoja torn",
+   "avaneb": "tornikella palve järel",
+   "fakt": [
+    {
+     "kes": "klotsu",
+     "tekst": "Kella sees on hammasrattad.",
+     "ekraan": "KELLA SEES ON HAMMASRATTAD.",
+     "voti": "Kella sees on hammasrattad."
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Suur ratas keerab väikest ja väike keerab osutit.",
+     "ekraan": "SUUR RATAS KEERAB VÄIKEST JA VÄIKE KEERAB OSUTIT.",
+     "voti": "Suur ratas keerab väikest ja väike keerab osutit."
+    }
+   ],
+   "tegevus": {
+    "kes": "klotsu",
+    "tekst": "Keera suurt ratast ja vaata, kuidas väike kiiremini käib.",
+    "ekraan": "KEERA SUURT RATAST JA VAATA, KUIDAS VÄIKE KIIREMINI KÄIB.",
+    "voti": "Keera suurt ratast ja vaata, kuidas väike kiiremini käib.",
+    "markus": "rattad pöörlevad"
+   }
+  },
+  {
+   "id": "vaekoda",
+   "kleebis": "VAEKODA",
+   "kus": "Vaekoja uks",
+   "avaneb": "kaalu palve järel",
+   "fakt": [
+    {
+     "kes": "klotsu",
+     "tekst": "Vanasti kaaluti Vaekojas kaupa, enne kui seda müüa tohtis.",
+     "ekraan": "VANASTI KAALUTI VAEKOJAS KAUPA, ENNE KUI SEDA MÜÜA TOHTIS.",
+     "voti": "Vanasti kaaluti Vaekojas kaupa, enne kui seda müüa tohtis."
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Nii ei saanud keegi teist petta.",
+     "ekraan": "NII EI SAANUD KEEGI TEIST PETTA.",
+     "voti": "Nii ei saanud keegi teist petta."
+    }
+   ],
+   "tegevus": {
+    "kes": "klotsu",
+    "tekst": "Pane kaalule õun ja kivi. Kumb on raskem?",
+    "ekraan": "PANE KAALULE ÕUN JA KIVI. KUMB ON RASKEM?",
+    "voti": "Pane kaalule õun ja kivi. Kumb on raskem?",
+    "markus": "kaal kõigub"
+   }
+  },
+  {
+   "id": "muda",
+   "kleebis": "RAVIMUDA",
+   "kus": "park, vana ravila maja",
+   "avaneb": "pargis jalutades",
+   "fakt": [
+    {
+     "kes": "klotsu",
+     "tekst": "Kuressaarde tuldi vanasti mudaga ravima.",
+     "ekraan": "KURESSAARDE TULDI VANASTI MUDAGA RAVIMA.",
+     "voti": "Kuressaarde tuldi vanasti mudaga ravima."
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Soe meremuda pidi haiget selga parandama.",
+     "ekraan": "SOE MEREMUDA PIDI HAIGET SELGA PARANDAMA.",
+     "voti": "Soe meremuda pidi haiget selga parandama."
+    }
+   ],
+   "tegevus": {
+    "kes": "klotsu",
+    "tekst": "Pane käsi mudasse. Plärts!",
+    "ekraan": "PANE KÄSI MUDASSE. PLÄRTS!",
+    "voti": "Pane käsi mudasse. Plärts!",
+    "markus": "mudapritsmed, naer"
+   }
+  },
+  {
+   "id": "oravad",
+   "kleebis": "ORAV",
+   "kus": "park",
+   "avaneb": "oravate palve järel",
+   "fakt": [
+    {
+     "kes": "klotsu",
+     "tekst": "Orav peidab sügisel pähkleid maa sisse.",
+     "ekraan": "ORAV PEIDAB SÜGISEL PÄHKLEID MAA SISSE.",
+     "voti": "Orav peidab sügisel pähkleid maa sisse."
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Mõni pähkel ununeb ja sellest kasvab uus puu.",
+     "ekraan": "MÕNI PÄHKEL UNUNEB JA SELLEST KASVAB UUS PUU.",
+     "voti": "Mõni pähkel ununeb ja sellest kasvab uus puu."
+    }
+   ],
+   "tegevus": {
+    "kes": "klotsu",
+    "tekst": "Peida üks tammetõru maa sisse.",
+    "ekraan": "PEIDA ÜKS TAMMETÕRU MAA SISSE.",
+    "voti": "Peida üks tammetõru maa sisse.",
+    "markus": "järgmisel aastaajal kasvab seal idu"
+   }
+  },
+  {
+   "id": "kajakas",
+   "kleebis": "KAJAKAS",
+   "kus": "Raekoja plats, sadam",
+   "avaneb": "kajakaid kuulates",
+   "fakt": [
+    {
+     "kes": "klotsu",
+     "tekst": "Kajakas lendab mere kohal ja püüab kala.",
+     "ekraan": "KAJAKAS LENDAB MERE KOHAL JA PÜÜAB KALA.",
+     "voti": "Kajakas lendab mere kohal ja püüab kala."
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Ta oskab ka tuules paigal hõljuda.",
+     "ekraan": "TA OSKAB KA TUULES PAIGAL HÕLJUDA.",
+     "voti": "Ta oskab ka tuules paigal hõljuda."
+    }
+   ],
+   "tegevus": {
+    "kes": "klotsu",
+    "tekst": "Kuula ja korda kajaka häält.",
+    "ekraan": "KUULA JA KORDA KAJAKA HÄÄLT.",
+    "voti": "Kuula ja korda kajaka häält.",
+    "markus": "heliülesanne, kordamine"
+   }
+  },
+  {
+   "id": "tahed_taevas",
+   "kleebis": "TÄHED",
+   "kus": "Raekoja plats, öö",
+   "avaneb": "öisel mängukorral",
+   "fakt": [
+    {
+     "kes": "klotsu",
+     "tekst": "Öösel on taevas tuhanded tähed.",
+     "ekraan": "ÖÖSEL ON TAEVAS TUHANDED TÄHED.",
+     "voti": "Öösel on taevas tuhanded tähed."
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Seitse heledat tähte moodustavad Suure Vankri.",
+     "ekraan": "SEITSE HELEDAT TÄHTE MOODUSTAVAD SUURE VANKRI.",
+     "voti": "Seitse heledat tähte moodustavad Suure Vankri."
+    }
+   ],
+   "tegevus": {
+    "kes": "klotsu",
+    "tekst": "Ühenda tähed. Mis pilt tuleb?",
+    "ekraan": "ÜHENDA TÄHED. MIS PILT TULEB?",
+    "voti": "Ühenda tähed. Mis pilt tuleb?",
+    "markus": "Suur Vanker joonistub"
+   }
+  },
+  {
+   "id": "tamm",
+   "kleebis": "VANA TAMM",
+   "kus": "Loode tammik",
+   "avaneb": "retk: Loode tammik",
+   "fakt": [
+    {
+     "kes": "klotsu",
+     "tekst": "Tamm võib elada mitusada aastat.",
+     "ekraan": "TAMM VÕIB ELADA MITUSADA AASTAT.",
+     "voti": "Tamm võib elada mitusada aastat."
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Tamme vilju nimetatakse tõrudeks.",
+     "ekraan": "TAMME VILJU NIMETATAKSE TÕRUDEKS.",
+     "voti": "Tamme vilju nimetatakse tõrudeks."
+    }
+   ],
+   "tegevus": {
+    "kes": "klotsu",
+    "tekst": "Kallista puud. Kui jäme see on!",
+    "ekraan": "KALLISTA PUUD. KUI JÄME SEE ON!",
+    "voti": "Kallista puud. Kui jäme see on!",
+    "markus": "Klotsu kallistab, käed ei ulatu ümber"
+   }
+  },
+  {
+   "id": "tuuleveskid",
+   "kleebis": "TUULEVESKID",
+   "kus": "Angla",
+   "avaneb": "retk: Angla",
+   "fakt": [
+    {
+     "kes": "klotsu",
+     "tekst": "Angla mäel seisab viis tuuleveskit.",
+     "ekraan": "ANGLA MÄEL SEISAB VIIS TUULEVESKIT.",
+     "voti": "Angla mäel seisab viis tuuleveskit."
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Tuul keerutab tiibu ja veski jahvatab viljast jahu.",
+     "ekraan": "TUUL KEERUTAB TIIBU JA VESKI JAHVATAB VILJAST JAHU.",
+     "voti": "Tuul keerutab tiibu ja veski jahvatab viljast jahu."
+    }
+   ],
+   "tegevus": {
+    "kes": "klotsu",
+    "tekst": "Puhu! Vaata, kuidas tiivad hakkavad liikuma.",
+    "ekraan": "PUHU! VAATA, KUIDAS TIIVAD HAKKAVAD LIIKUMA.",
+    "voti": "Puhu! Vaata, kuidas tiivad hakkavad liikuma.",
+    "markus": "mikrofon puudub → puudutus"
+   }
+  },
+  {
+   "id": "kraater",
+   "kleebis": "KAALI KRAATER",
+   "kus": "Kaali",
+   "avaneb": "retk: Kaali",
+   "fakt": [
+    {
+     "kes": "klotsu",
+     "tekst": "Väga ammu kukkus taevast suur kivi.",
+     "ekraan": "VÄGA AMMU KUKKUS TAEVAST SUUR KIVI.",
+     "voti": "Väga ammu kukkus taevast suur kivi."
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Maasse tekkis sügav auk ja selle põhjas on nüüd järv.",
+     "ekraan": "MAASSE TEKKIS SÜGAV AUK JA SELLE PÕHJAS ON NÜÜD JÄRV.",
+     "voti": "Maasse tekkis sügav auk ja selle põhjas on nüüd järv."
+    }
+   ],
+   "tegevus": {
+    "kes": "klotsu",
+    "tekst": "Vaata kraatri servalt alla. Kui sügav!",
+    "ekraan": "VAATA KRAATRI SERVALT ALLA. KUI SÜGAV!",
+    "voti": "Vaata kraatri servalt alla. Kui sügav!",
+    "markus": "kaamera kaldub üle serva"
+   }
+  },
+  {
+   "id": "pank",
+   "kleebis": "PANGA PANK",
+   "kus": "Panga",
+   "avaneb": "retk: Panga",
+   "fakt": [
+    {
+     "kes": "klotsu",
+     "tekst": "Panga pank on kõrge kivisein mere ääres.",
+     "ekraan": "PANGA PANK ON KÕRGE KIVISEIN MERE ÄÄRES.",
+     "voti": "Panga pank on kõrge kivisein mere ääres."
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Kivides on näha väga vanade mereloomade jälgi.",
+     "ekraan": "KIVIDES ON NÄHA VÄGA VANADE MERELOOMADE JÄLGI.",
+     "voti": "Kivides on näha väga vanade mereloomade jälgi."
+    }
+   ],
+   "tegevus": {
+    "kes": "klotsu",
+    "tekst": "Otsi kivist merekarbi jälg.",
+    "ekraan": "OTSI KIVIST MEREKARBI JÄLG.",
+    "voti": "Otsi kivist merekarbi jälg.",
+    "markus": "kivistis helendab"
+   }
+  },
+  {
+   "id": "tuletorn",
+   "kleebis": "TULETORN",
+   "kus": "Sõrve",
+   "avaneb": "retk: Sõrve",
+   "fakt": [
+    {
+     "kes": "klotsu",
+     "tekst": "Tuletorni tuli näitab laevadele öösel teed.",
+     "ekraan": "TULETORNI TULI NÄITAB LAEVADELE ÖÖSEL TEED.",
+     "voti": "Tuletorni tuli näitab laevadele öösel teed."
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Igal tuletornil on oma vilkumise muster.",
+     "ekraan": "IGAL TULETORNIL ON OMA VILKUMISE MUSTER.",
+     "voti": "Igal tuletornil on oma vilkumise muster."
+    }
+   ],
+   "tegevus": {
+    "kes": "klotsu",
+    "tekst": "Vilguta tuld nagu tuletorn: pikk, lühike, lühike.",
+    "ekraan": "VILGUTA TULD NAGU TULETORN: PIKK, LÜHIKE, LÜHIKE.",
+    "voti": "Vilguta tuld nagu tuletorn: pikk, lühike, lühike.",
+    "markus": "mustriülesanne"
+   }
+  },
+  {
+   "id": "hylged",
+   "kleebis": "HÜLGED",
+   "kus": "Vilsandi",
+   "avaneb": "retk: Vilsandi",
+   "fakt": [
+    {
+     "kes": "klotsu",
+     "tekst": "Hülged puhkavad kividel ja ujuvad meres.",
+     "ekraan": "HÜLGED PUHKAVAD KIVIDEL JA UJUVAD MERES.",
+     "voti": "Hülged puhkavad kividel ja ujuvad meres."
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Hülgepoeg on valge ja kohev.",
+     "ekraan": "HÜLGEPOEG ON VALGE JA KOHEV.",
+     "voti": "Hülgepoeg on valge ja kohev."
+    }
+   ],
+   "tegevus": {
+    "kes": "klotsu",
+    "tekst": "Loenda kividel puhkavaid hülgeid.",
+    "ekraan": "LOENDA KIVIDEL PUHKAVAID HÜLGEID.",
+    "voti": "Loenda kividel puhkavaid hülgeid.",
+    "markus": "loendamine"
+   }
+  },
+  {
+   "id": "kadakas",
+   "kleebis": "KADAKAS",
+   "kus": "linna serv, retked",
+   "avaneb": "esimesel retkel",
+   "fakt": [
+    {
+     "kes": "klotsu",
+     "tekst": "Kadakas on Saaremaa põõsas.",
+     "ekraan": "KADAKAS ON SAAREMAA PÕÕSAS.",
+     "voti": "Kadakas on Saaremaa põõsas."
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Ta lõhnab hästi ja kasvab ka kivisel maal.",
+     "ekraan": "TA LÕHNAB HÄSTI JA KASVAB KA KIVISEL MAAL.",
+     "voti": "Ta lõhnab hästi ja kasvab ka kivisel maal."
+    }
+   ],
+   "tegevus": {
+    "kes": "klotsu",
+    "tekst": "Nuusuta kadakat.",
+    "ekraan": "NUUSUTA KADAKAT.",
+    "voti": "Nuusuta kadakat.",
+    "markus": "lõhnatriibud, Klotsu aevastab"
+   }
+  }
+ ]
+}

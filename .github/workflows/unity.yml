@@ -1,0 +1,223 @@
+name: Unity proov
+# Klotsisaare Unity proov (Ott 15.11, O-180): unity/Klotsisaar → Androidi APK + Linuxi mängija, mis salvestab filmi ja näidisvideo.
+# Ehitab GameCI (game-ci/unity-builder) Unity Personal litsentsiga. Saladused (Settings → Secrets and variables → Actions):
+#   UNITY_LICENSE  – faili Unity_lic.ulf sisu (Unity Hub → Preferences → Licenses → Add → Get a free personal license;
+#                    Windowsis C:\ProgramData\Unity\Unity_lic.ulf)
+#   UNITY_EMAIL, UNITY_PASSWORD – Unity konto
+# Saladuseta töövoog ainult hoiatab. Käivitus: muuda unity/Klotsisaar/.ehitus. APK läheb privaatse hoidla väljalaskesse.
+# Video ja pildid eraldi: unity_salvesta.yml (unity/Klotsisaar/.salvesta = selle töövoo run id).
+# MINUTID (2000/kuus): .ehitus sõna "android" → APK; "linux pildid" → ehitus + pildirobot, tulemus privaatsesse hoidlasse pilv/<nr>/;
+# ainult "linux" → mängija artefakt (unity_salvesta.yml jaoks). Kirjuta ainult see, mida on vaja.
+# Mudelid, hääled ja emotikonid on alates 14.12 harus olemas (enne ainult MSI-s). Saladus ANDROID_DEBUG_KEYSTORE (base64,
+# MSI %USERPROFILE%\.android\debug.keystore) → sama allkiri kui MSI APK-del; ilma selleta ei saa telefonis üle paigaldada.
+# NB „Run workflow“ nuppu pole (fail puudub main-is): käivitus = .ehitus muutmine ja push.
+# AVALIK HOIDLA (20.12): siin on ainult kood ja linna andmed. Hääled, mudelid ja suured failid on privaatses hoidlas
+# sagorott-ux/Avastustesaar-varad (Assets/...), mille ehitus tõmbab saladusega VARAD_TOKEN (fine-grained PAT, ainult see hoidla,
+# Contents: Read and write). Pildid (pilv/<nr>/) ja APK (väljalase unity-proov) lähevad samuti sinna, mitte siia.
+on:
+  workflow_dispatch:
+  push:
+    paths: ['unity/Klotsisaar/.ehitus']   # Actionsi minutid (2000/kuus): ehitus ainult siis, kui .ehitus muutub
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: unity-${{ github.ref }}
+  cancel-in-progress: false   # pooleli ehitust ei katkestata (minutid)
+env:
+  UNITY_VERSION: 6000.3.28f1
+  PROJ: unity/Klotsisaar
+jobs:
+  kontroll:
+    runs-on: ubuntu-latest
+    outputs:
+      lic: ${{ steps.k.outputs.lic }}
+      linux: ${{ steps.l.outputs.linux }}
+      android: ${{ steps.l.outputs.android }}
+      pildid: ${{ steps.l.outputs.pildid }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: unity/Klotsisaar/.ehitus, sparse-checkout-cone-mode: false }
+      - id: l   # Linuxi mängija (video jaoks) ainult siis, kui .ehitus sisaldab sõna "linux" – minutid
+        run: |
+          for p in linux android pildid; do if grep -qiw $p unity/Klotsisaar/.ehitus; then echo "$p=1" >> $GITHUB_OUTPUT; else echo "$p=0" >> $GITHUB_OUTPUT; fi; done
+      - id: k
+        env: { L: '${{ secrets.UNITY_LICENSE }}', V: '${{ secrets.VARAD_TOKEN }}' }
+        run: |
+          if [ -z "$L" ]; then echo "::warning::Saladus UNITY_LICENSE puudub – Unity ehitus jääb vahele."; echo "lic=0" >> $GITHUB_OUTPUT
+          elif [ -z "$V" ]; then echo "::warning::Saladus VARAD_TOKEN puudub – hääled ja mudelid on privaatses hoidlas, ehitus jääb vahele."; echo "lic=0" >> $GITHUB_OUTPUT
+          else echo "lic=1" >> $GITHUB_OUTPUT; fi
+      - name: Alguse märk privaatsesse hoidlasse (ainult pildiproov)
+        if: steps.l.outputs.pildid == '1'
+        env: { GH_TOKEN: '${{ secrets.VARAD_TOKEN }}', LIC: '${{ steps.k.outputs.lic }}' }
+        run: |
+          [ -n "$GH_TOKEN" ] || exit 0
+          printf 'run=%s nr=%s lic=%s sha=%s algus=%s\n' "$GITHUB_RUN_ID" "$GITHUB_RUN_NUMBER" "$LIC" "$GITHUB_SHA" "$(date -u +%FT%TZ)" | base64 -w0 > "$RUNNER_TEMP/a.b64"
+          gh api -X PUT "repos/sagorott-ux/Avastustesaar-varad/contents/pilv/$GITHUB_RUN_NUMBER/algus.txt" -f message="Pilveproov $GITHUB_RUN_NUMBER algas" -f content="$(cat "$RUNNER_TEMP/a.b64")" > /dev/null
+
+  android:
+    needs: kontroll
+    if: needs.kontroll.outputs.lic == '1' && needs.kontroll.outputs.android == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      # 18.12 APK kukkus Gradle'i sammus bundleReleaseLocalLintAar ("Could not add file to ZIP", 1,2 GB varad mitmes koopias) -> vabasta rohkem kettaruumi
+      - uses: jlumbroso/free-disk-space@v1.3.1
+        with: { tool-cache: true, android: true, dotnet: true, haskell: true, large-packages: true, docker-images: false, swap-storage: true }
+      - name: Kettaruum enne ehitust
+        run: df -h / /mnt /tmp | cat
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: unity }
+      - name: Hääled, mudelid ja suured failid (privaatne hoidla)
+        uses: actions/checkout@v4
+        with: { repository: sagorott-ux/Avastustesaar-varad, token: '${{ secrets.VARAD_TOKEN }}', path: varad, sparse-checkout: Assets, fetch-depth: 1 }
+      - name: Varad projekti
+        run: |
+          cp -a varad/Assets/. unity/Klotsisaar/Assets/ && rm -rf varad
+          echo "faile Resources all: $(find unity/Klotsisaar/Assets/Resources -type f | wc -l)"
+      - name: Ettevalmistus (Androidi moodul; allkirjavõti, kui saladus on olemas)
+        env: { KS: '${{ secrets.ANDROID_DEBUG_KEYSTORE }}' }
+        run: |
+          python3 - <<'PY'
+          import json; f='unity/Klotsisaar/Packages/manifest.json'; j=json.load(open(f)); j['dependencies']['com.unity.modules.androidjni']='1.0.0'; json.dump(j,open(f,'w'),indent=2)
+          PY
+          if [ -n "$KS" ]; then echo "$KS" | base64 -d > unity/Klotsisaar/kures.keystore; else echo "::warning::ANDROID_DEBUG_KEYSTORE puudub - APK allkiri erineb MSI omast, telefonis ei saa ule paigaldada"; fi
+      - uses: actions/cache@v4
+        with:
+          path: ${{ env.PROJ }}/Library
+          key: Library-Android-${{ env.UNITY_VERSION }}-${{ hashFiles('unity/Klotsisaar/Packages/manifest.json') }}
+          restore-keys: Library-Android-${{ env.UNITY_VERSION }}-
+      - uses: game-ci/unity-builder@v4
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+        with:
+          unityVersion: ${{ env.UNITY_VERSION }}
+          projectPath: ${{ env.PROJ }}
+          targetPlatform: Android
+          buildName: klotsisaar-unity
+          buildMethod: Klotsi.KBuild.CI
+          androidExportType: androidPackage
+          versioning: None
+          allowDirtyBuild: true
+      - uses: actions/upload-artifact@v4
+        with: { name: apk, path: build/Android/*.apk, retention-days: 1 }
+
+  linux:
+    needs: kontroll
+    if: needs.kontroll.outputs.lic == '1' && needs.kontroll.outputs.linux == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: jlumbroso/free-disk-space@v1.3.1
+        with: { tool-cache: false, android: true, dotnet: true, haskell: true, large-packages: false, docker-images: true, swap-storage: false }
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: unity }
+      - name: Hääled, mudelid ja suured failid (privaatne hoidla)
+        uses: actions/checkout@v4
+        with: { repository: sagorott-ux/Avastustesaar-varad, token: '${{ secrets.VARAD_TOKEN }}', path: varad, sparse-checkout: Assets, fetch-depth: 1 }
+      - name: Varad projekti
+        run: |
+          cp -a varad/Assets/. unity/Klotsisaar/Assets/ && rm -rf varad
+          echo "faile Resources all: $(find unity/Klotsisaar/Assets/Resources -type f | wc -l)"
+      - name: Ettevalmistus (Androidi moodul; allkirjavõti, kui saladus on olemas)
+        env: { KS: '${{ secrets.ANDROID_DEBUG_KEYSTORE }}' }
+        run: |
+          python3 - <<'PY'
+          import json; f='unity/Klotsisaar/Packages/manifest.json'; j=json.load(open(f)); j['dependencies']['com.unity.modules.androidjni']='1.0.0'; json.dump(j,open(f,'w'),indent=2)
+          PY
+          if [ -n "$KS" ]; then echo "$KS" | base64 -d > unity/Klotsisaar/kures.keystore; else echo "::warning::ANDROID_DEBUG_KEYSTORE puudub - APK allkiri erineb MSI omast, telefonis ei saa ule paigaldada"; fi
+      - uses: actions/cache/restore@v4   # salvestus kohe pärast ehitust: roboti viga ei raiska järgmisel korral importi
+        id: cache
+        with:
+          path: ${{ env.PROJ }}/Library
+          key: Library-Linux-${{ env.UNITY_VERSION }}-${{ hashFiles('unity/Klotsisaar/Packages/manifest.json') }}
+          restore-keys: Library-Linux-${{ env.UNITY_VERSION }}-
+      - uses: game-ci/unity-builder@v4
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+        with:
+          unityVersion: ${{ env.UNITY_VERSION }}
+          projectPath: ${{ env.PROJ }}
+          targetPlatform: StandaloneLinux64
+          buildName: klotsisaar
+          buildMethod: Klotsi.KBuild.CI
+          versioning: None
+          allowDirtyBuild: true
+      - uses: actions/cache/save@v4
+        if: steps.cache.outputs.cache-hit != 'true'
+        with:
+          path: ${{ env.PROJ }}/Library
+          key: ${{ steps.cache.outputs.cache-primary-key }}
+      - name: Pildirobot (tarkvararenderdus)
+        if: needs.kontroll.outputs.pildid == '1'
+        timeout-minutes: 30
+        env: { LIBGL_ALWAYS_SOFTWARE: '1', GALLIUM_DRIVER: llvmpipe, LP_NUM_THREADS: '4' }
+        run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq xvfb libgl1-mesa-dri libglu1-mesa ffmpeg > /dev/null
+          sudo chown -R "$USER" build
+          EXE=$(find build/StandaloneLinux64 -maxdepth 1 -type f -name 'klotsisaar*' ! -name '*.so' | head -1); chmod +x "$EXE"
+          O="$RUNNER_TEMP/out"; P="$RUNNER_TEMP/pildid"; mkdir -p "$O" "$P"
+          timeout 25m xvfb-run -a -s "-screen 0 1280x720x24" "$EXE" -force-glcore -screen-fullscreen 0 -screen-width 1280 -screen-height 720 \
+            -logFile "$O/player.log" -kapture "$O" -kseq kures -kfps 30 -kq 2 $(sed -n 2p unity/Klotsisaar/.ehitus | tr -d "\r") || echo "::warning::mängija lõpetas veaga $?"
+          for f in "$O"/kures/*.jpg; do [ -f "$f" ] && ffmpeg -loglevel error -y -i "$f" -vf scale=960:-2 -q:v 5 "$P/$(basename "$f")"; done
+          grep -E "\[K\]|Exception|rror" "$O/player.log" | tail -60 > "$P/player.txt" || true
+          N=$(ls "$P"/*.jpg 2>/dev/null | wc -l); echo "pilte $N"; test "$N" -gt 0
+      - uses: actions/upload-artifact@v4
+        if: always() && needs.kontroll.outputs.pildid == '1'
+        with:
+          name: pildid
+          path: '${{ runner.temp }}/pildid'
+          retention-days: 3
+          if-no-files-found: ignore
+      - name: Paki
+        if: needs.kontroll.outputs.pildid != '1'
+        run: sudo tar czf linux.tgz -C build StandaloneLinux64
+      - uses: actions/upload-artifact@v4
+        if: needs.kontroll.outputs.pildid != '1'
+        with: { name: linux, path: linux.tgz, retention-days: 1 }
+
+  tulemus:   # pildid + seis privaatsesse hoidlasse (pilv/<nr>/)
+    needs: [kontroll, linux]
+    if: always() && needs.kontroll.outputs.pildid == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with: { name: pildid, path: '${{ runner.temp }}/pildid' }
+      - name: Tulemus harule
+        env: { GH_TOKEN: '${{ secrets.VARAD_TOKEN }}', GH_PUB: '${{ github.token }}', SEIS: '${{ needs.linux.result }}' }
+        run: |
+          D="$RUNNER_TEMP/pildid"; mkdir -p "$D"; sleep 15
+          J=$(GH_TOKEN=$GH_PUB gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/jobs")
+          ID=$(echo "$J" | jq -r '.jobs[] | select(.name=="linux") | .id')
+          { echo "run=$GITHUB_RUN_ID nr=$GITHUB_RUN_NUMBER linux=$SEIS sha=$GITHUB_SHA"
+            echo "$J" | jq -r '.jobs[] | "job \(.name) \(.conclusion) \(.started_at) \(.completed_at)", (.steps[] | "  \(.conclusion) \(.name) | \(.started_at) \(.completed_at)")'
+            echo "--- vearead"
+            GH_TOKEN=$GH_PUB gh api "repos/$GITHUB_REPOSITORY/actions/jobs/$ID/logs" | grep -iE "error CS|##\[error\]|##\[warning\]|Build Finished|Exception|licens.*(fail|error)|No space|compiler errors|pilte " | grep -v "@" | cut -c1-300 | tail -60 || true
+          } > "$D/seis.txt"
+          for f in "$D"/*; do [ -f "$f" ] || continue
+            B=$(basename "$f"); base64 -w0 "$f" > "$RUNNER_TEMP/f.b64"; U="repos/sagorott-ux/Avastustesaar-varad/contents/pilv/$GITHUB_RUN_NUMBER/$B"
+            SHA=$(gh api "$U" --jq .sha 2>/dev/null || true)
+            if [ -n "$SHA" ]; then gh api -X PUT "$U" -f message="Pilveproov $GITHUB_RUN_NUMBER: $SEIS" -f sha="$SHA" -f content="$(cat "$RUNNER_TEMP/f.b64")" > /dev/null
+            else gh api -X PUT "$U" -f message="Pilveproov $GITHUB_RUN_NUMBER: $SEIS" -f content="$(cat "$RUNNER_TEMP/f.b64")" > /dev/null; fi
+          done
+  harule:   # APK läheb privaatse hoidla väljalaskesse (avalikus hoidlas APK-d pole: seal on hääled ja mudelid)
+    needs: [android, linux]
+    if: always() && needs.android.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { name: apk, path: dl }
+      - name: APK privaatse hoidla väljalaskesse
+        env: { GH_TOKEN: '${{ secrets.VARAD_TOKEN }}' }
+        run: |
+          set -e; A=$(find dl -name '*.apk' | head -1); cp "$A" klotsisaar-unity.apk; ls -la klotsisaar-unity.apk
+          R=sagorott-ux/Avastustesaar-varad
+          gh release view unity-proov --repo $R >/dev/null 2>&1 || gh release create unity-proov --repo $R --prerelease --title "Unity proov (telefoni APK)" --notes "Uusim APK. Fail asendatakse iga ehitusega."
+          gh release upload unity-proov klotsisaar-unity.apk --repo $R --clobber
+          echo "APK valmis: ehitus ${{ github.run_number }} ($GITHUB_SHA)"

@@ -1,0 +1,253 @@
+{
+  "versioon": 1,
+  "otsus": "O-302",
+  "lopp": "Lugu sai läbi. Varsti algab uus lugu!",
+  "lood": [
+    {
+      "kes": "muhv", "nimi": "MUHVI KOHVIK",
+      "ekraan": "MINE PAGAR MUHVI JUURDE", "tagasi": "MINE TAGASI MUHVI JUURDE", "tagasi_haal": "Mine tagasi Muhvi juurde.",
+      "osad": [
+        {
+          "tahvel": "MUHVI KOHVIK", "pilt": "☕", "kuula": "@muhv:Ma avan kohviku! Aita mul nime valida.",
+          "algus": ["@muhv:Tere! Mul on suur unistus.", "@muhv:Ma tahan avada pagarikoja kõrvale kohviku."],
+          "sammud": [
+            {"t": "vali", "leht": "VALI KOHVIKULE NIMI", "haal": true, "voorud": [
+              {"k": "@muhv:Milline nimi sulle kõige rohkem meeldib?", "v": [["MESIKÄPP", "🍯"], ["SOE SAI", "🍞"], ["KARU KOOK", "🍰"]], "o": -1, "salvesta": "muhv_nimi", "oige": "@muhv:Väga ilus nimi!"}
+            ]}
+          ],
+          "lopp": ["@muhv:Teen kohe sildi valmis. Vaata!"], "ehita": "kohvik_silt",
+          "homme": "@muhv:Homme on vaja laudu ja toole. Tule appi!"
+        },
+        {
+          "tahvel": "LAUAD JA TOOLID", "pilt": "🪑", "kuula": "@muhv:Mul on vaja laudu ja toole!",
+          "algus": ["@muhv:Kohvikus peavad külalised saama istuda.", "@muhv:Aita mul kõik üle lugeda."],
+          "sammud": [
+            {"t": "loe", "leht": "MITU ON?", "vihje": "@muhv:Loeme koos üle. Üks korraga.", "voorud": [
+              {"k": "@muhv:Mitu tooli siin on?", "e": "🪑", "n": 4},
+              {"k": "@muhv:Mitu tassi siin on?", "e": "☕", "n": 5},
+              {"k": "@muhv:Mitu taldrikut siin on?", "e": "🍽️", "n": 6}
+            ]}
+          ],
+          "lopp": ["@muhv:Nüüd on kõigil koht, kus istuda!"], "ehita": "kohvik_lauad",
+          "homme": "@muhv:Homme küpsetan oma esimese tordi."
+        },
+        {
+          "tahvel": "ESIMENE TORT", "pilt": "🎂", "kuula": "@muhv:Aita mul torti kaunistada!",
+          "algus": ["@muhv:Tordi peale käivad marjad kindlas järjekorras.", "@muhv:Vaata mustrit. Mis tuleb järgmisena?"],
+          "sammud": [
+            {"t": "vali", "leht": "MIS TULEB JÄRGMISENA?", "vihje": "@muhv:Ütle muster kõva häälega. Siis kuuled, mis tuleb.", "voorud": [
+              {"k": "@muhv:Mis tuleb järgmisena?", "rida": ["🍓", "🫐", "🍓", "🫐", "❓"], "v": [["", "🍓"], ["", "🍋"], ["", "🍒"]], "o": 0},
+              {"k": "@muhv:Mis tuleb järgmisena?", "rida": ["🍓", "🍓", "🍋", "🍓", "🍓", "❓"], "v": [["", "🍓"], ["", "🍋"], ["", "🫐"]], "o": 1},
+              {"k": "@muhv:Mis tuleb järgmisena?", "rida": ["🍒", "🍋", "🫐", "🍒", "🍋", "❓"], "v": [["", "🍒"], ["", "🫐"], ["", "🍓"]], "o": 1}
+            ]}
+          ],
+          "lopp": ["@muhv:Vaata, kui ilus tort!", "@muhv:Aga kes seda sööma tuleb?"],
+          "homme": "@muhv:Homme saadame kutsed laiali."
+        },
+        {
+          "tahvel": "KUTSED", "pilt": "✉️", "kuula": "@muhv:Vii kutsed sõpradele!",
+          "algus": ["@muhv:Kohvik avatakse varsti. Kõik peavad teadma!", "@muhv:Siin on kolm kutset. Vii need sõpradele."],
+          "sammud": [
+            {"t": "vii", "ese": "✉️", "kellele": [
+              {"kes": "tuuli", "ekraan": "VII KUTSE TUULILE", "haal": "Vii kutse Tuulile postkontorisse.", "vastus": "@tuuli:Kutse? Mulle? Ma tulen kindlasti!"},
+              {"kes": "leeni", "ekraan": "VII KUTSE LEENILE", "haal": "Vii kutse Leenile raamatukokku.", "vastus": "@leeni:Oi, kohvik! Ma võtan raamatu kaasa."},
+              {"kes": "kilpkonn", "ekraan": "VII KUTSE KILPKONNALE", "haal": "Vii kutse Kilpkonnale turule.", "vastus": "@kilpkonn:Ma tulen aeglaselt, aga ma tulen!"}
+            ]}
+          ],
+          "lopp": ["@muhv:Kõik tulevad! Ma olen nii õnnelik."],
+          "homme": "@muhv:Homme avame kohviku!"
+        },
+        {
+          "tahvel": "KOHVIK ON AVATUD", "pilt": "🪙", "kuula": "@muhv:Kohvik on avatud! Aita mul müüa.",
+          "algus": ["@muhv:Esimesed külalised on kohal!", "@muhv:Üks sai maksab ühe mündi."],
+          "sammud": [
+            {"t": "loe", "leht": "MITU MÜNTI?", "vihje": "@muhv:Iga sai on üks münt. Loe saiad üle.", "voorud": [
+              {"k": "@muhv:Tuuli ostab need saiad. Mitu münti ta maksab?", "e": "🍞", "n": 3},
+              {"k": "@muhv:Leeni ostab need saiad. Mitu münti ta maksab?", "e": "🍞", "n": 5},
+              {"k": "@muhv:Kilpkonn ostab need saiad. Mitu münti ta maksab?", "e": "🍞", "n": 4}
+            ]}
+          ],
+          "lopp": ["@muhv:Kõik said süüa ja on rõõmsad!"], "mundid": 2,
+          "homme": "@muhv:Homme on kohvikus suur tordivõistlus!"
+        },
+        {
+          "tahvel": "TORDIVÕISTLUS", "pilt": "🏆", "kuula": "@muhv:Ole tordivõistlusel kohtunik!",
+          "algus": ["@muhv:Täna on kohvikus tordivõistlus.", "@muhv:Sina oled kohtunik!"],
+          "sammud": [
+            {"t": "vali", "leht": "TORDIVÕISTLUS", "vihje": "@muhv:Loe iga tordi peal üle. Siis näed.", "voorud": [
+              {"k": "@muhv:Millisel tordil on kõige rohkem kirsse?", "v": [["", "🍒", 2], ["", "🍒", 5], ["", "🍒", 3]], "o": 1},
+              {"k": "@muhv:Millisel tordil on kõige vähem küünlaid?", "v": [["", "🕯️", 4], ["", "🕯️", 1], ["", "🕯️", 3]], "o": 1},
+              {"k": "@muhv:Millisel tordil on sama palju maasikaid kui siin üleval?", "rida": ["🍓", "🍓", "🍓"], "v": [["", "🍓", 2], ["", "🍓", 4], ["", "🍓", 3]], "o": 2}
+            ]}
+          ],
+          "lopp": ["@muhv:Tead mis? Kõik tordid võitsid, sest kõik olid head!", "@muhv:Aitäh, et aitasid mu kohviku avada. Sa oled mu parim sõber!"], "mundid": 2
+        }
+      ]
+    },
+    {
+      "kes": "leeni", "nimi": "LUGEMISPIDU",
+      "ekraan": "MINE RAAMATUKOKKU LEENI JUURDE", "tagasi": "MINE TAGASI LEENI JUURDE", "tagasi_haal": "Mine tagasi Leeni juurde.",
+      "osad": [
+        {
+          "tahvel": "RAAMATUD SEGAMINI", "pilt": "📚", "kuula": "@leeni:Tuul ajas mu raamatud segamini!",
+          "algus": ["@leeni:Oi häda! Tuul puhus aknast sisse.", "@leeni:Loomaraamatud, toiduraamatud ja sõidukiraamatud on segamini. Pane need õigesse riiulisse."],
+          "sammud": [
+            {"t": "vali", "leht": "MIS RIIULISSE?", "haal": true, "vihje": "@leeni:Mõtle, millest raamat räägib.", "voorud": [
+              {"k": "@leeni:See raamat on kaladest. Mis riiulisse see läheb?", "rida": ["🐟"], "v": [["LOOMAD", "🐻"], ["TOIT", "🍞"], ["SÕIDUKID", "🚲"]], "o": 0},
+              {"k": "@leeni:See raamat on autodest. Mis riiulisse see läheb?", "rida": ["🚗"], "v": [["LOOMAD", "🐻"], ["TOIT", "🍞"], ["SÕIDUKID", "🚲"]], "o": 2},
+              {"k": "@leeni:See raamat on kookidest. Mis riiulisse see läheb?", "rida": ["🍰"], "v": [["LOOMAD", "🐻"], ["TOIT", "🍞"], ["SÕIDUKID", "🚲"]], "o": 1}
+            ]}
+          ],
+          "lopp": ["@leeni:Nüüd on riiulid jälle ilusad!"],
+          "homme": "@leeni:Homme kaob midagi. Aga mis?"
+        },
+        {
+          "tahvel": "KADUNUD JÄRJEHOIDJA", "pilt": "🎀", "kuula": "@leeni:Mu järjehoidja on kadunud!",
+          "algus": ["@leeni:Mu kõige kallim järjehoidja on kadunud.", "@leeni:Võib-olla nägi keegi seda linnas? Küsi teistelt."],
+          "sammud": [
+            {"t": "vii", "kellele": [
+              {"kes": "ken", "ekraan": "KÜSI KELLALÖÖJA KENILT", "haal": "Küsi kellalööja Kenilt raekoja juures.", "vastus": "@ken:Ei, mina pole näinud. Küsi Tuulilt!"},
+              {"kes": "tuuli", "ekraan": "KÜSI TUULILT", "haal": "Küsi Tuulilt postkontoris.", "vastus": "@tuuli:Ma nägin, kuidas tuul selle Muhvi poole viis!"},
+              {"kes": "muhv", "ekraan": "KÜSI MUHVILT", "haal": "Küsi Muhvilt pagarikojas.", "vastus": "@muhv:Siin see on! See kukkus mu saia peale.", "saad": "🎀"}
+            ]}
+          ],
+          "lopp": ["@leeni:Mu järjehoidja! Sa leidsid selle üles!"],
+          "homme": "@leeni:Homme mängime sõnadega."
+        },
+        {
+          "tahvel": "RIIMIMÄNG", "pilt": "🎵", "kuula": "@leeni:Mängime riimimängu!",
+          "algus": ["@leeni:Lohepoeg armastab luuletusi.", "@leeni:Luuletuses kõlavad sõnad sarnaselt. Kuu ja puu. Mesi ja vesi."],
+          "sammud": [
+            {"t": "vali", "leht": "MIS KÕLAB SARNASELT?", "haal": true, "vihje": "@leeni:Ütle sõnad kõva häälega. Kuula lõppu.", "voorud": [
+              {"k": "@leeni:Mis kõlab nagu kuu?", "rida": ["🌙"], "v": [["PUU", "🌳"], ["KALA", "🐟"], ["MAJA", "🏠"]], "o": 0},
+              {"k": "@leeni:Mis kõlab nagu tool?", "rida": ["🪑"], "v": [["AUTO", "🚗"], ["LILL", "🌸"], ["KOOL", "🏫"]], "o": 2},
+              {"k": "@leeni:Mis kõlab nagu kann?", "rida": ["🫖"], "v": [["VANN", "🛁"], ["PUU", "🌳"], ["KALA", "🐟"]], "o": 0}
+            ]}
+          ],
+          "lopp": ["@leeni:Sa oled tõeline luuletaja!"],
+          "homme": "@leeni:Homme teeme plakateid."
+        },
+        {
+          "tahvel": "PLAKATID", "pilt": "🖼️", "kuula": "@leeni:Aita mul plakateid laiali viia!",
+          "algus": ["@leeni:Raamatukogus tuleb lugemispidu!", "@leeni:Viime plakatid linna, et kõik teaksid."],
+          "sammud": [
+            {"t": "vii", "ese": "🖼️", "kellele": [
+              {"kes": "ken", "ekraan": "VII PLAKAT KENILE", "haal": "Vii plakat kellalööja Kenile raekoja juurde.", "vastus": "@ken:Panen selle raekoja ukse kõrvale!"},
+              {"kes": "kilpkonn", "ekraan": "VII PLAKAT KILPKONNALE", "haal": "Vii plakat Kilpkonnale turule.", "vastus": "@kilpkonn:Turul näevad seda kõik!"},
+              {"kes": "salme", "ekraan": "VII PLAKAT SALMELE", "haal": "Vii plakat Salmele parki.", "vastus": "@salme:Pargis on palju lapsi. Nemad tulevad kindlasti!"}
+            ]}
+          ],
+          "lopp": ["@leeni:Nüüd teab kogu linn!"],
+          "homme": "@leeni:Homme valime lohepojale raamatu."
+        },
+        {
+          "tahvel": "RAAMAT LOHEPOJALE", "pilt": "📖", "kuula": "@leeni:Vali lohepojale raamat!",
+          "algus": ["@leeni:Lohepoeg tahab ka peole tulla.", "@leeni:Aga mis raamatut talle lugeda?"],
+          "sammud": [
+            {"t": "vali", "leht": "RAAMATUVIRNAD", "vihje": "@leeni:Loe virnad üle. Siis näed.", "voorud": [
+              {"k": "@leeni:Millises virnas on kõige rohkem raamatuid?", "v": [["", "📚", 1], ["", "📚", 4], ["", "📚", 2]], "o": 1},
+              {"k": "@leeni:Millises virnas on kõige vähem raamatuid?", "v": [["", "📚", 4], ["", "📚", 2], ["", "📚", 5]], "o": 1},
+              {"k": "@leeni:Lohepoeg tahab raamatut lohedest. Milline see on?", "v": [["", "🐉"], ["", "🐟"], ["", "🌸"]], "o": 0}
+            ]}
+          ],
+          "lopp": ["@leeni:Lohepoeg on nii õnnelik!"],
+          "homme": "@leeni:Homme on lugemispidu!"
+        },
+        {
+          "tahvel": "LUGEMISPIDU", "pilt": "🎉", "kuula": "@leeni:Lugemispidu algab!",
+          "algus": ["@leeni:Kõik on kohal. Aga oota...", "@leeni:Ma olen nii närvis. Kas sina räägid täna loo?", "@leeni:Vali pildid. Nendest saab meie lugu."],
+          "sammud": [
+            {"t": "vali", "leht": "MEIE LUGU", "voorud": [
+              {"k": "@leeni:Kes on meie loo kangelane?", "v": [["", "🐉"], ["", "🐻"], ["", "🐢"]], "o": -1, "oige": "@leeni:Tore kangelane!"},
+              {"k": "@leeni:Kuhu ta läks?", "v": [["", "🏰"], ["", "🌊"], ["", "🌳"]], "o": -1, "oige": "@leeni:Oi, kui põnev!"},
+              {"k": "@leeni:Mis ta sealt leidis?", "v": [["", "💎"], ["", "🍰"], ["", "🎁"]], "o": -1, "oige": "@leeni:Just nii lõppes lugu!"}
+            ]}
+          ],
+          "lopp": ["@leeni:Kõik plaksutavad! Sina oled meie jutuvestja.", "@leeni:Aitäh! Nüüd ma enam ei karda."], "mundid": 2
+        }
+      ]
+    },
+    {
+      "kes": "tuuli", "nimi": "TUULI POSTIPÄEVAD",
+      "ekraan": "MINE POSTKONTORISSE TUULI JUURDE", "tagasi": "MINE TAGASI TUULI JUURDE", "tagasi_haal": "Mine tagasi Tuuli juurde.",
+      "osad": [
+        {
+          "tahvel": "PILDIGA KIRJAD", "pilt": "✉️", "kuula": "@tuuli:Kellele need kirjad lähevad?",
+          "algus": ["@tuuli:Täna on kirjadel pildid nimede asemel.", "@tuuli:Vaata pilti ja leia, kellele kiri läheb."],
+          "sammud": [
+            {"t": "vali", "leht": "KELLE KIRI SEE ON?", "haal": true, "vihje": "@tuuli:Mõtle, kes teeb seda iga päev.", "voorud": [
+              {"k": "@tuuli:Kirjal on sai. Kellele see läheb?", "rida": ["🍞"], "v": [["MUHV", "🐻"], ["LEENI", "🦒"], ["KILPKONN", "🐢"]], "o": 0},
+              {"k": "@tuuli:Kirjal on raamat. Kellele see läheb?", "rida": ["📚"], "v": [["MUHV", "🐻"], ["LEENI", "🦒"], ["KILPKONN", "🐢"]], "o": 1},
+              {"k": "@tuuli:Kirjal on münt. Kellele see läheb?", "rida": ["🪙"], "v": [["MUHV", "🐻"], ["LEENI", "🦒"], ["KILPKONN", "🐢"]], "o": 2}
+            ]}
+          ],
+          "lopp": ["@tuuli:Kõik kirjad on õiges kohas!"],
+          "homme": "@tuuli:Homme sõidan jalgrattaga. Loodan küll, et see on terve!"
+        },
+        {
+          "tahvel": "KATKI RATAS", "pilt": "🚲", "kuula": "@tuuli:Mu jalgratas läks katki!",
+          "algus": ["@tuuli:Oi ei! Mu jalgratas läks katki.", "@tuuli:Ehitaja Tõnu oskab parandada. Too tema käest tööriist."],
+          "sammud": [
+            {"t": "vii", "kellele": [
+              {"kes": "tonu2", "ekraan": "MINE EHITAJA TÕNU JUURDE", "haal": "Mine ehitaja Tõnu juurde Vaekoja ette.", "vastus": "@tonu:Siin on mutrivõti. Vii see Tuulile!", "saad": "🔧"}
+            ]},
+            {"t": "loe", "leht": "MITU ON?", "vihje": "@tuuli:Loeme koos üle. Üks korraga.", "voorud": [
+              {"k": "@tuuli:Tõnu tõi ka uued kellad. Mitu kella siin on?", "e": "🔔", "n": 4},
+              {"k": "@tuuli:Ja mitu haamrit on Tõnul?", "e": "🔨", "n": 3}
+            ]}
+          ],
+          "lopp": ["@tuuli:Ratas on terve! Aitäh sulle!"],
+          "homme": "@tuuli:Homme on mul palju pakke."
+        },
+        {
+          "tahvel": "PAKID", "pilt": "📦", "kuula": "@tuuli:Aita mul pakke sorteerida!",
+          "algus": ["@tuuli:Pakid on eri suurusega.", "@tuuli:Väike pakk läheb peale, suur pakk alla."],
+          "sammud": [
+            {"t": "vali", "leht": "PAKID", "vihje": "@tuuli:Vaata hoolega. Võrdle pakke omavahel.", "voorud": [
+              {"k": "@tuuli:Milline pakk on kõige väiksem?", "v": [["", "📦", 1, 1.0], ["", "📦", 1, 0.45], ["", "📦", 1, 0.75]], "o": 1},
+              {"k": "@tuuli:Milline pakk on kõige suurem?", "v": [["", "📦", 1, 0.6], ["", "📦", 1, 0.4], ["", "📦", 1, 1.0]], "o": 2},
+              {"k": "@tuuli:Millises korvis on kõige rohkem pakke?", "v": [["", "📦", 3], ["", "📦", 5], ["", "📦", 2]], "o": 1}
+            ]}
+          ],
+          "lopp": ["@tuuli:Kõik pakid mahuvad rattale!"],
+          "homme": "@tuuli:Homme on vaja postmarke."
+        },
+        {
+          "tahvel": "POSTMARGID", "pilt": "⭐", "kuula": "@tuuli:Kirjadel on vaja marke!",
+          "algus": ["@tuuli:Igal kirjal peab olema õige arv tähemarke.", "@tuuli:Valged ruudud on tühjad. Seal tähemark veel puudub."],
+          "sammud": [
+            {"t": "vali", "leht": "MITU MARKI PUUDU?", "vihje": "@tuuli:Loe valged ruudud üle.", "voorud": [
+              {"k": "@tuuli:Mitu marki on puudu?", "rida": ["⭐", "⬜", "⬜"], "v": [["1"], ["2"], ["3"]], "o": 1},
+              {"k": "@tuuli:Aga sellel kirjal?", "rida": ["⭐", "⭐", "⭐", "⬜"], "v": [["1"], ["2"], ["4"]], "o": 0},
+              {"k": "@tuuli:Ja sellel kirjal?", "rida": ["⭐", "⬜", "⬜", "⬜", "⬜"], "v": [["3"], ["4"], ["5"]], "o": 1}
+            ]}
+          ],
+          "lopp": ["@tuuli:Kõigil kirjadel on margid!"],
+          "homme": "@tuuli:Homme tuleb üks kiri väga kaugelt."
+        },
+        {
+          "tahvel": "KIRI MERE TAGANT", "pilt": "⛵", "kuula": "@tuuli:Tuli kiri mere tagant!",
+          "algus": ["@tuuli:See kiri tuli laevaga, kaugelt mere tagant!", "@tuuli:Ümbrikul on kroon. See on kuningale!"],
+          "sammud": [
+            {"t": "vii", "ese": "✉️", "kellele": [
+              {"kes": "leopold", "ekraan": "VII KIRI LEOPOLDILE", "haal": "Vii kiri Leopoldile raekoja juurde.", "vastus": "@leopold:Kiri minu vanalt sõbralt! Aitäh, abiline."}
+            ]}
+          ],
+          "lopp": ["@tuuli:Leopold oli nii rõõmus!"],
+          "homme": "@tuuli:Homme on mul eriline päev."
+        },
+        {
+          "tahvel": "TUULI ERILINE PÄEV", "pilt": "🎁", "kuula": "@tuuli:Täna on mul eriline päev!",
+          "algus": ["@tuuli:Täna on mu sünnipäev. Aga keegi ei mäleta.", "@tuuli:Ah, pole hullu. Kas aitad mul pakid ära viia?"],
+          "sammud": [
+            {"t": "vii", "ese": "📦", "kellele": [
+              {"kes": "muhv", "ekraan": "VII PAKK MUHVILE", "haal": "Vii pakk Muhvile.", "vastus": "@muhv:Psst! Me teeme Tuulile üllatuse. Vii talle see tort!", "saad": "🎂"},
+              {"kes": "leeni", "ekraan": "VII PAKK LEENILE", "haal": "Vii pakk Leenile.", "vastus": "@leeni:Ja see kaart on ka Tuulile. Ära ütle talle!", "saad": "✉️"}
+            ]}
+          ],
+          "lopp": ["@tuuli:Tort ja kaart? Mulle?", "@tuuli:Kõik mäletasid! See on mu kõige parem sünnipäev!"], "mundid": 2
+        }
+      ]
+    }
+  ]
+}

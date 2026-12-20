@@ -1,0 +1,814 @@
+{
+ "versioon": 1,
+ "allikas": "tools/saar/kuressaare/lugu/saladus.py",
+ "otsused": [
+  "O-077",
+  "O-279",
+  "O-280"
+ ],
+ "kes": {
+  "klotsu": {
+   "nimi": "Klotsu / jutustaja",
+   "loom": "",
+   "kola": "pro"
+  },
+  "ken": {
+   "nimi": "Kellalööja Ken",
+   "loom": "tiiger",
+   "kola": "rb:-3:0.97:f"
+  },
+  "kustav": {
+   "nimi": "Linnuse valvur Kustav",
+   "loom": "bernhardiini koer",
+   "kola": "sts:Y7Wws77mHwU1uyIE763o"
+  },
+  "ruudi": {
+   "nimi": "Ruudi",
+   "loom": "põrsas (laps)",
+   "kola": "rb:6:1.02"
+  }
+ },
+ "peatykk1": [
+  {
+   "id": "S1a",
+   "pealkiri": "Pahane valvur",
+   "kus": "linnuse värav",
+   "millal": "peatükk 1 avaneb (≈6 palvet tehtud)",
+   "read": [
+    {
+     "kes": "klotsu",
+     "tekst": "Eelmisel korral vilkus linnuse tornis tuli. Lähme uurima!",
+     "ekraan": "EELMISEL KORRAL VILKUS LINNUSE TORNIS TULI. LÄHME UURIMA!",
+     "voti": "Eelmisel korral vilkus linnuse tornis tuli. Lähme uurima!",
+     "markus": "jäljed linnuse poole; lohepoeg sibab kaasa"
+    },
+    {
+     "kes": "kustav",
+     "tekst": "Seis! Kes siin luusib?",
+     "ekraan": "SEIS! KES SIIN LUUSIB?",
+     "voti": "@kustav:Seis! Kes siin luusib?",
+     "markus": "Kustav värava ees, kõrvad längus, saba sirge"
+    },
+    {
+     "kes": "kustav",
+     "tekst": "Keegi sodis minu linnuse müüri täis!",
+     "ekraan": "KEEGI SODIS MINU LINNUSE MÜÜRI TÄIS!",
+     "voti": "@kustav:Keegi sodis minu linnuse müüri täis!",
+     "markus": "müüril värvised kriipsud"
+    },
+    {
+     "kes": "kustav",
+     "tekst": "Kas sina tegid seda?",
+     "ekraan": "KAS SINA TEGID SEDA?",
+     "voti": "@kustav:Kas sina tegid seda?",
+     "markus": ""
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Ei, mina ei teinud. Aga Kustav on väga pahane.",
+     "ekraan": "EI, MINA EI TEINUD. AGA KUSTAV ON VÄGA PAHANE.",
+     "voti": "Ei, mina ei teinud. Aga Kustav on väga pahane.",
+     "markus": "tunde nimetamine"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Pahane olla võib. Aitame tal enne rahuneda.",
+     "ekraan": "PAHANE OLLA VÕIB. AITAME TAL ENNE RAHUNEDA.",
+     "voti": "Pahane olla võib. Aitame tal enne rahuneda.",
+     "markus": "hingamisring (beritiCalm muster)"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Hinga sisse.",
+     "ekraan": "HINGA SISSE.",
+     "voti": "Hinga sisse.",
+     "markus": ""
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Hinga välja.",
+     "ekraan": "HINGA VÄLJA.",
+     "voti": "Hinga välja.",
+     "markus": ""
+    },
+    {
+     "kes": "kustav",
+     "tekst": "Vabandust, et ma karjusin. Ma hoian seda müüri juba nii kaua.",
+     "ekraan": "VABANDUST, ET MA KARJUSIN. MA HOIAN SEDA MÜÜRI JUBA NII KAUA.",
+     "voti": "@kustav:Vabandust, et ma karjusin. Ma hoian seda müüri juba nii kaua.",
+     "markus": "Kustav istub, saba liigub"
+    },
+    {
+     "kes": "kustav",
+     "tekst": "Kui keegi selle ära rikub, läheb mu süda valusaks.",
+     "ekraan": "KUI KEEGI SELLE ÄRA RIKUB, LÄHEB MU SÜDA VALUSAKS.",
+     "voti": "@kustav:Kui keegi selle ära rikub, läheb mu süda valusaks.",
+     "markus": "põhjus: mitte kuri, vaid mures"
+    }
+   ]
+  },
+  {
+   "id": "S1b",
+   "pealkiri": "Jäljed",
+   "kus": "linnuse müür → park",
+   "millal": "pärast rahunemist",
+   "read": [
+    {
+     "kes": "klotsu",
+     "tekst": "Uurime, kes seda tegi. Vaata maas!",
+     "ekraan": "UURIME, KES SEDA TEGI. VAATA MAAS!",
+     "voti": "Uurime, kes seda tegi. Vaata maas!",
+     "markus": "tähelepanu: värvised jäljed rohus"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Lohepoeg nuusutab. Ta leidis midagi!",
+     "ekraan": "LOHEPOEG NUUSUTAB. TA LEIDIS MIDAGI!",
+     "voti": "Lohepoeg nuusutab. Ta leidis midagi!",
+     "markus": "lohe nuusib (O-231 abivõime)"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Need on väikesed sõrajäljed.",
+     "ekraan": "NEED ON VÄIKESED SÕRAJÄLJED.",
+     "voti": "Need on väikesed sõrajäljed.",
+     "markus": "jäljed põõsa taha"
+    },
+    {
+     "kes": "ruudi",
+     "tekst": "Oi! Te leidsite mind.",
+     "ekraan": "OI! TE LEIDSITE MIND.",
+     "voti": "@ruudi:Oi! Te leidsite mind.",
+     "markus": "Ruudi põõsa taga, käpad värvised"
+    },
+    {
+     "kes": "ruudi",
+     "tekst": "Mina joonistasin. Ma ei tahtnud halba teha.",
+     "ekraan": "MINA JOONISTASIN. MA EI TAHTNUD HALBA TEHA.",
+     "voti": "@ruudi:Mina joonistasin. Ma ei tahtnud halba teha.",
+     "markus": ""
+    }
+   ]
+  },
+  {
+   "id": "S1c",
+   "pealkiri": "Miks Ruudi joonistas",
+   "kus": "linnuse müür",
+   "millal": "Ruudi tuleb välja",
+   "read": [
+    {
+     "kes": "ruudi",
+     "tekst": "Ma nägin öösel tornis tuld ja suurt varju!",
+     "ekraan": "MA NÄGIN ÖÖSEL TORNIS TULD JA SUURT VARJU!",
+     "voti": "@ruudi:Ma nägin öösel tornis tuld ja suurt varju!",
+     "markus": "konks peatükk 2"
+    },
+    {
+     "kes": "ruudi",
+     "tekst": "Ma tahtsin seda kõigile näidata. Seepärast joonistasin müürile.",
+     "ekraan": "MA TAHTSIN SEDA KÕIGILE NÄIDATA. SEEPÄRAST JOONISTASIN MÜÜRILE.",
+     "voti": "@ruudi:Ma tahtsin seda kõigile näidata. Seepärast joonistasin müürile.",
+     "markus": "joonistus = suur tiivuline vari"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Ruudi tahtis jagada. Aga müür on Kustava hoida.",
+     "ekraan": "RUUDI TAHTIS JAGADA. AGA MÜÜR ON KUSTAVA HOIDA.",
+     "voti": "Ruudi tahtis jagada. Aga müür on Kustava hoida.",
+     "markus": "mõlemat poolt mõista"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Mida Ruudi saaks teha, et asi korda saaks?",
+     "ekraan": "MIDA RUUDI SAAKS TEHA, ET ASI KORDA SAAKS?",
+     "voti": "Mida Ruudi saaks teha, et asi korda saaks?",
+     "markus": "valik: vabandada ja koos puhastada / ära joosta / vaikida"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Proovime teist teed. Mis Kustava rõõmsaks teeks?",
+     "ekraan": "PROOVIME TEIST TEED. MIS KUSTAVA RÕÕMSAKS TEEKS?",
+     "voti": "Proovime teist teed. Mis Kustava rõõmsaks teeks?",
+     "markus": "vale valik: näidatakse tagajärge (Kustav jääb kurvaks), uus proov"
+    },
+    {
+     "kes": "ruudi",
+     "tekst": "Vabandust, Kustav. Ma pesen müüri puhtaks.",
+     "ekraan": "VABANDUST, KUSTAV. MA PESEN MÜÜRI PUHTAKS.",
+     "voti": "@ruudi:Vabandust, Kustav. Ma pesen müüri puhtaks.",
+     "markus": "heastamine"
+    },
+    {
+     "kes": "kustav",
+     "tekst": "Aitäh, et sa tulid ise ütlema. Pesame koos!",
+     "ekraan": "AITÄH, ET SA TULID ISE ÜTLEMA. PESAME KOOS!",
+     "voti": "@kustav:Aitäh, et sa tulid ise ütlema. Pesame koos!",
+     "markus": ""
+    }
+   ]
+  },
+  {
+   "id": "S1d",
+   "pealkiri": "Müür puhtaks",
+   "kus": "linnuse müür",
+   "millal": "heastamine",
+   "read": [
+    {
+     "kes": "klotsu",
+     "tekst": "Võta käsn. Hõõru müüri, kuni värv kaob.",
+     "ekraan": "VÕTA KÄSN. HÕÕRU MÜÜRI, KUNI VÄRV KAOB.",
+     "voti": "Võta käsn. Hõõru müüri, kuni värv kaob.",
+     "markus": "laps hõõrub sõrmega (lühike, keskendumise järgi 1–3 laiku)"
+    },
+    {
+     "kes": "kustav",
+     "tekst": "Puhas! Müür on jälle ilus.",
+     "ekraan": "PUHAS! MÜÜR ON JÄLLE ILUS.",
+     "voti": "@kustav:Puhas! Müür on jälle ilus.",
+     "markus": ""
+    },
+    {
+     "kes": "kustav",
+     "tekst": "Ruudi, sa joonistad nii hästi. Joonista paberile ja riputame selle värava kõrvale!",
+     "ekraan": "RUUDI, SA JOONISTAD NII HÄSTI. JOONISTA PABERILE JA RIPUTAME SELLE VÄRAVA KÕRVALE!",
+     "voti": "@kustav:Ruudi, sa joonistad nii hästi. Joonista paberile ja riputame selle värava kõrvale!",
+     "markus": "sõbralik lahendus: andekus saab koha"
+    },
+    {
+     "kes": "ruudi",
+     "tekst": "Päriselt? Jess!",
+     "ekraan": "PÄRISELT? JESS!",
+     "voti": "@ruudi:Päriselt? Jess!",
+     "markus": "Ruudi hüppab, pilt värava kõrval"
+    },
+    {
+     "kes": "kustav",
+     "tekst": "Aga see vari tornis... Ka mina olen seda näinud.",
+     "ekraan": "AGA SEE VARI TORNIS... KA MINA OLEN SEDA NÄINUD.",
+     "voti": "@kustav:Aga see vari tornis... Ka mina olen seda näinud.",
+     "markus": "Kustav vaatab torni"
+    },
+    {
+     "kes": "kustav",
+     "tekst": "Linnuse keldris on üks vana kaart. Võib-olla aitab see.",
+     "ekraan": "LINNUSE KELDRIS ON ÜKS VANA KAART. VÕIB-OLLA AITAB SEE.",
+     "voti": "@kustav:Linnuse keldris on üks vana kaart. Võib-olla aitab see.",
+     "markus": "konks peatükk 2: vana kaart"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Uus saladus! Järgmisel korral otsime vana kaardi üles.",
+     "ekraan": "UUS SALADUS! JÄRGMISEL KORRAL OTSIME VANA KAARDI ÜLES.",
+     "voti": "Uus saladus! Järgmisel korral otsime vana kaardi üles.",
+     "markus": "peatüki lõpp, kleebis „KUSTAV“ sõbrakaardile"
+    }
+   ]
+  }
+ ],
+ "peatykk2": [
+  {
+   "id": "S2a",
+   "pealkiri": "Keldri uks",
+   "kus": "linnuse hoov, keldri uks",
+   "millal": "peatükk 2 avaneb (≈6 palvet pärast ptk 1)",
+   "read": [
+    {
+     "kes": "kustav",
+     "tekst": "Siin on keldri uks. Vana kaart peaks olema all keldris.",
+     "ekraan": "SIIN ON KELDRI UKS. VANA KAART PEAKS OLEMA ALL KELDRIS.",
+     "voti": "@kustav:Siin on keldri uks. Vana kaart peaks olema all keldris.",
+     "markus": "raske puituks, Kustav keerab võtit"
+    },
+    {
+     "kes": "ruudi",
+     "tekst": "Seal all on pime. Mul on natuke hirmus.",
+     "ekraan": "SEAL ALL ON PIME. MUL ON NATUKE HIRMUS.",
+     "voti": "@ruudi:Seal all on pime. Mul on natuke hirmus.",
+     "markus": "Ruudi peidab end Klotsu selja taha"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Pimedas võib natuke hirmus olla. See on täiesti okei.",
+     "ekraan": "PIMEDAS VÕIB NATUKE HIRMUS OLLA. SEE ON TÄIESTI OKEI.",
+     "voti": "Pimedas võib natuke hirmus olla. See on täiesti okei.",
+     "markus": "hirmu nimetamine"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Hoiame üksteisel käest kinni ja läheme koos.",
+     "ekraan": "HOIAME ÜKSTEISEL KÄEST KINNI JA LÄHEME KOOS.",
+     "voti": "Hoiame üksteisel käest kinni ja läheme koos.",
+     "markus": "Klotsu ulatab Ruudile käe"
+    },
+    {
+     "kes": "kustav",
+     "tekst": "Võtke taskulamp. Valgus aitab.",
+     "ekraan": "VÕTKE TASKULAMP. VALGUS AITAB.",
+     "voti": "@kustav:Võtke taskulamp. Valgus aitab.",
+     "markus": "taskulamp Klotsu kätte"
+    }
+   ]
+  },
+  {
+   "id": "S2b",
+   "pealkiri": "Taskulambiga keldris",
+   "kus": "linnuse kelder (väike toastseen)",
+   "millal": "taskulamp põleb",
+   "read": [
+    {
+     "kes": "klotsu",
+     "tekst": "Liiguta sõrme. Kuhu sa sõrme viid, sinna paistab valgus.",
+     "ekraan": "LIIGUTA SÕRME. KUHU SA SÕRME VIID, SINNA PAISTAB VALGUS.",
+     "voti": "Liiguta sõrme. Kuhu sa sõrme viid, sinna paistab valgus.",
+     "markus": "taskulambi ring (Taskulambi mängu mall)"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Otsi vanu paberitükke. Need on kaardi osad.",
+     "ekraan": "OTSI VANU PABERITÜKKE. NEED ON KAARDI OSAD.",
+     "voti": "Otsi vanu paberitükke. Need on kaardi osad.",
+     "markus": "tükid peidus tünnide ja kastide vahel"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Leidsid ühe tüki! Otsime edasi.",
+     "ekraan": "LEIDSID ÜHE TÜKI! OTSIME EDASI.",
+     "voti": "Leidsid ühe tüki! Otsime edasi.",
+     "markus": "tükk lendab kotti"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "See on ainult vana kott. Valgusta mujale.",
+     "ekraan": "SEE ON AINULT VANA KOTT. VALGUSTA MUJALE.",
+     "voti": "See on ainult vana kott. Valgusta mujale.",
+     "markus": "vale ese: sõbralik vihje"
+    },
+    {
+     "kes": "ruudi",
+     "tekst": "Vaata, ämblik! Ta teeb võrku.",
+     "ekraan": "VAATA, ÄMBLIK! TA TEEB VÕRKU.",
+     "voti": "@ruudi:Vaata, ämblik! Ta teeb võrku.",
+     "markus": "ämblik on sõbralik, mitte hirmus"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Ämblik kardab meid rohkem kui meie teda. Lähme vaikselt mööda.",
+     "ekraan": "ÄMBLIK KARDAB MEID ROHKEM KUI MEIE TEDA. LÄHME VAIKSELT MÖÖDA.",
+     "voti": "Ämblik kardab meid rohkem kui meie teda. Lähme vaikselt mööda.",
+     "markus": ""
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Kõik tükid on koos! Lähme valguse kätte.",
+     "ekraan": "KÕIK TÜKID ON KOOS! LÄHME VALGUSE KÄTTE.",
+     "voti": "Kõik tükid on koos! Lähme valguse kätte.",
+     "markus": "tükkide arv keskendumise järgi (3–6)"
+    }
+   ]
+  },
+  {
+   "id": "S2c",
+   "pealkiri": "Kaart kokku",
+   "kus": "linnuse hoov",
+   "millal": "tükid leitud",
+   "read": [
+    {
+     "kes": "kustav",
+     "tekst": "Paneme tükid kokku nagu pusle.",
+     "ekraan": "PANEME TÜKID KOKKU NAGU PUSLE.",
+     "voti": "@kustav:Paneme tükid kokku nagu pusle.",
+     "markus": "pusle: servad sobivad (tükke 3–6)"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Pööra tükki. Vaata, kus servad sobivad.",
+     "ekraan": "PÖÖRA TÜKKI. VAATA, KUS SERVAD SOBIVAD.",
+     "voti": "Pööra tükki. Vaata, kus servad sobivad.",
+     "markus": "vihje: sobiv serv helendab"
+    },
+    {
+     "kes": "kustav",
+     "tekst": "Kaart on terve! See on linnuse vana kaart.",
+     "ekraan": "KAART ON TERVE! SEE ON LINNUSE VANA KAART.",
+     "voti": "@kustav:Kaart on terve! See on linnuse vana kaart.",
+     "markus": "kaart suureks"
+    },
+    {
+     "kes": "ruudi",
+     "tekst": "Vaata, tornis on joonistatud tiibadega vari. Nagu minu pildil!",
+     "ekraan": "VAATA, TORNIS ON JOONISTATUD TIIBADEGA VARI. NAGU MINU PILDIL!",
+     "voti": "@ruudi:Vaata, tornis on joonistatud tiibadega vari. Nagu minu pildil!",
+     "markus": "konks: lohekuju kaardil"
+    },
+    {
+     "kes": "kustav",
+     "tekst": "Ja vallikraavi juures on rist. Seal on midagi peidus.",
+     "ekraan": "JA VALLIKRAAVI JUURES ON RIST. SEAL ON MIDAGI PEIDUS.",
+     "voti": "@kustav:Ja vallikraavi juures on rist. Seal on midagi peidus.",
+     "markus": "X vallikraavi müüri ääres"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Sinna saab ainult paadiga. Kas paadisild on juba olemas?",
+     "ekraan": "SINNA SAAB AINULT PAADIGA. KAS PAADISILD ON JUBA OLEMAS?",
+     "voti": "Sinna saab ainult paadiga. Kas paadisild on juba olemas?",
+     "markus": "seos O-281: paadisild"
+    },
+    {
+     "kes": "kustav",
+     "tekst": "Aitäh, et sa olid julge. Ka pimedas.",
+     "ekraan": "AITÄH, ET SA OLID JULGE. KA PIMEDAS.",
+     "voti": "@kustav:Aitäh, et sa olid julge. Ka pimedas.",
+     "markus": "kiitus julguse eest"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Järgmisel korral sõidame paadiga ristini!",
+     "ekraan": "JÄRGMISEL KORRAL SÕIDAME PAADIGA RISTINI!",
+     "voti": "Järgmisel korral sõidame paadiga ristini!",
+     "markus": "peatüki lõpp, kaart läheb Klotsu kotti"
+    }
+   ]
+  }
+ ],
+ "peatykk3": [
+  {
+   "id": "S3a",
+   "pealkiri": "Paadiga ristini",
+   "kus": "paadisild → vallikraav",
+   "millal": "peatükk 3 (≈6 palvet pärast ptk 2; paadisild ehitatud, muidu Augusti paat muulilt)",
+   "read": [
+    {
+     "kes": "klotsu",
+     "tekst": "Võta kaart välja. Rist on vallikraavi teisel kaldal.",
+     "ekraan": "VÕTA KAART VÄLJA. RIST ON VALLIKRAAVI TEISEL KALDAL.",
+     "voti": "Võta kaart välja. Rist on vallikraavi teisel kaldal.",
+     "markus": "kaart ekraani nurgas, Klotsu täpp liigub"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Sõua mööda vallikraavi. Vaata kaarti, kuhu edasi.",
+     "ekraan": "SÕUA MÖÖDA VALLIKRAAVI. VAATA KAARTI, KUHU EDASI.",
+     "voti": "Sõua mööda vallikraavi. Vaata kaarti, kuhu edasi.",
+     "markus": "kaardi lugemine: suunanooled vees"
+    },
+    {
+     "kes": "ruudi",
+     "tekst": "Pöörame silla juures. Kaardil on seal käänak!",
+     "ekraan": "PÖÖRAME SILLA JUURES. KAARDIL ON SEAL KÄÄNAK!",
+     "voti": "@ruudi:Pöörame silla juures. Kaardil on seal käänak!",
+     "markus": "Ruudi on paadis kaasas"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Siin see on! Müüris on väike uks.",
+     "ekraan": "SIIN SEE ON! MÜÜRIS ON VÄIKE UKS.",
+     "voti": "Siin see on! Müüris on väike uks.",
+     "markus": "samblaga kaetud uks veepiiril"
+    }
+   ]
+  },
+  {
+   "id": "S3b",
+   "pealkiri": "Mustriga uks",
+   "kus": "salauks",
+   "millal": "paat seisab ukse ees",
+   "read": [
+    {
+     "kes": "klotsu",
+     "tekst": "Uksel on kivid mustriga. Üks kivi on puudu.",
+     "ekraan": "UKSEL ON KIVID MUSTRIGA. ÜKS KIVI ON PUUDU.",
+     "voti": "Uksel on kivid mustriga. Üks kivi on puudu.",
+     "markus": "järjestus: muster (raskus keskendumise järgi)"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Vaata mustrit algusest. Mis kordub?",
+     "ekraan": "VAATA MUSTRIT ALGUSEST. MIS KORDUB?",
+     "voti": "Vaata mustrit algusest. Mis kordub?",
+     "markus": "vale vastus: muster vilgub"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Klõps! Uks avaneb.",
+     "ekraan": "KLÕPS! UKS AVANEB.",
+     "voti": "Klõps! Uks avaneb.",
+     "markus": "kivi klõpsatab, uks narksub lahti"
+    },
+    {
+     "kes": "ruudi",
+     "tekst": "Seal sees on pime. Aga ma ei karda enam nii väga.",
+     "ekraan": "SEAL SEES ON PIME. AGA MA EI KARDA ENAM NII VÄGA.",
+     "voti": "@ruudi:Seal sees on pime. Aga ma ei karda enam nii väga.",
+     "markus": "eelmise peatüki julgus kasvas"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Tubli, Ruudi. Julgus kasvab, kui me teeme midagi koos.",
+     "ekraan": "TUBLI, RUUDI. JULGUS KASVAB, KUI ME TEEME MIDAGI KOOS.",
+     "voti": "Tubli, Ruudi. Julgus kasvab, kui me teeme midagi koos.",
+     "markus": ""
+    }
+   ]
+  },
+  {
+   "id": "S3c",
+   "pealkiri": "Leid",
+   "kus": "salaukse taga väike koobas",
+   "millal": "uks lahti",
+   "read": [
+    {
+     "kes": "klotsu",
+     "tekst": "Vaata! Suur munakoor ja kuldne sulg.",
+     "ekraan": "VAATA! SUUR MUNAKOOR JA KULDNE SULG.",
+     "voti": "Vaata! Suur munakoor ja kuldne sulg.",
+     "markus": "koore tükid, sulg helendab"
+    },
+    {
+     "kes": "ruudi",
+     "tekst": "See koor on palju suurem kui meie lohe muna!",
+     "ekraan": "SEE KOOR ON PALJU SUUREM KUI MEIE LOHE MUNA!",
+     "voti": "@ruudi:See koor on palju suurem kui meie lohe muna!",
+     "markus": "võrdlemine: suur ja väike"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Siin on kunagi koorunud üks suur lohe.",
+     "ekraan": "SIIN ON KUNAGI KOORUNUD ÜKS SUUR LOHE.",
+     "voti": "Siin on kunagi koorunud üks suur lohe.",
+     "markus": ""
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Sulg helendab ja näitab raekoja torni poole.",
+     "ekraan": "SULG HELENDAB JA NÄITAB RAEKOJA TORNI POOLE.",
+     "voti": "Sulg helendab ja näitab raekoja torni poole.",
+     "markus": "sulg pöörab end nagu kompassinõel"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Järgmisel korral lähme raekoja torni!",
+     "ekraan": "JÄRGMISEL KORRAL LÄHME RAEKOJA TORNI!",
+     "voti": "Järgmisel korral lähme raekoja torni!",
+     "markus": "peatüki lõpp, sulg Avastuste raamatusse"
+    }
+   ]
+  }
+ ],
+ "peatykk4": [
+  {
+   "id": "S4a",
+   "pealkiri": "Pahane kellalööja",
+   "kus": "raekoja torn",
+   "millal": "peatükk 4",
+   "read": [
+    {
+     "kes": "ken",
+     "tekst": "Jälle! Kell jäi jälle seisma!",
+     "ekraan": "JÄLLE! KELL JÄI JÄLLE SEISMA!",
+     "voti": "@ken:Jälle! Kell jäi jälle seisma!",
+     "markus": "Ken torni trepil, haamer käes, saba vehib"
+    },
+    {
+     "kes": "ken",
+     "tekst": "Ma parandan ja parandan, aga öösel läheb kell ikka katki!",
+     "ekraan": "MA PARANDAN JA PARANDAN, AGA ÖÖSEL LÄHEB KELL IKKA KATKI!",
+     "voti": "@ken:Ma parandan ja parandan, aga öösel läheb kell ikka katki!",
+     "markus": "pahameel"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Ken on pahane, sest tema töö läheb ikka ja jälle katki.",
+     "ekraan": "KEN ON PAHANE, SEST TEMA TÖÖ LÄHEB IKKA JA JÄLLE KATKI.",
+     "voti": "Ken on pahane, sest tema töö läheb ikka ja jälle katki.",
+     "markus": "tunde nimetamine"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Loeme koos viieni. Iga numbriga hingame aeglaselt.",
+     "ekraan": "LOEME KOOS VIIENI. IGA NUMBRIGA HINGAME AEGLASELT.",
+     "voti": "Loeme koos viieni. Iga numbriga hingame aeglaselt.",
+     "markus": "uus rahunemisviis: loendamine 1–5"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Üks. Kaks. Kolm. Neli. Viis.",
+     "ekraan": "ÜKS. KAKS. KOLM. NELI. VIIS.",
+     "voti": "Üks. Kaks. Kolm. Neli. Viis.",
+     "markus": "numbrid ilmuvad ükshaaval"
+    },
+    {
+     "kes": "ken",
+     "tekst": "Aitäh. Nüüd ma saan jälle mõelda.",
+     "ekraan": "AITÄH. NÜÜD MA SAAN JÄLLE MÕELDA.",
+     "voti": "@ken:Aitäh. Nüüd ma saan jälle mõelda.",
+     "markus": ""
+    }
+   ]
+  },
+  {
+   "id": "S4b",
+   "pealkiri": "Kella sees",
+   "kus": "tornikella sisemus",
+   "millal": "Ken rahunenud",
+   "read": [
+    {
+     "kes": "klotsu",
+     "tekst": "Vaata, siin on hammasratta vahel suur sulg!",
+     "ekraan": "VAATA, SIIN ON HAMMASRATTA VAHEL SUUR SULG!",
+     "voti": "Vaata, siin on hammasratta vahel suur sulg!",
+     "markus": "sama kuldne sulg nagu koopas"
+    },
+    {
+     "kes": "ken",
+     "tekst": "Keegi käib öösiti siin. Tema tiivad puudutavad rattaid.",
+     "ekraan": "KEEGI KÄIB ÖÖSITI SIIN. TEMA TIIVAD PUUDUTAVAD RATTAID.",
+     "voti": "@ken:Keegi käib öösiti siin. Tema tiivad puudutavad rattaid.",
+     "markus": ""
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Võta sulg ära ja pane rattad õigesse kohta.",
+     "ekraan": "VÕTA SULG ÄRA JA PANE RATTAD ÕIGESSE KOHTA.",
+     "voti": "Võta sulg ära ja pane rattad õigesse kohta.",
+     "markus": "laps lohistab rattad (sobivad hambad)"
+    },
+    {
+     "kes": "ken",
+     "tekst": "Kell käib! Nüüd paneme ta õigeks.",
+     "ekraan": "KELL KÄIB! NÜÜD PANEME TA ÕIGEKS.",
+     "voti": "@ken:Kell käib! Nüüd paneme ta õigeks.",
+     "markus": "tornikella ülesanne (palved.py tornikell)"
+    }
+   ]
+  },
+  {
+   "id": "S4c",
+   "pealkiri": "Vari lendab välja",
+   "kus": "raekoja torni tipp",
+   "millal": "kell lööb",
+   "read": [
+    {
+     "kes": "klotsu",
+     "tekst": "Kell lööb! Kuula!",
+     "ekraan": "KELL LÖÖB! KUULA!",
+     "voti": "Kell lööb! Kuula!",
+     "markus": "BIMM-BOMM, tuvid"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Vaata üles! Luugist lendab välja suur tiivuline vari!",
+     "ekraan": "VAATA ÜLES! LUUGIST LENDAB VÄLJA SUUR TIIVULINE VARI!",
+     "voti": "Vaata üles! Luugist lendab välja suur tiivuline vari!",
+     "markus": "suur lohe-ema siluett taevas, aeglane ja ilus"
+    },
+    {
+     "kes": "ruudi",
+     "tekst": "See on see vari, mille ma joonistasin!",
+     "ekraan": "SEE ON SEE VARI, MILLE MA JOONISTASIN!",
+     "voti": "@ruudi:See on see vari, mille ma joonistasin!",
+     "markus": ""
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "See on suur lohe! Ta lendab linnuse torni poole.",
+     "ekraan": "SEE ON SUUR LOHE! TA LENDAB LINNUSE TORNI POOLE.",
+     "voti": "See on suur lohe! Ta lendab linnuse torni poole.",
+     "markus": "lohepoeg piiksub ja vaatab järele"
+    },
+    {
+     "kes": "ken",
+     "tekst": "Nüüd ma tean, miks kell seisma jäi. Lohe soojendas end kella juures.",
+     "ekraan": "NÜÜD MA TEAN, MIKS KELL SEISMA JÄI. LOHE SOOJENDAS END KELLA JUURES.",
+     "voti": "@ken:Nüüd ma tean, miks kell seisma jäi. Lohe soojendas end kella juures.",
+     "markus": "mõistmine: keegi ei teinud seda pahatahtlikult"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Järgmisel korral ronime linnuse torni!",
+     "ekraan": "JÄRGMISEL KORRAL RONIME LINNUSE TORNI!",
+     "voti": "Järgmisel korral ronime linnuse torni!",
+     "markus": "peatüki lõpp"
+    }
+   ]
+  }
+ ],
+ "peatykk5": [
+  {
+   "id": "S5a",
+   "pealkiri": "Torni tippu",
+   "kus": "linnuse torn",
+   "millal": "peatükk 5 (lohe järk 3: lohe oskab natuke lennata)",
+   "read": [
+    {
+     "kes": "kustav",
+     "tekst": "Torni trepp on vana ja ülevalt katki. Edasi ma ei saa.",
+     "ekraan": "TORNI TREPP ON VANA JA ÜLEVALT KATKI. EDASI MA EI SAA.",
+     "voti": "@kustav:Torni trepp on vana ja ülevalt katki. Edasi ma ei saa.",
+     "markus": "trepp lõpeb, auk"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Meie lohe oskab nüüd lennata! Ta aitab meid üles.",
+     "ekraan": "MEIE LOHE OSKAB NÜÜD LENNATA! TA AITAB MEID ÜLES.",
+     "voti": "Meie lohe oskab nüüd lennata! Ta aitab meid üles.",
+     "markus": "lohe kasvanud (raamatud), laps hoiab kaela ümbert"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Hoia kõvasti. Lohe lehvitab tiibu!",
+     "ekraan": "HOIA KÕVASTI. LOHE LEHVITAB TIIBU!",
+     "voti": "Hoia kõvasti. Lohe lehvitab tiibu!",
+     "markus": "lühike lend torni tippu"
+    }
+   ]
+  },
+  {
+   "id": "S5b",
+   "pealkiri": "Lohepesa",
+   "kus": "linnuse torni tipp",
+   "millal": "üleval",
+   "read": [
+    {
+     "kes": "klotsu",
+     "tekst": "Siin on suur pesa. Soe ja hubane.",
+     "ekraan": "SIIN ON SUUR PESA. SOE JA HUBANE.",
+     "voti": "Siin on suur pesa. Soe ja hubane.",
+     "markus": "pesa okstest ja sulgedest, vaade linnale"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Pesas on kiri! Loeme selle koos.",
+     "ekraan": "PESAS ON KIRI! LOEME SELLE KOOS.",
+     "voti": "Pesas on kiri! Loeme selle koos.",
+     "markus": "kiri suurte tähtedega, lugemisülesanne (sõnad keskendumise järgi)"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Kallis poeg. Ma pidin lendama Abruka saarele.",
+     "ekraan": "KALLIS POEG. MA PIDIN LENDAMA ABRUKA SAARELE.",
+     "voti": "Kallis poeg. Ma pidin lendama Abruka saarele.",
+     "markus": "lohe-ema kiri, rida 1"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Ma käisin igal ööl sind vaatamas. Su muna oli turvalises kohas.",
+     "ekraan": "MA KÄISIN IGAL ÖÖL SIND VAATAMAS. SU MUNA OLI TURVALISES KOHAS.",
+     "voti": "Ma käisin igal ööl sind vaatamas. Su muna oli turvalises kohas.",
+     "markus": "rida 2"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Kui sa oled suur ja tugev, tule mulle külla. Sinu ema.",
+     "ekraan": "KUI SA OLED SUUR JA TUGEV, TULE MULLE KÜLLA. SINU EMA.",
+     "voti": "Kui sa oled suur ja tugev, tule mulle külla. Sinu ema.",
+     "markus": "rida 3"
+    }
+   ]
+  },
+  {
+   "id": "S5c",
+   "pealkiri": "Igatsus",
+   "kus": "torni tipp",
+   "millal": "kiri loetud",
+   "read": [
+    {
+     "kes": "klotsu",
+     "tekst": "Lohepoeg on kurb. Ta igatseb oma ema.",
+     "ekraan": "LOHEPOEG ON KURB. TA IGATSEB OMA EMA.",
+     "voti": "Lohepoeg on kurb. Ta igatseb oma ema.",
+     "markus": "lohe vaatab merele, pea maas"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Kui keegi on kurb, võib teda kallistada ja lihtsalt kõrval olla.",
+     "ekraan": "KUI KEEGI ON KURB, VÕIB TEDA KALLISTADA JA LIHTSALT KÕRVAL OLLA.",
+     "voti": "Kui keegi on kurb, võib teda kallistada ja lihtsalt kõrval olla.",
+     "markus": "laps kallistab lohe (puudutus)"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Kurbus läheb vaikselt üle, kui sõber on kõrval.",
+     "ekraan": "KURBUS LÄHEB VAIKSELT ÜLE, KUI SÕBER ON KÕRVAL.",
+     "voti": "Kurbus läheb vaikselt üle, kui sõber on kõrval.",
+     "markus": "lohe nühib lapse kätt"
+    },
+    {
+     "kes": "kustav",
+     "tekst": "Nüüd on saladus lahendatud. Aitäh sulle, julge abiline!",
+     "ekraan": "NÜÜD ON SALADUS LAHENDATUD. AITÄH SULLE, JULGE ABILINE!",
+     "voti": "@kustav:Nüüd on saladus lahendatud. Aitäh sulle, julge abiline!",
+     "markus": "Kustav all hoovis lehvitab"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Lohe kasvab veel. Siis lendame koos Abruka saarele!",
+     "ekraan": "LOHE KASVAB VEEL. SIIS LENDAME KOOS ABRUKA SAARELE!",
+     "voti": "Lohe kasvab veel. Siis lendame koos Abruka saarele!",
+     "markus": "retked avanevad, kaardile tuleb Saaremaa"
+    }
+   ]
+  }
+ ],
+ "kava": []
+}

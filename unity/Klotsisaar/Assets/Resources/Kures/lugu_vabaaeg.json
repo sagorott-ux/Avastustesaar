@@ -1,0 +1,234 @@
+{
+ "versioon": 1,
+ "allikas": "tools/saar/kuressaare/lugu/vabaaeg.py",
+ "otsused": [
+  "O-280",
+  "O-281"
+ ],
+ "tegevused": [
+  {
+   "id": "paat",
+   "nimi": "PAADISÕIT",
+   "kus": "vallikraav paadisillast",
+   "avaneb": "paadisild ehitatud (linn.py)",
+   "read": [
+    {
+     "kes": "august",
+     "tekst": "Paat on valmis. Istu sisse ja sõua!",
+     "ekraan": "PAAT ON VALMIS. ISTU SISSE JA SÕUA!",
+     "voti": "@august:Paat on valmis. Istu sisse ja sõua!",
+     "markus": "kaks suurt aerunuppu (kumbki käsi)"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Vaata vett. Seal ujub kala!",
+     "ekraan": "VAATA VETT. SEAL UJUB KALA!",
+     "voti": "Vaata vett. Seal ujub kala!",
+     "markus": "kalad, pardid, vesiroosid"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Müüri ääres on midagi kuldset. Sõua lähemale!",
+     "ekraan": "MÜÜRI ÄÄRES ON MIDAGI KULDSET. SÕUA LÄHEMALE!",
+     "voti": "Müüri ääres on midagi kuldset. Sõua lähemale!",
+     "markus": "peidetud asi Avastuste raamatusse"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Pardid tulevad paadi juurde. Nad tahavad seltsi.",
+     "ekraan": "PARDID TULEVAD PAADI JUURDE. NAD TAHAVAD SELTSI.",
+     "voti": "Pardid tulevad paadi juurde. Nad tahavad seltsi.",
+     "markus": "pardipered sõidavad järel"
+    }
+   ]
+  },
+  {
+   "id": "kala",
+   "nimi": "KALAPÜÜK",
+   "kus": "muul sadamas (hiljem ka vallikraav)",
+   "avaneb": "pärast esimest paadisõitu",
+   "read": [
+    {
+     "kes": "august",
+     "tekst": "Viska õng vette ja oota rahulikult.",
+     "ekraan": "VISKA ÕNG VETTE JA OOTA RAHULIKULT.",
+     "voti": "@august:Viska õng vette ja oota rahulikult.",
+     "markus": "ootamine = rahu harjutus (ujuk kõigub)"
+    },
+    {
+     "kes": "august",
+     "tekst": "Ujuk tõmbab! Nüüd tõmba õng üles!",
+     "ekraan": "UJUK TÕMBAB! NÜÜD TÕMBA ÕNG ÜLES!",
+     "voti": "@august:Ujuk tõmbab! Nüüd tõmba õng üles!",
+     "markus": "laps tõmbab sõrmega üles"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Sa püüdsid kala! Viime selle lohele.",
+     "ekraan": "SA PÜÜDSID KALA! VIIME SELLE LOHELE.",
+     "voti": "Sa püüdsid kala! Viime selle lohele.",
+     "markus": "kala ämbrisse; lohe rõõmustab"
+    },
+    {
+     "kes": "august",
+     "tekst": "Seekord jäi kala tulemata. Kala ujub vabalt edasi.",
+     "ekraan": "SEEKORD JÄI KALA TULEMATA. KALA UJUB VABALT EDASI.",
+     "voti": "@august:Seekord jäi kala tulemata. Kala ujub vabalt edasi.",
+     "markus": "tühi õng: sõbralik, mitte kaotus"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Mitu kala on ämbris?",
+     "ekraan": "MITU KALA ON ÄMBRIS?",
+     "voti": "Mitu kala on ämbris?",
+     "markus": "loendamine (valikuline)"
+    }
+   ]
+  },
+  {
+   "id": "rand",
+   "nimi": "RAND",
+   "kus": "linna rand",
+   "avaneb": "pärast vaba aja avanemist",
+   "read": [
+    {
+     "kes": "klotsu",
+     "tekst": "Ehitame liivast lossi!",
+     "ekraan": "EHITAME LIIVAST LOSSI!",
+     "voti": "Ehitame liivast lossi!",
+     "markus": "liivaklotsid, laps laob"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Laine tuli ja viis lossi tipu kaasa. Ehitame uue!",
+     "ekraan": "LAINE TULI JA VIIS LOSSI TIPU KAASA. EHITAME UUE!",
+     "voti": "Laine tuli ja viis lossi tipu kaasa. Ehitame uue!",
+     "markus": "laine on mäng, mitte kaotus"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Rannas on kivikesi ja karpe. Korja ilusaid!",
+     "ekraan": "RANNAS ON KIVIKESI JA KARPE. KORJA ILUSAID!",
+     "voti": "Rannas on kivikesi ja karpe. Korja ilusaid!",
+     "markus": "kogumine kotti"
+    }
+   ]
+  },
+  {
+   "id": "fotojaht",
+   "nimi": "FOTOJAHT",
+   "kus": "kogu linn",
+   "avaneb": "kohe vaba aja alguses",
+   "read": [
+    {
+     "kes": "klotsu",
+     "tekst": "Võta kaamera. Leia viis punast asja!",
+     "ekraan": "VÕTA KAAMERA. LEIA VIIS PUNAST ASJA!",
+     "voti": "Võta kaamera. Leia viis punast asja!",
+     "markus": "ülesanne vahetub: punane, ümar, loom, number, täht"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Klõps! Hea pilt!",
+     "ekraan": "KLÕPS! HEA PILT!",
+     "voti": "Klõps! Hea pilt!",
+     "markus": ""
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "See ei ole punane. Otsi veel!",
+     "ekraan": "SEE EI OLE PUNANE. OTSI VEEL!",
+     "voti": "See ei ole punane. Otsi veel!",
+     "markus": "sõbralik vihje"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Kõik pildid on olemas! Need lähevad sinu albumisse.",
+     "ekraan": "KÕIK PILDID ON OLEMAS! NEED LÄHEVAD SINU ALBUMISSE.",
+     "voti": "Kõik pildid on olemas! Need lähevad sinu albumisse.",
+     "markus": "album kodus"
+    }
+   ]
+  },
+  {
+   "id": "lend",
+   "nimi": "LOHEGA LEND",
+   "kus": "üle linna",
+   "avaneb": "lohe torn ehitatud + lohe järk 3",
+   "read": [
+    {
+     "kes": "klotsu",
+     "tekst": "Hoia kõvasti kinni! Lohe tõuseb lendu.",
+     "ekraan": "HOIA KÕVASTI KINNI! LOHE TÕUSEB LENDU.",
+     "voti": "Hoia kõvasti kinni! Lohe tõuseb lendu.",
+     "markus": "sujuv tõus, tuul"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Vaata alla! Seal on Raekoja plats ja meie roheline maja.",
+     "ekraan": "VAATA ALLA! SEAL ON RAEKOJA PLATS JA MEIE ROHELINE MAJA.",
+     "voti": "Vaata alla! Seal on Raekoja plats ja meie roheline maja.",
+     "markus": "linn ülevalt, maamärgid helendavad"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Lenda läbi pilvede ringi!",
+     "ekraan": "LENDA LÄBI PILVEDE RINGI!",
+     "voti": "Lenda läbi pilvede ringi!",
+     "markus": "kuldsed rõngad (ilma kellata)"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Lohe on väsinud. Laskume torni puhkama.",
+     "ekraan": "LOHE ON VÄSINUD. LASKUME TORNI PUHKAMA.",
+     "voti": "Lohe on väsinud. Laskume torni puhkama.",
+     "markus": "pehme maandumine"
+    }
+   ]
+  },
+  {
+   "id": "aed",
+   "nimi": "AED",
+   "kus": "kodu hoov",
+   "avaneb": "kohe",
+   "read": [
+    {
+     "kes": "klotsu",
+     "tekst": "Pane seeme mulda ja kasta.",
+     "ekraan": "PANE SEEME MULDA JA KASTA.",
+     "voti": "Pane seeme mulda ja kasta.",
+     "markus": "kasvab päris aja järgi, midagi ei närbu"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Vaata, seemnest kasvas taim!",
+     "ekraan": "VAATA, SEEMNEST KASVAS TAIM!",
+     "voti": "Vaata, seemnest kasvas taim!",
+     "markus": "järgmisel korral"
+    }
+   ]
+  },
+  {
+   "id": "lopp",
+   "nimi": "TEENITUD AEG LÄBI",
+   "kus": "kus laps parasjagu on",
+   "avaneb": "teenitud aeg otsas",
+   "read": [
+    {
+     "kes": "klotsu",
+     "tekst": "Vaba aeg hakkab läbi saama. Teeme veel ühe asja ja siis läheme tahvli juurde.",
+     "ekraan": "VABA AEG HAKKAB LÄBI SAAMA. TEEME VEEL ÜHE ASJA JA SIIS LÄHEME TAHVLI JUURDE.",
+     "voti": "Vaba aeg hakkab läbi saama. Teeme veel ühe asja ja siis läheme tahvli juurde.",
+     "markus": "eelhoiatus, kokkulepe nähtav"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Aitäh, et tulid! Tahvlil ootavad uued palved.",
+     "ekraan": "AITÄH, ET TULID! TAHVLIL OOTAVAD UUED PALVED.",
+     "voti": "Aitäh, et tulid! Tahvlil ootavad uued palved.",
+     "markus": "sõbralik üleminek, mitte järsk lõpp"
+    }
+   ]
+  }
+ ]
+}

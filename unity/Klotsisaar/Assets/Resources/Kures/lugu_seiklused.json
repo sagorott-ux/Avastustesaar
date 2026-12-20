@@ -1,0 +1,1904 @@
+{
+ "versioon": 1,
+ "allikas": "Claude 05.12 (O-300): suurseiklused – iga peatükk on üks päev, algab hommikuuudisega. Hääled Voice/index_seiklused (täht c)",
+ "seiklused": [
+  {
+   "id": "varjud",
+   "nimi": "PÕGENENUD VARJUD",
+   "kleebis": "🏮",
+   "peatykid": [
+    {
+     "uudis": {
+      "e": "🐰",
+      "vari": true,
+      "pealkiri": "KÕIK VARJUD KADUSID!",
+      "lause": "@tuuli:Täna öösel kadusid linnast kõik varjud. Isegi minu oma!"
+     },
+     "read": [
+      "Vaata maha. Sul pole varju!",
+      "Lohepoeg nuusutab. Ta tunneb kellegi lõhna.",
+      "@varjuke:Oi! Sa leidsid mu üles.",
+      "Varjuke on hirmul. Ta väriseb.",
+      "Hingame koos. Siis on Varjukesel parem.",
+      "@varjuke:Aitäh. Ma olen sinu vari. Aga ma ei julge tagasi tulla.",
+      "@varjuke:Ma näitan sulle teiste varje. Arva ära, kelle oma see on!",
+      "Kelle vari see on?",
+      "Proovi veel. Vaata kõrvu ja kuju.",
+      "@varjuke:Homme viin su teiste varjude juurde. Tule kindlasti!"
+     ]
+    },
+    {
+     "uudis": {
+      "e": "🌑",
+      "pealkiri": "VARJE NÄHTI PARGIS",
+      "lause": "@tuuli:Öösel nähti musti kujusid. Need hiilisid majade vahel!"
+     },
+     "read": [
+      "@varjuke:Teised varjud peitsid end siia. Otsime nad üles!",
+      "Puuduta varju, kui sa seda näed.",
+      "@vari:Sa leidsid mu!",
+      "Mitu varju me leidsime?",
+      "@varjuke:Nüüd räägin sulle saladuse.",
+      "@varjuke:Öösel kustus linnuse tornis tuli. Läks väga pimedaks.",
+      "@varjuke:Pimedas me kartsime ja jooksime ära. Me ei leidnud oma omanikke.",
+      "Varjud ei olnudki pahad. Nad olid lihtsalt hirmul.",
+      "@varjuke:Homme süütame tornis tule. Siis saame kõik koju!"
+     ]
+    },
+    {
+     "uudis": {
+      "e": "🏰",
+      "pealkiri": "LINNUSE TORNIS ON PIME",
+      "lause": "@tuuli:Linnuse tornis ei põle tuli. Öösel on terve linn pime!"
+     },
+     "read": [
+      "@varjuke:Täna süütame linnuse tornis tule!",
+      "Pane laternad ritta. Kõige väiksemast kõige suuremani.",
+      "Leia kõige väiksem latern.",
+      "Laternad põlevad! Aga torni tuli on liiga kõrgel.",
+      "@hiirevari:Piiks! Ma olen kõige väiksem vari. Ma tean, kuidas üles saab!",
+      "Hiirevari näitab teed. Lohepoeg lendab torni.",
+      "Lohepoeg puhub tuld!",
+      "Tuli põleb! Varjud jooksevad koju.",
+      "Vaata maha. Su vari on tagasi!",
+      "@varjuke:Aitäh, sõber. Nüüd ma enam ei karda.",
+      "Kõige väiksem vari aitas kõiki. Ka väike võib olla väga vapper!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "haaletu",
+   "nimi": "HÄÄLETU LINN",
+   "kleebis": "🔔",
+   "peatykid": [
+    {
+     "uudis": {
+      "e": "👂",
+      "pealkiri": "LINNAS POLE ÜHTEGI HÄÄLT",
+      "lause": "Tuuli tahab uudist lugeda, aga tal pole häält! Linnast on kadunud kõik hääled.",
+      "vaikne": true
+     },
+     "read": [
+      "Kuula. Linnas on täiesti vaikne.",
+      "Linnud ei laula ja kell ei löö. Keegi ei saa rääkida.",
+      "Muhv tahab midagi öelda. Ta näitab pilti. Mida ta tahab?",
+      "Õige! Muhv tahab saia küpsetada, aga ahi ei sisise.",
+      "Vaata! Maas on helendavad noodid.",
+      "Puuduta noote. Iga noot on üks kadunud hääl.",
+      "Lohepoeg nuusutab. Noodid viivad sinnapoole.",
+      "@kaja:Kaja... kaja... kaja...",
+      "Keegi kordab ainult viimast sõna. See on Kaja!",
+      "Kaja hoiab käes purki. Purgis on linna hääled!",
+      "Kaja ehmatas ja jooksis ära. Homme otsime ta üles."
+     ]
+    },
+    {
+     "uudis": {
+      "e": "🍯",
+      "pealkiri": "KES VARASTAS HÄÄLED?",
+      "lause": "Hääled on endiselt kadunud. Öösel nähti kedagi purgiga linnuse vallikraavi ääres.",
+      "vaikne": true
+     },
+     "read": [
+      "Lohepoeg nuusutab. Kaja lõhn viib vallikraavi äärde.",
+      "@kaja:Ära tule! Ma ei anna purki ära!",
+      "Kaja on hirmul. Hingame koos rahulikult.",
+      "@kaja:Sa oled lahke. Mängime minu mängu!",
+      "Kuula, mis järjekorras kellad helisevad. Siis korda!",
+      "Kuula veel kord.",
+      "@kaja:Sa kuulad nii hästi! Ma räägin sulle saladuse.",
+      "@kaja:Mul pole oma häält. Ma oskan ainult teisi korrata.",
+      "@kaja:Homme on mu sünnipäev. Ma tahtsin endale ka ilusat häält.",
+      "Kaja ei olnudki paha. Ta oli lihtsalt üksik.",
+      "Homme teeme Kajale üllatuse!"
+     ]
+    },
+    {
+     "uudis": {
+      "e": "🎂",
+      "pealkiri": "SALAJANE SÜNNIPÄEV",
+      "lause": "Tuuli ei saa rääkida, aga ta naeratab. Täna on kellegi sünnipäev!",
+      "vaikne": true
+     },
+     "read": [
+      "Kutsume kõik Kaja sünnipäevale. Puuduta neid, keda kutsud.",
+      "Mitu külalist tuleb?",
+      "Kõik on koos. Kaja, tule välja!",
+      "@kaja:Kas see on minu jaoks?",
+      "Kaja avab purgi. Hääled lendavad koju!",
+      "Linnud laulavad! Kell lööb! Kõik saavad jälle rääkida!",
+      "Kajale meeldib kella hääl. Leia kell!",
+      "@kaja:Ding-dong! See on minu oma hääl! Aitäh, sõbrad!",
+      "Kaja ei tahtnud hääli varastada. Ta tahtis lihtsalt sõpru.",
+      "Kõige parem kingitus on sõber."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "raamat",
+   "nimi": "RAAMATUST VÄLJA",
+   "kleebis": "📖",
+   "peatykid": [
+    {
+     "uudis": {
+      "e": "📖",
+      "pealkiri": "RAAMATUD ON TÜHJAD",
+      "lause": "Leeni avas hommikul oma lemmikraamatu. Lehed olid tühjad! Keegi on raamatust välja hüpanud."
+     },
+     "sammud": [
+      {
+       "t": "kohtu",
+       "kes": "leeni",
+       "r": [
+        "@leeni:Appi! Mu lemmikraamat on tühi.",
+        "@leeni:Rebane Repsik hüppas raamatust välja. Ja tuul puhus lehed laiali!"
+       ],
+       "ekraan": "MINE LEENI JUURDE",
+       "haal": "Mine Leeni juurde raamatukokku."
+      },
+      {
+       "t": "puuduta",
+       "e": "📝",
+       "r": [
+        "Korjame lehed kokku. Puuduta iga lehte."
+       ],
+       "mitu": "Mitu lehte sa leidsid?",
+       "min": 3,
+       "max": 6
+      },
+      {
+       "t": "kohtu",
+       "kes": "leeni",
+       "r": [
+        "@leeni:Aitäh! Aga lugu ei saa olla ilma Repsikuta.",
+        "@leeni:Palun leia Repsik üles."
+       ]
+      },
+      {
+       "t": "olend",
+       "id": "repsik",
+       "kus": "peidus",
+       "tuju": -1
+      },
+      {
+       "t": "otsi",
+       "ekraan": "OTSI REBAST",
+       "haal": "Lohepoeg nuusutab. Leia rebane üles."
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@repsik:Ära tule! Ma ei taha raamatusse tagasi!"
+       ]
+      },
+      {
+       "t": "jookse"
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Repsik jooksis ära. Homme proovime temaga rääkida."
+       ]
+      }
+     ]
+    },
+    {
+     "uudis": {
+      "e": "🦊",
+      "pealkiri": "REBANE PARGIS",
+      "lause": "Linnas nähti punast rebast. Ta peitis end põõsasse ja oli väga kurb."
+     },
+     "sammud": [
+      {
+       "t": "talk",
+       "r": [
+        "Lohepoeg nuusutab. Repsiku lõhn on veel värske."
+       ]
+      },
+      {
+       "t": "olend",
+       "id": "repsik",
+       "kus": "peidus",
+       "tuju": -1
+      },
+      {
+       "t": "otsi",
+       "ekraan": "OTSI REPSIKUT",
+       "haal": "Otsi Repsik üles."
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@repsik:Sa leidsid mu jälle üles..."
+       ]
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Repsik on hirmul. Hingame koos rahulikult."
+       ]
+      },
+      {
+       "t": "hinga",
+       "n": 1
+      },
+      {
+       "t": "tuju",
+       "v": 0
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@repsik:Aitäh. Mängime minu mängu! Pane pildid õigesse järjekorda."
+       ]
+      },
+      {
+       "t": "jarjesta",
+       "leht": "MIS ENNE, MIS PÄRAST?",
+       "r": "Mis tuleb enne, mis pärast? Puuduta järjekorras.",
+       "v": [
+        "🥚",
+        "🐣",
+        "🐔"
+       ],
+       "vihje": "Mõtle, mis oli kõige alguses."
+      },
+      {
+       "t": "jarjesta",
+       "leht": "MIS ENNE, MIS PÄRAST?",
+       "r": "Ja nüüd puu. Mis tuleb enne, mis pärast?",
+       "v": [
+        "🌰",
+        "🌱",
+        "🌳"
+       ],
+       "vihje": "Alguses on väike seeme."
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@repsik:Sa oskad lugusid nii hästi! Ma räägin sulle saladuse.",
+        "@repsik:Minu raamatu lõpus jään ma üksi. See on nii kurb lõpp.",
+        "@repsik:Seepärast ma jooksingi ära."
+       ]
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Repsik ei olnud paha. Talle lihtsalt ei meeldinud oma lugu.",
+        "Homme mõtleme Repsikule uue lõpu!"
+       ]
+      }
+     ]
+    },
+    {
+     "uudis": {
+      "e": "✨",
+      "pealkiri": "UUS LÕPP",
+      "lause": "Raamatukogus kirjutatakse täna uut lõppu. Leeni ootab abilist!"
+     },
+     "sammud": [
+      {
+       "t": "kohtu",
+       "kes": "leeni",
+       "r": [
+        "@leeni:Repsik tuli tagasi! Ta tahab uut lõppu.",
+        "@leeni:Sina oled täna kirjanik. Vali pildid."
+       ],
+       "ekraan": "MINE LEENI JUURDE",
+       "haal": "Mine Leeni juurde raamatukokku."
+      },
+      {
+       "t": "olend",
+       "id": "repsik",
+       "kus": "ees",
+       "tuju": 0
+      },
+      {
+       "t": "vaade"
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@repsik:Kas sa aitad mul uue lõpu teha?"
+       ]
+      },
+      {
+       "t": "vali",
+       "leht": "UUS LÕPP",
+       "r": "Kes saab Repsiku sõbraks?",
+       "v": [
+        "🦔",
+        "🐿️",
+        "🦉"
+       ],
+       "o": -1,
+       "oige": "@repsik:Oi, kui tore sõber!",
+       "salvesta": "raamat_sober"
+      },
+      {
+       "t": "vali",
+       "leht": "UUS LÕPP",
+       "r": "Kus nad koos elavad?",
+       "v": [
+        "🌳",
+        "🏠",
+        "🏰"
+       ],
+       "o": -1,
+       "oige": "@repsik:Seal on nii hea!"
+      },
+      {
+       "t": "vali",
+       "leht": "UUS LÕPP",
+       "r": "Mida nad koos teevad?",
+       "v": [
+        "📖",
+        "🎈",
+        "🍰"
+       ],
+       "o": -1,
+       "oige": "@repsik:Just seda ma tahtsingi!"
+      },
+      {
+       "t": "tuju",
+       "v": 1
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@repsik:Nüüd on mu lugu rõõmus. Ma lähen raamatusse tagasi."
+       ]
+      },
+      {
+       "t": "konfetid"
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Repsik hüppas raamatusse tagasi. Lehed täitusid piltidega!"
+       ]
+      },
+      {
+       "t": "kohtu",
+       "kes": "leeni",
+       "r": [
+        "@leeni:Kõige ilusam lõpp! Aitäh, kirjanik."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tagurpidi",
+   "nimi": "TAGURPIDI PÄEV",
+   "kleebis": "🙃",
+   "peatykid": [
+    {
+     "uudis": {
+      "e": "🙃",
+      "pealkiri": "KÕIK ON TAGURPIDI",
+      "lause": "Raekoja kell käib tagurpidi ja tuulelipp vaatab valele poole. Kes seda tegi?"
+     },
+     "sammud": [
+      {
+       "t": "kohtu",
+       "kes": "ken",
+       "r": [
+        "@ken:Oi häda! Mu kell loeb tagurpidi.",
+        "@ken:Aita mul kell õigeks lugeda. Alusta viiest!"
+       ],
+       "ekraan": "MINE KENI JUURDE",
+       "haal": "Mine kellalööja Keni juurde raekoja juurde."
+      },
+      {
+       "t": "loe_tagasi",
+       "n": 5,
+       "r": [
+        "Loeme tagurpidi: viis, neli, kolm, kaks, üks!"
+       ]
+      },
+      {
+       "t": "kohtu",
+       "kes": "ken",
+       "r": [
+        "@ken:Kell töötab jälle! Aga kes seda tegi?",
+        "@ken:Ma nägin katusel musta-valget lindu."
+       ]
+      },
+      {
+       "t": "olend",
+       "id": "harakas",
+       "kus": "peidus",
+       "tuju": 0
+      },
+      {
+       "t": "otsi",
+       "ekraan": "OTSI LINDU",
+       "haal": "Lohepoeg nuusutab. Leia must-valge lind."
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@harakas:Kraak! Mina olen Harakas Hõbe.",
+        "@harakas:Mina keerasin kõik tagurpidi. Hihii!"
+       ]
+      },
+      {
+       "t": "jookse"
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Harakas lendas ära. Homme otsime ta uuesti üles."
+       ]
+      }
+     ]
+    },
+    {
+     "uudis": {
+      "e": "🔑",
+      "pealkiri": "KES VÕTAB LÄIKIVAID ASJU?",
+      "lause": "Linnast on kadunud võtmeid ja lusikaid. Neid nähti haraka pesas."
+     },
+     "sammud": [
+      {
+       "t": "kohtu",
+       "kes": "muhv",
+       "r": [
+        "@muhv:Harakas segas ka minu päeva ära!",
+        "@muhv:Aita mul päev jälle õigesse järjekorda panna."
+       ],
+       "ekraan": "MINE MUHVI JUURDE",
+       "haal": "Mine Muhvi juurde pagarikotta."
+      },
+      {
+       "t": "jarjesta",
+       "leht": "MIS ENNE, MIS PÄRAST?",
+       "r": "Pane päev õigesse järjekorda. Hommik, päev ja öö.",
+       "v": [
+        "🌅",
+        "☀️",
+        "🌙"
+       ],
+       "vihje": "Päev algab hommikul."
+      },
+      {
+       "t": "olend",
+       "id": "harakas",
+       "kus": "peidus",
+       "tuju": 0
+      },
+      {
+       "t": "otsi",
+       "ekraan": "OTSI HARAKAT",
+       "haal": "Leia Harakas Hõbe üles."
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@harakas:Kraak! Mängime vastandite mängu!",
+        "@harakas:Mina ütlen ühte, sina leia vastupidine."
+       ]
+      },
+      {
+       "t": "vali",
+       "leht": "VASTUPIDI",
+       "r": "Elevant on suur. Kes on väike?",
+       "v": [
+        "🐭",
+        "🦒",
+        "🐻"
+       ],
+       "o": 0,
+       "rida": [
+        "🐘"
+       ],
+       "vihje": "Otsi kõige väiksem loom."
+      },
+      {
+       "t": "vali",
+       "leht": "VASTUPIDI",
+       "r": "Päike paistab päeval. Mis paistab öösel?",
+       "v": [
+        "🌙",
+        "🌈",
+        "☁️"
+       ],
+       "o": 0,
+       "rida": [
+        "☀️"
+       ],
+       "vihje": "Mis on öösel taevas?"
+      },
+      {
+       "t": "vali",
+       "leht": "VASTUPIDI",
+       "r": "Tuli on kuum. Mis on külm?",
+       "v": [
+        "🧊",
+        "☕",
+        "🌶️"
+       ],
+       "o": 0,
+       "rida": [
+        "🔥"
+       ],
+       "vihje": "Mis on külm nagu talv?"
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@harakas:Sa oled tark! Ma räägin sulle saladuse.",
+        "@harakas:Keegi ei märka mind. Kõik vaatavad ainult kella ja kuldseid asju.",
+        "@harakas:Kui ma asjad tagurpidi keeran, siis vähemalt keegi märkab mind."
+       ]
+      },
+      {
+       "t": "tuju",
+       "v": -1
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Harakas ei olnud paha. Ta tahtis, et teda märgataks.",
+        "Homme teeme Harakale peo!"
+       ]
+      }
+     ]
+    },
+    {
+     "uudis": {
+      "e": "🎉",
+      "pealkiri": "TAGURPIDI PIDU",
+      "lause": "Täna peetakse linnas tagurpidi pidu. Kõik on kutsutud!"
+     },
+     "sammud": [
+      {
+       "t": "olend",
+       "id": "harakas",
+       "kus": "peidus",
+       "tuju": 0
+      },
+      {
+       "t": "otsi",
+       "ekraan": "OTSI HARAKAT",
+       "haal": "Leia Harakas Hõbe üles."
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@harakas:Kas sa tulid minu pärast?"
+       ]
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Viime läikivad asjad omanikele tagasi. Harakas aitab!"
+       ]
+      },
+      {
+       "t": "tuju",
+       "v": 1
+      },
+      {
+       "t": "puuduta",
+       "e": "🔑",
+       "r": [
+        "Puuduta iga läikivat asja."
+       ],
+       "mitu": "Mitu asja sa leidsid?",
+       "min": 3,
+       "max": 6
+      },
+      {
+       "t": "kohtu",
+       "kes": "ken",
+       "r": [
+        "@ken:Mu võti! Aitäh, Harakas Hõbe!"
+       ],
+       "ekraan": "VII VÕTI KENILE",
+       "haal": "Vii võti kellalööja Kenile."
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Kõik tänavad Harakat. Nüüd märkavad teda kõik!"
+       ]
+      },
+      {
+       "t": "vali",
+       "leht": "KINGITUS",
+       "r": "Mida kingime Harakale?",
+       "v": [
+        "⭐",
+        "💎",
+        "🎀"
+       ],
+       "o": -1,
+       "oige": "@harakas:Kraak! Kõige ilusam kingitus!"
+      },
+      {
+       "t": "konfetid"
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@harakas:Aitäh, sõber! Nüüd keeran ma tagurpidi ainult pannkooke."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sipelgas",
+   "nimi": "SIPELGASUURUNE",
+   "kleebis": "🐜",
+   "peatykid": [
+    {
+     "uudis": {
+      "e": "🌸",
+      "pealkiri": "IMELIK LILL",
+      "lause": "Pargis kasvab imelik lill. Kes seda nuusutab, muutub pisikeseks!"
+     },
+     "sammud": [
+      {
+       "t": "kohtu",
+       "kes": "salme",
+       "r": [
+        "@salme:Vaata, imelik lill! Ära seda nuusuta!"
+       ],
+       "ekraan": "MINE PARKI",
+       "haal": "Mine parki Salme juurde."
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Lohepoeg nuusutas lille. Hopsti! Klotsu muutus pisikeseks!"
+       ]
+      },
+      {
+       "t": "kahanda",
+       "s100": 30
+      },
+      {
+       "t": "olend",
+       "id": "sipsik",
+       "kus": "ees",
+       "tuju": -1
+      },
+      {
+       "t": "vaade"
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@sipsik:Tere, pisike! Mina olen sipelgas Sipsik.",
+        "@sipsik:Meie pesas pole süüa. Aita mul puru korjata!"
+       ]
+      },
+      {
+       "t": "puuduta",
+       "e": "🍞",
+       "r": [
+        "Puuduta iga leivapuru."
+       ],
+       "mitu": "Mitu puru sa leidsid?",
+       "min": 3,
+       "max": 6
+      },
+      {
+       "t": "tuju",
+       "v": 1
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@sipsik:Aitäh! Tule homme jälle."
+       ]
+      },
+      {
+       "t": "kasva"
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Klotsu kasvas jälle suureks. Homme läheme sipelgate juurde tagasi."
+       ]
+      }
+     ]
+    },
+    {
+     "uudis": {
+      "e": "🐜",
+      "pealkiri": "SIPELGATE PESA ON HÄDAS",
+      "lause": "Pargis on sipelgapesa ees suur kivi. Sipelgad ei saa koju!"
+     },
+     "sammud": [
+      {
+       "t": "mine",
+       "kuhu": "salme",
+       "ekraan": "MINE PARKI",
+       "haal": "Mine parki Salme juurde."
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Nuusutame imelikku lille uuesti. Hopsti!"
+       ]
+      },
+      {
+       "t": "kahanda",
+       "s100": 30
+      },
+      {
+       "t": "olend",
+       "id": "sipsik",
+       "kus": "ees",
+       "tuju": -1
+      },
+      {
+       "t": "vaade"
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@sipsik:Appi! Kivi on pesa ees.",
+        "@sipsik:Sipelgad tassivad marju. Aita neid ritta panna!"
+       ]
+      },
+      {
+       "t": "jarjesta",
+       "leht": "VÄIKE JA SUUR",
+       "r": "Pane marjad ritta. Kõige väiksemast kõige suuremani.",
+       "v": [
+        "🫐",
+        "🍓",
+        "🍎"
+       ],
+       "vihje": "Alusta kõige väiksemast."
+      },
+      {
+       "t": "vali",
+       "leht": "MITU JALGA?",
+       "r": "Mitu jalga on sipelgal?",
+       "v": [
+        "4",
+        "6",
+        "8"
+       ],
+       "o": 1,
+       "rida": [
+        "🐜"
+       ],
+       "vihje": "Sipelgal on kolm jalga ühel pool ja kolm teisel pool.",
+       "oige": "Õige! Sipelgal on kuus jalga."
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Kõik sipelgad lükkavad koos. Üks, kaks, kolm!"
+       ]
+      },
+      {
+       "t": "tuju",
+       "v": 1
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@sipsik:Kivi on eest ära! Ma räägin sulle saladuse.",
+        "@sipsik:Me koristame öösel kogu linna. Iga puru ja iga seemne.",
+        "@sipsik:Aga keegi ei tea seda. Keegi ei ütle meile aitäh."
+       ]
+      },
+      {
+       "t": "kasva"
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Sipelgad on pisikesed, aga teevad suurt tööd.",
+        "Homme ütleme neile suure aitäh!"
+       ]
+      }
+     ]
+    },
+    {
+     "uudis": {
+      "e": "🍰",
+      "pealkiri": "SUUR AITÄH PISIKESTELE",
+      "lause": "Muhv küpsetab täna sipelgatele pisikese tordi."
+     },
+     "sammud": [
+      {
+       "t": "kohtu",
+       "kes": "muhv",
+       "r": [
+        "@muhv:Kuulsin sipelgatest! Teeme neile tordi.",
+        "@muhv:Tordi peale käivad marjad mustriga."
+       ],
+       "ekraan": "MINE MUHVI JUURDE",
+       "haal": "Mine Muhvi juurde pagarikotta."
+      },
+      {
+       "t": "vali",
+       "leht": "MUSTER",
+       "r": "Mis tuleb järgmisena?",
+       "v": [
+        "🫐",
+        "🍓",
+        "🍋"
+       ],
+       "o": 0,
+       "rida": [
+        "🍓",
+        "🫐",
+        "🍓",
+        "🫐",
+        "🍓"
+       ],
+       "vihje": "Ütle muster kõva häälega: maasikas, mustikas, maasikas..."
+      },
+      {
+       "t": "vali",
+       "leht": "MUSTER",
+       "r": "Ja nüüd? Mis tuleb järgmisena?",
+       "v": [
+        "🍋",
+        "🍒",
+        "🫐"
+       ],
+       "o": 0,
+       "rida": [
+        "🍒",
+        "🍒",
+        "🍋",
+        "🍒",
+        "🍒"
+       ],
+       "vihje": "Kaks kirssi, üks sidrun. Kaks kirssi..."
+      },
+      {
+       "t": "mine",
+       "kuhu": "salme",
+       "ekraan": "VII TORT PARKI",
+       "haal": "Vii tort parki sipelgatele."
+      },
+      {
+       "t": "kahanda",
+       "s100": 30
+      },
+      {
+       "t": "olend",
+       "id": "sipsik",
+       "kus": "ees",
+       "tuju": 1
+      },
+      {
+       "t": "vaade"
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@sipsik:Tort? Meile? Keegi pole meile kunagi aitäh öelnud!"
+       ]
+      },
+      {
+       "t": "konfetid"
+      },
+      {
+       "t": "kasva"
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Nüüd teab kogu linn, kui tublid on sipelgad."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pudel",
+   "nimi": "PUDELIPOST",
+   "kleebis": "⛵",
+   "peatykid": [
+    {
+     "uudis": {
+      "e": "🌊",
+      "pealkiri": "MERI TÕI PUDELI",
+      "lause": "Linnuse vallikraavis ujus pudel. Pudelis on kiri!"
+     },
+     "sammud": [
+      {
+       "t": "mine",
+       "kuhu": "kallas",
+       "ekraan": "MINE VEE ÄÄRDE",
+       "haal": "Mine linnuse juurde vee äärde."
+      },
+      {
+       "t": "olend",
+       "id": "hilda",
+       "kus": "kallas",
+       "tuju": 0
+      },
+      {
+       "t": "vaade"
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@hilda:Tere! Mina olen hüljes Hilda.",
+        "@hilda:Ma leidsin pudeli. Aga kiri läks märjaks ja tükkideks."
+       ]
+      },
+      {
+       "t": "puuduta",
+       "e": "✉️",
+       "r": [
+        "Korjame kirja tükid kokku."
+       ],
+       "mitu": "Mitu tükki sa leidsid?",
+       "min": 3,
+       "max": 5
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@hilda:Kirjas on kaart! Aga ma ei oska kaarti lugeda.",
+        "@hilda:Tule homme tagasi. Uurime koos."
+       ]
+      }
+     ]
+    },
+    {
+     "uudis": {
+      "e": "🗺️",
+      "pealkiri": "SALAPÄRANE KAART",
+      "lause": "Pudelikirjas on kaart. Kaardil on saar, kala ja laev."
+     },
+     "sammud": [
+      {
+       "t": "mine",
+       "kuhu": "kallas",
+       "ekraan": "MINE VEE ÄÄRDE",
+       "haal": "Mine linnuse juurde vee äärde."
+      },
+      {
+       "t": "olend",
+       "id": "hilda",
+       "kus": "kallas",
+       "tuju": 0
+      },
+      {
+       "t": "vaade"
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@hilda:Vaata kaarti! Mida see näitab?"
+       ]
+      },
+      {
+       "t": "vali",
+       "leht": "KAART",
+       "r": "Leia kaardilt saar.",
+       "v": [
+        "🏝️",
+        "🐟",
+        "⛵"
+       ],
+       "o": 0,
+       "vihje": "Saar on maa, mille ümber on vesi."
+      },
+      {
+       "t": "vali",
+       "leht": "KAART",
+       "r": "Leia kaardilt kala.",
+       "v": [
+        "🐟",
+        "🏝️",
+        "⛵"
+       ],
+       "o": 0,
+       "vihje": "Kala ujub vees."
+      },
+      {
+       "t": "vali",
+       "leht": "KAART",
+       "r": "Leia kaardilt laev.",
+       "v": [
+        "⛵",
+        "🐟",
+        "🏝️"
+       ],
+       "o": 0,
+       "vihje": "Laev sõidab vee peal."
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@hilda:Saar, kala ja laev... Kirja lõpus on lohe pilt!"
+       ]
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Kas kiri on lohepoja emalt? Homme loeme kirja lõpuni."
+       ]
+      }
+     ]
+    },
+    {
+     "uudis": {
+      "e": "✉️",
+      "pealkiri": "KIRI LOHE-EMALT",
+      "lause": "Pudelikiri on lõpuks loetud. See on lohepoja emalt!"
+     },
+     "sammud": [
+      {
+       "t": "mine",
+       "kuhu": "kallas",
+       "ekraan": "MINE VEE ÄÄRDE",
+       "haal": "Mine linnuse juurde vee äärde."
+      },
+      {
+       "t": "olend",
+       "id": "hilda",
+       "kus": "kallas",
+       "tuju": 1
+      },
+      {
+       "t": "vaade"
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@hilda:Kuula, ma loen sulle kirja ette."
+       ]
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@hilda:Kallis lohepoeg! Ma lendan kaugel saarel. Ma mõtlen sinu peale iga päev.",
+        "@hilda:Ole tubli ja aita oma sõpru. Kalli! Ema."
+       ]
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Lohepoeg on nii rõõmus! Kirjutame emale vastuse."
+       ]
+      },
+      {
+       "t": "vali",
+       "leht": "VASTUS EMALE",
+       "r": "Lohepoeg sai emalt kirja. Kuidas ta ennast tunneb?",
+       "v": [
+        "😊",
+        "😢",
+        "😠"
+       ],
+       "o": 0,
+       "vihje": "Ema kirjutas talle. Kas ta on kurb või rõõmus?"
+      },
+      {
+       "t": "vali",
+       "leht": "VASTUS EMALE",
+       "r": "Mis pildi paneme kirja sisse?",
+       "v": [
+        "🏰",
+        "🐉",
+        "🌸"
+       ],
+       "o": -1,
+       "oige": "Ilus pilt! Ema saab rõõmsaks."
+      },
+      {
+       "t": "vali",
+       "leht": "VASTUS EMALE",
+       "r": "Mida me emale soovime?",
+       "v": [
+        "❤️",
+        "⭐",
+        "🌈"
+       ],
+       "o": -1,
+       "oige": "Kõige ilusam soov!"
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@hilda:Ma viin kirja ise üle mere. Hüljes ujub kiiresti!"
+       ]
+      },
+      {
+       "t": "konfetid"
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Hilda ujus minema. Kiri jõuab varsti lohe-emani."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "unenagu",
+   "nimi": "LOHEPOJA ÕUDUSUNENÄGU",
+   "kleebis": "🌙",
+   "peatykid": [
+    {
+     "uudis": {
+      "e": "😴",
+      "pealkiri": "LOHEPOEG EI MAGANUD",
+      "lause": "Lohepoeg nägi öösel halba und. Nüüd kardab ta pimedat nurka."
+     },
+     "sammud": [
+      {
+       "t": "talk",
+       "r": [
+        "Lohepoeg on täna väsinud ja kurb.",
+        "Ta nägi öösel halba und."
+       ]
+      },
+      {
+       "t": "vali",
+       "leht": "TUNDED",
+       "r": "Vaata lohepoega. Kuidas ta ennast tunneb?",
+       "v": [
+        "😨",
+        "😄",
+        "😡"
+       ],
+       "o": 0,
+       "vihje": "Lohepoeg nägi halba und. Ta kardab.",
+       "oige": "Jah. Lohepoeg kardab. Kartma on lubatud."
+      },
+      {
+       "t": "vali",
+       "leht": "TUNDED",
+       "r": "Mis aitab, kui on hirm?",
+       "v": [
+        "🤗",
+        "🏃",
+        "🙈"
+       ],
+       "o": 0,
+       "vihje": "Mis teeb südame soojaks?",
+       "oige": "Kallistus aitab alati!"
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Hingame koos lohepojaga. Siis läheb hirm väiksemaks."
+       ]
+      },
+      {
+       "t": "hinga",
+       "n": 2
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Lohepoeg on juba rahulikum. Homme vaatame, mis selles pimedas nurgas on."
+       ]
+      }
+     ]
+    },
+    {
+     "uudis": {
+      "e": "🌑",
+      "pealkiri": "PIME NURK",
+      "lause": "Linnuse juures on pime nurk. Sealt kostab vaikset nuuksumist."
+     },
+     "sammud": [
+      {
+       "t": "mine",
+       "kuhu": "linnus",
+       "ekraan": "MINE LINNUSE JUURDE",
+       "haal": "Mine linnuse juurde pimedasse nurka."
+      },
+      {
+       "t": "olend",
+       "id": "kollike",
+       "kus": "peidus",
+       "tuju": -1,
+       "holjub": true
+      },
+      {
+       "t": "otsi",
+       "ekraan": "OTSI PIMEDAST",
+       "haal": "Lohepoeg nuusutab. Kes nuuksub pimedas nurgas?"
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Oi! Seal on keegi."
+       ]
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@kollike:Ära karda... Mina olen Kollike. Ma olen ise ka hirmul."
+       ]
+      },
+      {
+       "t": "puuduta",
+       "e": "✨",
+       "r": [
+        "Toome valgust! Puuduta iga tähte."
+       ],
+       "mitu": "Mitu tähte süttis?",
+       "min": 3,
+       "max": 6
+      },
+      {
+       "t": "tuju",
+       "v": 0
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@kollike:Nii ilus valgus. Ma räägin sulle saladuse.",
+        "@kollike:Ma tulin öösel lohepoja unenäkku. Ma tahtsin lihtsalt sõpra.",
+        "@kollike:Mulle ei räägi keegi kunagi unejuttu. Ma olen nii üksi."
+       ]
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Kollike ei olnud paha. Ta oli lihtsalt üksik.",
+        "Homme teeme Kollikesele unejutu õhtu!"
+       ]
+      }
+     ]
+    },
+    {
+     "uudis": {
+      "e": "🌙",
+      "pealkiri": "UNEJUTU ÕHTU",
+      "lause": "Täna räägitakse linnuse juures unejuttu. Kõik on oodatud!"
+     },
+     "sammud": [
+      {
+       "kuhu": "linnus",
+       "ekraan": "MINE LINNUSE JUURDE",
+       "haal": "Mine linnuse juurde Kollikese juurde.",
+       "t": "mine"
+      },
+      {
+       "t": "olend",
+       "id": "kollike",
+       "kus": "peidus",
+       "tuju": 0,
+       "holjub": true
+      },
+      {
+       "t": "otsi",
+       "ekraan": "OTSI KOLLIKEST",
+       "haal": "Leia Kollike üles."
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@kollike:Sa tulid tagasi! Kas sa räägid mulle tõesti unejuttu?"
+       ]
+      },
+      {
+       "t": "vali",
+       "leht": "TURVALINE UNI",
+       "r": "Mis teeb une turvaliseks?",
+       "v": [
+        "🧸",
+        "🕯️",
+        "📖"
+       ],
+       "o": -1,
+       "oige": "@kollike:Oo, see on nii hubane."
+      },
+      {
+       "t": "vali",
+       "leht": "TURVALINE UNI",
+       "r": "Mida näeme ilusas unes?",
+       "v": [
+        "🌈",
+        "🌸",
+        "⭐"
+       ],
+       "o": -1,
+       "oige": "@kollike:Ma näen seda juba!"
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Hingame koos Kollikesega. Sisse ja välja."
+       ]
+      },
+      {
+       "t": "hinga",
+       "n": 1
+      },
+      {
+       "t": "tuju",
+       "v": 1
+      },
+      {
+       "t": "otalk",
+       "r": [
+        "@kollike:Mul on nüüd sõber. Ma ei tule enam halba unenäkku."
+       ]
+      },
+      {
+       "t": "talk",
+       "r": [
+        "Nüüd ei karda lohepoeg enam pimedat. Pimedas on ju sõber!"
+       ]
+      },
+      {
+       "t": "konfetid"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "olendid": [
+  {
+   "id": "repsik",
+   "s100": 100,
+   "nagu": [
+    0,
+    0.86,
+    0.5
+   ],
+   "keha": [
+    {
+     "b": [
+      0,
+      0.45,
+      0,
+      0.3,
+      0.3,
+      0.45
+     ],
+     "v": "KlotsPun"
+    },
+    {
+     "b": [
+      0,
+      0.82,
+      0.3,
+      0.28,
+      0.26,
+      0.26
+     ],
+     "v": "KlotsPun"
+    },
+    {
+     "b": [
+      0,
+      0.74,
+      0.55,
+      0.1,
+      0.08,
+      0.14
+     ],
+     "v": "Vaht"
+    },
+    {
+     "b": [
+      -0.15,
+      1.08,
+      0.28,
+      0.07,
+      0.14,
+      0.05
+     ],
+     "v": "KlotsPun"
+    },
+    {
+     "b": [
+      0.15,
+      1.08,
+      0.28,
+      0.07,
+      0.14,
+      0.05
+     ],
+     "v": "KlotsPun"
+    },
+    {
+     "b": [
+      0,
+      0.55,
+      -0.55,
+      0.14,
+      0.14,
+      0.3
+     ],
+     "v": "KlotsPun"
+    },
+    {
+     "b": [
+      0,
+      0.62,
+      -0.82,
+      0.1,
+      0.1,
+      0.1
+     ],
+     "v": "Vaht"
+    },
+    {
+     "b": [
+      -0.15,
+      0.12,
+      0.2,
+      0.07,
+      0.12,
+      0.07
+     ],
+     "v": "Must"
+    },
+    {
+     "b": [
+      0.15,
+      0.12,
+      0.2,
+      0.07,
+      0.12,
+      0.07
+     ],
+     "v": "Must"
+    },
+    {
+     "b": [
+      -0.15,
+      0.12,
+      -0.2,
+      0.07,
+      0.12,
+      0.07
+     ],
+     "v": "Must"
+    },
+    {
+     "b": [
+      0.15,
+      0.12,
+      -0.2,
+      0.07,
+      0.12,
+      0.07
+     ],
+     "v": "Must"
+    }
+   ]
+  },
+  {
+   "id": "harakas",
+   "s100": 90,
+   "nagu": [
+    0,
+    0.95,
+    0.28
+   ],
+   "keha": [
+    {
+     "b": [
+      0,
+      0.55,
+      0,
+      0.21,
+      0.24,
+      0.32
+     ],
+     "v": "Must"
+    },
+    {
+     "b": [
+      0,
+      0.48,
+      0.12,
+      0.17,
+      0.19,
+      0.17
+     ],
+     "v": "Vaht"
+    },
+    {
+     "b": [
+      0,
+      0.92,
+      0.12,
+      0.19,
+      0.19,
+      0.19
+     ],
+     "v": "Must"
+    },
+    {
+     "b": [
+      0,
+      0.9,
+      0.36,
+      0.035,
+      0.035,
+      0.12
+     ],
+     "v": "Must"
+    },
+    {
+     "b": [
+      0,
+      0.62,
+      -0.6,
+      0.07,
+      0.035,
+      0.42
+     ],
+     "v": "LimusSin"
+    },
+    {
+     "b": [
+      -0.22,
+      0.62,
+      -0.08,
+      0.05,
+      0.16,
+      0.26
+     ],
+     "v": "Must"
+    },
+    {
+     "b": [
+      0.22,
+      0.62,
+      -0.08,
+      0.05,
+      0.16,
+      0.26
+     ],
+     "v": "Must"
+    },
+    {
+     "b": [
+      -0.25,
+      0.6,
+      -0.02,
+      0.03,
+      0.1,
+      0.14
+     ],
+     "v": "Vaht"
+    },
+    {
+     "b": [
+      0.25,
+      0.6,
+      -0.02,
+      0.03,
+      0.1,
+      0.14
+     ],
+     "v": "Vaht"
+    },
+    {
+     "b": [
+      -0.08,
+      0.15,
+      0,
+      0.03,
+      0.15,
+      0.03
+     ],
+     "v": "Must"
+    },
+    {
+     "b": [
+      0.08,
+      0.15,
+      0,
+      0.03,
+      0.15,
+      0.03
+     ],
+     "v": "Must"
+    }
+   ]
+  },
+  {
+   "id": "sipsik",
+   "s100": 45,
+   "nagu": [
+    0,
+    0.75,
+    0.52
+   ],
+   "keha": [
+    {
+     "b": [
+      0,
+      0.7,
+      0.35,
+      0.2,
+      0.2,
+      0.2
+     ],
+     "v": "PuitTume"
+    },
+    {
+     "b": [
+      0,
+      0.55,
+      0,
+      0.16,
+      0.15,
+      0.2
+     ],
+     "v": "PuitTume"
+    },
+    {
+     "b": [
+      0,
+      0.6,
+      -0.4,
+      0.28,
+      0.25,
+      0.32
+     ],
+     "v": "PuitTume"
+    },
+    {
+     "b": [
+      -0.1,
+      1.0,
+      0.45,
+      0.03,
+      0.12,
+      0.03
+     ],
+     "v": "Must"
+    },
+    {
+     "b": [
+      0.1,
+      1.0,
+      0.45,
+      0.03,
+      0.12,
+      0.03
+     ],
+     "v": "Must"
+    },
+    {
+     "b": [
+      -0.25,
+      0.25,
+      -0.15,
+      0.18,
+      0.03,
+      0.03
+     ],
+     "v": "Must"
+    },
+    {
+     "b": [
+      -0.25,
+      0.25,
+      0,
+      0.18,
+      0.03,
+      0.03
+     ],
+     "v": "Must"
+    },
+    {
+     "b": [
+      -0.25,
+      0.25,
+      0.15,
+      0.18,
+      0.03,
+      0.03
+     ],
+     "v": "Must"
+    },
+    {
+     "b": [
+      0.25,
+      0.25,
+      -0.15,
+      0.18,
+      0.03,
+      0.03
+     ],
+     "v": "Must"
+    },
+    {
+     "b": [
+      0.25,
+      0.25,
+      0,
+      0.18,
+      0.03,
+      0.03
+     ],
+     "v": "Must"
+    },
+    {
+     "b": [
+      0.25,
+      0.25,
+      0.15,
+      0.18,
+      0.03,
+      0.03
+     ],
+     "v": "Must"
+    }
+   ]
+  },
+  {
+   "id": "hilda",
+   "s100": 100,
+   "nagu": [
+    0,
+    0.92,
+    0.66
+   ],
+   "keha": [
+    {
+     "b": [
+      0,
+      0.4,
+      0,
+      0.4,
+      0.38,
+      0.7
+     ],
+     "v": "Kalju"
+    },
+    {
+     "b": [
+      0,
+      0.85,
+      0.45,
+      0.3,
+      0.28,
+      0.28
+     ],
+     "v": "Kalju"
+    },
+    {
+     "b": [
+      0,
+      0.78,
+      0.7,
+      0.12,
+      0.09,
+      0.08
+     ],
+     "v": "Vaht"
+    },
+    {
+     "b": [
+      -0.42,
+      0.25,
+      0.2,
+      0.2,
+      0.05,
+      0.12
+     ],
+     "v": "Kalju"
+    },
+    {
+     "b": [
+      0.42,
+      0.25,
+      0.2,
+      0.2,
+      0.05,
+      0.12
+     ],
+     "v": "Kalju"
+    }
+   ]
+  },
+  {
+   "id": "kollike",
+   "s100": 100,
+   "nagu": [
+    0,
+    1.05,
+    0.42
+   ],
+   "keha": [
+    {
+     "b": [
+      0,
+      1,
+      0,
+      0.5,
+      0.45,
+      0.45
+     ],
+     "v": "Must"
+    },
+    {
+     "b": [
+      -0.38,
+      0.9,
+      0,
+      0.3,
+      0.3,
+      0.3
+     ],
+     "v": "Must"
+    },
+    {
+     "b": [
+      0.38,
+      0.9,
+      0,
+      0.3,
+      0.3,
+      0.3
+     ],
+     "v": "Must"
+    },
+    {
+     "b": [
+      0,
+      1.32,
+      0,
+      0.3,
+      0.28,
+      0.3
+     ],
+     "v": "Must"
+    },
+    {
+     "b": [
+      0,
+      0.6,
+      0,
+      0.35,
+      0.25,
+      0.3
+     ],
+     "v": "Must"
+    }
+   ]
+  }
+ ]
+}

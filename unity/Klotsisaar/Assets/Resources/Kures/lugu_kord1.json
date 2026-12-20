@@ -1,0 +1,894 @@
+{
+ "versioon": 1,
+ "allikas": "tools/saar/kuressaare/lugu/kord1.py",
+ "otsused": [
+  "O-279",
+  "O-280",
+  "O-281"
+ ],
+ "fookus": {
+  "valem": "n = min + round((max - min) * k), k = clamp((S.focus.span - 3) / 9, 0, 1)",
+  "tous": "2 head palvet järjest → järgmine 1 ühiku võrra pikem; vead → kergem samm, mitte lühem"
+ },
+ "kes": {
+  "klotsu": {
+   "nimi": "Klotsu / jutustaja",
+   "loom": "",
+   "kola": "pro"
+  },
+  "beriti": {
+   "nimi": "Beriti",
+   "loom": "koll",
+   "kola": "vc:0jI3hF2ldLU1uhU9Y7QM"
+  },
+  "kilpkonn": {
+   "nimi": "Vana Kilpkonn",
+   "loom": "kilpkonn, rändkaupmees (välimus O-223)",
+   "kola": "rb:-4:0.9"
+  },
+  "leeni": {
+   "nimi": "Raamatukoguhoidja Leeni",
+   "loom": "kaelkirjak",
+   "kola": "sts:cMmt8maXzU1yT7g2n5Ax"
+  },
+  "tuuli": {
+   "nimi": "Postiljon Tuuli",
+   "loom": "jänes",
+   "kola": "sts:KrSbNq604oyZQNbaO9ec"
+  },
+  "muhv": {
+   "nimi": "Pagar Muhv",
+   "loom": "karu",
+   "kola": "sts:vmIBEHhIGEszKt2mvl2U"
+  },
+  "leopold": {
+   "nimi": "Linnapea Leopold",
+   "loom": "kapibaara",
+   "kola": "rb:-1:0.95:f"
+  }
+ },
+ "stseenid": [
+  {
+   "id": "K1",
+   "pealkiri": "Saabumine",
+   "kus": "Raekoja plats",
+   "millal": "mängu algus",
+   "read": [
+    {
+     "kes": "klotsu",
+     "tekst": "Siin me oleme. See on Kuressaare Raekoja plats!",
+     "ekraan": "SIIN ME OLEME. SEE ON KURESSAARE RAEKOJA PLATS!",
+     "voti": "Siin me oleme. See on Kuressaare Raekoja plats!",
+     "markus": "kaamera liugleb platsile, purskkaev, kajakad"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Liiguta sõrme. Siis Klotsu kõnnib.",
+     "ekraan": "LIIGUTA SÕRME. SIIS KLOTSU KÕNNIB.",
+     "voti": "Liiguta sõrme. Siis Klotsu kõnnib.",
+     "markus": "juhtkang vilgub (vasak- ja paremkäelisele sama suur)"
+    },
+    {
+     "kes": "tuuli",
+     "tekst": "Tere, Klotsu! Mina olen postiljon Tuuli.",
+     "ekraan": "TERE, KLOTSU! MINA OLEN POSTILJON TUULI.",
+     "voti": "@tuuli:Tere, Klotsu! Mina olen postiljon Tuuli.",
+     "markus": "Tuuli tuleb jalgrattaga, lehvitab"
+    },
+    {
+     "kes": "tuuli",
+     "tekst": "Sulle on kiri!",
+     "ekraan": "SULLE ON KIRI!",
+     "voti": "@tuuli:Sulle on kiri!",
+     "markus": "kiri lendab Klotsu kätte"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Kiri ütleb: leia raekoja uks.",
+     "ekraan": "KIRI ÜTLEB: LEIA RAEKOJA UKS.",
+     "voti": "Kiri ütleb: leia raekoja uks.",
+     "markus": "maas süttivad helendavad jäljed"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Järgi helendavaid jälgi.",
+     "ekraan": "JÄRGI HELENDAVAID JÄLGI.",
+     "voti": "Järgi helendavaid jälgi.",
+     "markus": "kui laps 10 s ei liigu: kordub, jäljed eredamaks"
+    }
+   ]
+  },
+  {
+   "id": "K2",
+   "pealkiri": "Linnapea ja tahvel",
+   "kus": "raekoja uks (väljas)",
+   "millal": "laps jõuab ukse juurde",
+   "read": [
+    {
+     "kes": "leopold",
+     "tekst": "Tere tulemast! Mina olen linnapea Leopold.",
+     "ekraan": "TERE TULEMAST! MINA OLEN LINNAPEA LEOPOLD.",
+     "voti": "@leopold:Tere tulemast! Mina olen linnapea Leopold.",
+     "markus": "uks avaneb, Leopold astub välja"
+    },
+    {
+     "kes": "leopold",
+     "tekst": "Linn vajab abilist. Kas sa aitad?",
+     "ekraan": "LINN VAJAB ABILIST. KAS SA AITAD?",
+     "voti": "@leopold:Linn vajab abilist. Kas sa aitad?",
+     "markus": "suur nupp „JAH!“"
+    },
+    {
+     "kes": "leopold",
+     "tekst": "Siin tahvlil on elanike palved.",
+     "ekraan": "SIIN TAHVLIL ON ELANIKE PALVED.",
+     "voti": "@leopold:Siin tahvlil on elanike palved.",
+     "markus": "ukse kõrval seinal tahvel, 3 pilti"
+    },
+    {
+     "kes": "leopold",
+     "tekst": "Vali ise, keda sa enne aitad.",
+     "ekraan": "VALI ISE, KEDA SA ENNE AITAD.",
+     "voti": "@leopold:Vali ise, keda sa enne aitad.",
+     "markus": "laps valib järjekorra"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Vajuta palvele. Siis kuuled, mida vaja on.",
+     "ekraan": "VAJUTA PALVELE. SIIS KUULED, MIDA VAJA ON.",
+     "voti": "Vajuta palvele. Siis kuuled, mida vaja on.",
+     "markus": "iga palve pilt räägib oma lause (palve.kuula)"
+    },
+    {
+     "kes": "leopold",
+     "tekst": "Kui palve on tehtud, tule tagasi. Siis saad tähe.",
+     "ekraan": "KUI PALVE ON TEHTUD, TULE TAGASI. SIIS SAAD TÄHE.",
+     "voti": "@leopold:Kui palve on tehtud, tule tagasi. Siis saad tähe.",
+     "markus": ""
+    }
+   ]
+  },
+  {
+   "id": "K3",
+   "pealkiri": "Palve: Tuuli kiri",
+   "kus": "postkontor → maja uks",
+   "millal": "laps valis Tuuli palve",
+   "read": [
+    {
+     "kes": "tuuli",
+     "tekst": "Mul on liiga palju kirju. Aita mul kirjad ära viia.",
+     "ekraan": "MUL ON LIIGA PALJU KIRJU. AITA MUL KIRJAD ÄRA VIIA.",
+     "voti": "@tuuli:Mul on liiga palju kirju. Aita mul kirjad ära viia.",
+     "markus": ""
+    },
+    {
+     "kes": "tuuli",
+     "tekst": "Vaata ümbrikut. Seal on nimi.",
+     "ekraan": "VAATA ÜMBRIKUT. SEAL ON NIMI.",
+     "voti": "@tuuli:Vaata ümbrikut. Seal on nimi.",
+     "markus": "ümbrik suureks, nimi SUURTE TÄHTEDEGA"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Loeme koos. Kellele see kiri on?",
+     "ekraan": "LOEME KOOS. KELLELE SEE KIRI ON?",
+     "voti": "Loeme koos. Kellele see kiri on?",
+     "markus": "lugemisülesanne: häälik haaval (õppemootor)"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Leia maja, millel on sama nimi.",
+     "ekraan": "LEIA MAJA, MILLEL ON SAMA NIMI.",
+     "voti": "Leia maja, millel on sama nimi.",
+     "markus": "majade ustel nimi ja pilt"
+    },
+    {
+     "kes": "muhv",
+     "tekst": "Kiri minule? Aitäh, sõber!",
+     "ekraan": "KIRI MINULE? AITÄH, SÕBER!",
+     "voti": "@muhv:Kiri minule? Aitäh, sõber!",
+     "markus": "kui kiri oli Muhvile"
+    },
+    {
+     "kes": "leeni",
+     "tekst": "Kiri minule? Kui tore!",
+     "ekraan": "KIRI MINULE? KUI TORE!",
+     "voti": "@leeni:Kiri minule? Kui tore!",
+     "markus": "kui kiri oli Leenile"
+    },
+    {
+     "kes": "leopold",
+     "tekst": "Kiri minule? Aitäh, abiline!",
+     "ekraan": "KIRI MINULE? AITÄH, ABILINE!",
+     "voti": "@leopold:Kiri minule? Aitäh, abiline!",
+     "markus": "kui kiri oli linnapeale"
+    },
+    {
+     "kes": "tuuli",
+     "tekst": "Kõik kirjad on kohal. Sa oled tubli postiljon!",
+     "ekraan": "KÕIK KIRJAD ON KOHAL. SA OLED TUBLI POSTILJON!",
+     "voti": "@tuuli:Kõik kirjad on kohal. Sa oled tubli postiljon!",
+     "markus": "palve ✓, täht ja tasu"
+    }
+   ]
+  },
+  {
+   "id": "K4",
+   "pealkiri": "Palve: Muhvi saiad",
+   "kus": "pagari uks → Kilpkonna turg platsil",
+   "millal": "laps valis Muhvi palve",
+   "read": [
+    {
+     "kes": "muhv",
+     "tekst": "Tere! Ma tahan küpsetada sooja saia.",
+     "ekraan": "TERE! MA TAHAN KÜPSETADA SOOJA SAIA.",
+     "voti": "@muhv:Tere! Ma tahan küpsetada sooja saia.",
+     "markus": "Muhv pagariukses, jahune põll"
+    },
+    {
+     "kes": "muhv",
+     "tekst": "Mul on vaja mune. Aga minu korv on tühi.",
+     "ekraan": "MUL ON VAJA MUNE. AGA MINU KORV ON TÜHI.",
+     "voti": "@muhv:Mul on vaja mune. Aga minu korv on tühi.",
+     "markus": "tühi korv"
+    },
+    {
+     "kes": "muhv",
+     "tekst": "Kilpkonna turul on mune. Siin on sulle mündid.",
+     "ekraan": "KILPKONNA TURUL ON MUNE. SIIN ON SULLE MÜNDID.",
+     "voti": "@muhv:Kilpkonna turul on mune. Siin on sulle mündid.",
+     "markus": "mündid Klotsu kätte (arv = munade arv)"
+    },
+    {
+     "kes": "kilpkonn",
+     "tekst": "Tere, noor sõber. Mina olen Vana Kilpkonn.",
+     "ekraan": "TERE, NOOR SÕBER. MINA OLEN VANA KILPKONN.",
+     "voti": "@kilpkonn:Tere, noor sõber. Mina olen Vana Kilpkonn.",
+     "markus": "esimesel kohtumisel"
+    },
+    {
+     "kes": "kilpkonn",
+     "tekst": "Üks muna maksab ühe mündi.",
+     "ekraan": "ÜKS MUNA MAKSAB ÜHE MÜNDI.",
+     "voti": "@kilpkonn:Üks muna maksab ühe mündi.",
+     "markus": "K: mündid laual, munad leti peal"
+    },
+    {
+     "kes": "kilpkonn",
+     "tekst": "Pane iga muna kõrvale üks münt.",
+     "ekraan": "PANE IGA MUNA KÕRVALE ÜKS MÜNT.",
+     "voti": "@kilpkonn:Pane iga muna kõrvale üks münt.",
+     "markus": "laps lohistab mündi muna kõrvale (üks ühele)"
+    },
+    {
+     "kes": "kilpkonn",
+     "tekst": "Täpselt! Iga muna jaoks on münt.",
+     "ekraan": "TÄPSELT! IGA MUNA JAOKS ON MÜNT.",
+     "voti": "@kilpkonn:Täpselt! Iga muna jaoks on münt.",
+     "markus": ""
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Pane munad korvi. Loe, mitu muna on korvis.",
+     "ekraan": "PANE MUNAD KORVI. LOE, MITU MUNA ON KORVIS.",
+     "voti": "Pane munad korvi. Loe, mitu muna on korvis.",
+     "markus": "P: korv pildina, munad loetakse kaasa"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Mitu muna on korvis?",
+     "ekraan": "MITU MUNA ON KORVIS?",
+     "voti": "Mitu muna on korvis?",
+     "markus": "A: 3 numbrit; õige = munade arv"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Loeme veel kord koos. Näita sõrmega igat muna.",
+     "ekraan": "LOEME VEEL KORD KOOS. NÄITA SÕRMEGA IGAT MUNA.",
+     "voti": "Loeme veel kord koos. Näita sõrmega igat muna.",
+     "markus": "vale vastus: munad helendavad ükshaaval"
+    },
+    {
+     "kes": "muhv",
+     "tekst": "Täpselt nii palju, kui vaja!",
+     "ekraan": "TÄPSELT NII PALJU, KUI VAJA!",
+     "voti": "@muhv:Täpselt nii palju, kui vaja!",
+     "markus": "õige vastus"
+    },
+    {
+     "kes": "muhv",
+     "tekst": "Sõtku tainast koos minuga!",
+     "ekraan": "SÕTKU TAINAST KOOS MINUGA!",
+     "voti": "@muhv:Sõtku tainast koos minuga!",
+     "markus": "laps hõõrub sõrmega tainast"
+    },
+    {
+     "kes": "muhv",
+     "tekst": "Sai on ahjus. Tunned, kuidas lõhnab?",
+     "ekraan": "SAI ON AHJUS. TUNNED, KUIDAS LÕHNAB?",
+     "voti": "@muhv:Sai on ahjus. Tunned, kuidas lõhnab?",
+     "markus": "aur, lõhnatriibud"
+    },
+    {
+     "kes": "muhv",
+     "tekst": "Sai on valmis ja soe! Üks sai on sinule. Aitäh, abiline!",
+     "ekraan": "SAI ON VALMIS JA SOE! ÜKS SAI ON SINULE. AITÄH, ABILINE!",
+     "voti": "@muhv:Sai on valmis ja soe! Üks sai on sinule. Aitäh, abiline!",
+     "markus": "palve ✓, sai kotti"
+    }
+   ]
+  },
+  {
+   "id": "K5",
+   "pealkiri": "Palve: Leeni raamat",
+   "kus": "linnuse park (vana tamm)",
+   "millal": "laps valis Leeni palve",
+   "read": [
+    {
+     "kes": "leeni",
+     "tekst": "Oi, ma kaotasin oma raamatu!",
+     "ekraan": "OI, MA KAOTASIN OMA RAAMATU!",
+     "voti": "@leeni:Oi, ma kaotasin oma raamatu!",
+     "markus": "Leeni raamatukogu ukse ees, murelik"
+    },
+    {
+     "kes": "leeni",
+     "tekst": "Lugesin seda pargis vana tamme all.",
+     "ekraan": "LUGESIN SEDA PARGIS VANA TAMME ALL.",
+     "voti": "@leeni:Lugesin seda pargis vana tamme all.",
+     "markus": "jäljed pargi poole"
+    },
+    {
+     "kes": "leeni",
+     "tekst": "Minu raamatul on punane kaas ja peal on täht L.",
+     "ekraan": "MINU RAAMATUL ON PUNANE KAAS JA PEAL ON TÄHT L.",
+     "voti": "@leeni:Minu raamatul on punane kaas ja peal on täht L.",
+     "markus": "pilt raamatust tahvlil (vihje alati nähtav)"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Lähme parki. Järgi jälgi!",
+     "ekraan": "LÄHME PARKI. JÄRGI JÄLGI!",
+     "voti": "Lähme parki. Järgi jälgi!",
+     "markus": ""
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Siin on palju asju. Otsi punast raamatut, millel on täht L.",
+     "ekraan": "SIIN ON PALJU ASJU. OTSI PUNAST RAAMATUT, MILLEL ON TÄHT L.",
+     "voti": "Siin on palju asju. Otsi punast raamatut, millel on täht L.",
+     "markus": "tähelepanu: raamat peidus asjade vahel"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "See on punane, aga see pole raamat. Otsime edasi!",
+     "ekraan": "SEE ON PUNANE, AGA SEE POLE RAAMAT. OTSIME EDASI!",
+     "voti": "See on punane, aga see pole raamat. Otsime edasi!",
+     "markus": "vale ese: sõbralik vihje, ese helendab tunnusega"
+    },
+    {
+     "kes": "leeni",
+     "tekst": "Minu raamat! Aitäh, sa leidsid selle üles!",
+     "ekraan": "MINU RAAMAT! AITÄH, SA LEIDSID SELLE ÜLES!",
+     "voti": "@leeni:Minu raamat! Aitäh, sa leidsid selle üles!",
+     "markus": "palve ✓ – Leeni on pargis järel"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Vaata, puu all midagi helendab!",
+     "ekraan": "VAATA, PUU ALL MIDAGI HELENDAB!",
+     "voti": "Vaata, puu all midagi helendab!",
+     "markus": "tamme juurte vahel helendab munapesa"
+    },
+    {
+     "kes": "leeni",
+     "tekst": "Oi! Sa leidsid lohemuna!",
+     "ekraan": "OI! SA LEIDSID LOHEMUNA!",
+     "voti": "@leeni:Oi! Sa leidsid lohemuna!",
+     "markus": ""
+    },
+    {
+     "kes": "leeni",
+     "tekst": "Seda muna on siin kaua oodatud.",
+     "ekraan": "SEDA MUNA ON SIIN KAUA OODATUD.",
+     "voti": "@leeni:Seda muna on siin kaua oodatud.",
+     "markus": ""
+    },
+    {
+     "kes": "leeni",
+     "tekst": "Pane käsi muna peale. Muna on soe.",
+     "ekraan": "PANE KÄSI MUNA PEALE. MUNA ON SOE.",
+     "voti": "@leeni:Pane käsi muna peale. Muna on soe.",
+     "markus": "kuldne nupp munal; puudutus → muna kõigub"
+    },
+    {
+     "kes": "leeni",
+     "tekst": "Lohepoeg kuulab juba seest.",
+     "ekraan": "LOHEPOEG KUULAB JUBA SEEST.",
+     "voti": "@leeni:Lohepoeg kuulab juba seest.",
+     "markus": ""
+    },
+    {
+     "kes": "leeni",
+     "tekst": "Lohed armastavad lugusid. Kui sa talle raamatu loed, tuleb ta välja.",
+     "ekraan": "LOHED ARMASTAVAD LUGUSID. KUI SA TALLE RAAMATU LOED, TULEB TA VÄLJA.",
+     "voti": "@leeni:Lohed armastavad lugusid. Kui sa talle raamatu loed, tuleb ta välja.",
+     "markus": "konks: raamat = koorumine"
+    },
+    {
+     "kes": "leeni",
+     "tekst": "Võta see raamat kaasa. Loe see kodus munale ette.",
+     "ekraan": "VÕTA SEE RAAMAT KAASA. LOE SEE KODUS MUNALE ETTE.",
+     "voti": "@leeni:Võta see raamat kaasa. Loe see kodus munale ette.",
+     "markus": "raamat läheb Klotsu kotti"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Muna! Lohemuna! Viime selle koju.",
+     "ekraan": "MUNA! LOHEMUNA! VIIME SELLE KOJU.",
+     "voti": "Muna! Lohemuna! Viime selle koju.",
+     "markus": "olemas; jäljed kodu poole"
+    }
+   ]
+  },
+  {
+   "id": "K6",
+   "pealkiri": "Kodu hoov",
+   "kus": "Klotsu kodu: roheline maja (lapse päris kodu kuju, aadressi ei näidata)",
+   "millal": "muna toodud koju",
+   "read": [
+    {
+     "kes": "klotsu",
+     "tekst": "See on meie kodu. Roheline maja!",
+     "ekraan": "SEE ON MEIE KODU. ROHELINE MAJA!",
+     "voti": "See on meie kodu. Roheline maja!",
+     "markus": "kaamera näitab maja ja hoovi"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Paneme muna pessa. Siin on tal soe ja hea.",
+     "ekraan": "PANEME MUNA PESSA. SIIN ON TAL SOE JA HEA.",
+     "voti": "Paneme muna pessa. Siin on tal soe ja hea.",
+     "markus": "laps puudutab hoovis pesa"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Kuula! Muna koputab!",
+     "ekraan": "KUULA! MUNA KOPUTAB!",
+     "voti": "Kuula! Muna koputab!",
+     "markus": "muna kõigub, koputuse heli"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Muna tahab lugu kuulda. Istume ja loeme raamatu!",
+     "ekraan": "MUNA TAHAB LUGU KUULDA. ISTUME JA LOEME RAAMATU!",
+     "voti": "Muna tahab lugu kuulda. Istume ja loeme raamatu!",
+     "markus": "avaneb esimene raamat (R1, O-128)"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Muna on kodus. Järgmisel korral vaatame, mis juhtub!",
+     "ekraan": "MUNA ON KODUS. JÄRGMISEL KORRAL VAATAME, MIS JUHTUB!",
+     "voti": "Muna on kodus. Järgmisel korral vaatame, mis juhtub!",
+     "markus": "ainult kui laps lõpetab enne raamatut"
+    }
+   ]
+  },
+  {
+   "id": "K7",
+   "pealkiri": "Koorumine",
+   "kus": "kodu hoov",
+   "millal": "esimene raamat loetud",
+   "read": [
+    {
+     "kes": "klotsu",
+     "tekst": "Muna liigub!",
+     "ekraan": "MUNA LIIGUB!",
+     "voti": "Muna liigub!",
+     "markus": ""
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Praks! Koor läks katki!",
+     "ekraan": "PRAKS! KOOR LÄKS KATKI!",
+     "voti": "Praks! Koor läks katki!",
+     "markus": "pragu, sädemed"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Vaata, väike lohe!",
+     "ekraan": "VAATA, VÄIKE LOHE!",
+     "voti": "Vaata, väike lohe!",
+     "markus": "beebilohe (O-231 järk 1) pilgutab silmi"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Tere tulemast, väike lohe!",
+     "ekraan": "TERE TULEMAST, VÄIKE LOHE!",
+     "voti": "Tere tulemast, väike lohe!",
+     "markus": ""
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Ta vaatab sind. Sina oled tema esimene sõber.",
+     "ekraan": "TA VAATAB SIND. SINA OLED TEMA ESIMENE SÕBER.",
+     "voti": "Ta vaatab sind. Sina oled tema esimene sõber.",
+     "markus": "lohe nühib lapse kätt"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Lohel on vaja nime. Pane talle nimi!",
+     "ekraan": "LOHEL ON VAJA NIME. PANE TALLE NIMI!",
+     "voti": "Lohel on vaja nime. Pane talle nimi!",
+     "markus": "tähepank (tähestiku järjekorras)"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Vali tähed ja pane need ritta.",
+     "ekraan": "VALI TÄHED JA PANE NEED RITTA.",
+     "voti": "Vali tähed ja pane need ritta.",
+     "markus": ""
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Ilus nimi! Nüüd on lohel nimi.",
+     "ekraan": "ILUS NIMI! NÜÜD ON LOHEL NIMI.",
+     "voti": "Ilus nimi! Nüüd on lohel nimi.",
+     "markus": "nimi salvestub"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Lohe kasvab igast raamatust, mida sa loed.",
+     "ekraan": "LOHE KASVAB IGAST RAAMATUST, MIDA SA LOED.",
+     "voti": "Lohe kasvab igast raamatust, mida sa loed.",
+     "markus": "lohe kasvuriba"
+    }
+   ]
+  },
+  {
+   "id": "K8",
+   "pealkiri": "Beriti ja lohe",
+   "kus": "kodu hoov",
+   "millal": "kohe pärast nime (sama mängukord)",
+   "read": [
+    {
+     "kes": "beriti",
+     "tekst": "Kes see on? Kas see on uus sõber?",
+     "ekraan": "KES SEE ON? KAS SEE ON UUS SÕBER?",
+     "voti": "@beriti:Kes see on? Kas see on uus sõber?",
+     "markus": "Beriti (rõõmus kera) piilub aia tagant"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "See on meie lohepoeg.",
+     "ekraan": "SEE ON MEIE LOHEPOEG.",
+     "voti": "See on meie lohepoeg.",
+     "markus": ""
+    },
+    {
+     "kes": "beriti",
+     "tekst": "Kõik vaatavad ainult lohet. Mina olen ka siin!",
+     "ekraan": "KÕIK VAATAVAD AINULT LOHET. MINA OLEN KA SIIN!",
+     "voti": "@beriti:Kõik vaatavad ainult lohet. Mina olen ka siin!",
+     "markus": "Beriti muutub pikaks pahuraks kolliks"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Oi, Beriti on pahane. Ta arvab, et me unustasime ta ära.",
+     "ekraan": "OI, BERITI ON PAHANE. TA ARVAB, ET ME UNUSTASIME TA ÄRA.",
+     "voti": "Oi, Beriti on pahane. Ta arvab, et me unustasime ta ära.",
+     "markus": "tunde nimetamine"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Pahane olla võib. Aitame tal rahuneda.",
+     "ekraan": "PAHANE OLLA VÕIB. AITAME TAL RAHUNEDA.",
+     "voti": "Pahane olla võib. Aitame tal rahuneda.",
+     "markus": ""
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Hingame koos.",
+     "ekraan": "HINGAME KOOS.",
+     "voti": "Hingame koos.",
+     "markus": "beritiCalm: 3 hingetõmmet"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Hinga sisse.",
+     "ekraan": "HINGA SISSE.",
+     "voti": "Hinga sisse.",
+     "markus": "hingamisring kasvab"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Hinga välja.",
+     "ekraan": "HINGA VÄLJA.",
+     "voti": "Hinga välja.",
+     "markus": "hingamisring kahaneb"
+    },
+    {
+     "kes": "beriti",
+     "tekst": "Ma kartsin, et sa ei ole enam minu sõber.",
+     "ekraan": "MA KARTSIN, ET SA EI OLE ENAM MINU SÕBER.",
+     "voti": "@beriti:Ma kartsin, et sa ei ole enam minu sõber.",
+     "markus": "Beriti on jälle kollane kera"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Sa oled ikka meie sõber. Sõpru võib olla mitu.",
+     "ekraan": "SA OLED IKKA MEIE SÕBER. SÕPRU VÕIB OLLA MITU.",
+     "voti": "Sa oled ikka meie sõber. Sõpru võib olla mitu.",
+     "markus": ""
+    },
+    {
+     "kes": "beriti",
+     "tekst": "Kas ma võin lohele laulu laulda?",
+     "ekraan": "KAS MA VÕIN LOHELE LAULU LAULDA?",
+     "voti": "@beriti:Kas ma võin lohele laulu laulda?",
+     "markus": ""
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Muidugi! Lohe kuulab ja jääb magama.",
+     "ekraan": "MUIDUGI! LOHE KUULAB JA JÄÄB MAGAMA.",
+     "voti": "Muidugi! Lohe kuulab ja jääb magama.",
+     "markus": "Beriti ümiseb, lohe kerib end kerra"
+    }
+   ]
+  },
+  {
+   "id": "K9",
+   "pealkiri": "Õhtu ja tuli tornis",
+   "kus": "Raekoja plats, õhtu",
+   "millal": "kõik kolm palvet tehtud",
+   "read": [
+    {
+     "kes": "leopold",
+     "tekst": "Kõik palved on tehtud! Aitäh, abiline.",
+     "ekraan": "KÕIK PALVED ON TEHTUD! AITÄH, ABILINE.",
+     "voti": "@leopold:Kõik palved on tehtud! Aitäh, abiline.",
+     "markus": "tahvlil 3 ✓, linnapea raekoja uksel"
+    },
+    {
+     "kes": "leopold",
+     "tekst": "Terve linn räägib sinust.",
+     "ekraan": "TERVE LINN RÄÄGIB SINUST.",
+     "voti": "@leopold:Terve linn räägib sinust.",
+     "markus": "elanikud lehvitavad"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Vaata, laternad süttivad.",
+     "ekraan": "VAATA, LATERNAD SÜTTIVAD.",
+     "voti": "Vaata, laternad süttivad.",
+     "markus": "videvik, laternad ükshaaval"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Mis see on? Linnuse tornis vilgub tuli!",
+     "ekraan": "MIS SEE ON? LINNUSE TORNIS VILGUB TULI!",
+     "voti": "Mis see on? Linnuse tornis vilgub tuli!",
+     "markus": "kaamera pöörab linnuse poole"
+    },
+    {
+     "kes": "leopold",
+     "tekst": "Seal tornis ei ela ju keegi...",
+     "ekraan": "SEAL TORNIS EI ELA JU KEEGI...",
+     "voti": "@leopold:Seal tornis ei ela ju keegi...",
+     "markus": ""
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Järgmisel korral uurime, kes seal on!",
+     "ekraan": "JÄRGMISEL KORRAL UURIME, KES SEAL ON!",
+     "voti": "Järgmisel korral uurime, kes seal on!",
+     "markus": "mängukorra lõpp; tahvlile tulevad uued palved"
+    }
+   ]
+  }
+ ],
+ "palved": [
+  {
+   "id": "tuuli_kiri",
+   "kes": "tuuli",
+   "ala": "read",
+   "stseen": "K3",
+   "tahvel": "TUULI KIRJAD",
+   "kuula": {
+    "kes": "tuuli",
+    "tekst": "Aita mul kirjad ära viia!",
+    "ekraan": "AITA MUL KIRJAD ÄRA VIIA!",
+    "voti": "@tuuli:Aita mul kirjad ära viia!"
+   },
+   "pikkus": [
+    1,
+    3,
+    "kiri"
+   ],
+   "oskus": "nime lugemine häälik haaval; nimi õppemootori taseme järgi",
+   "andmed": {
+    "kirjad": [
+     {
+      "nimi": "MUHV",
+      "maja": "pagariäri",
+      "pilt": "sai"
+     },
+     {
+      "nimi": "LEENI",
+      "maja": "raamatukogu",
+      "pilt": "raamat"
+     },
+     {
+      "nimi": "LEOPOLD",
+      "maja": "raekoda",
+      "pilt": "kroon"
+     }
+    ]
+   },
+   "tasu": {
+    "mundid": 1,
+    "klotsid": {
+     "puit": 2
+    }
+   }
+  },
+  {
+   "id": "muhv_saiad",
+   "kes": "muhv",
+   "ala": "math",
+   "stseen": "K4",
+   "tahvel": "MUHVI SAIAD",
+   "kuula": {
+    "kes": "muhv",
+    "tekst": "Mul on vaja mune!",
+    "ekraan": "MUL ON VAJA MUNE!",
+    "voti": "@muhv:Mul on vaja mune!"
+   },
+   "pikkus": [
+    2,
+    5,
+    "muna"
+   ],
+   "oskus": "loendamine üks ühele (münt ↔ muna), hulk korvis; CPA: K mündid laual → P korv → A number",
+   "andmed": {
+    "hind": 1,
+    "valikud": 3
+   },
+   "tasu": {
+    "mundid": 1,
+    "klotsid": {
+     "kivi": 2
+    },
+    "ese": "sai"
+   }
+  },
+  {
+   "id": "leeni_raamat",
+   "kes": "leeni",
+   "ala": "logic",
+   "stseen": "K5",
+   "tahvel": "LEENI RAAMAT",
+   "kuula": {
+    "kes": "leeni",
+    "tekst": "Ma kaotasin oma raamatu!",
+    "ekraan": "MA KAOTASIN OMA RAAMATU!",
+    "voti": "@leeni:Ma kaotasin oma raamatu!"
+   },
+   "pikkus": [
+    2,
+    6,
+    "segaja"
+   ],
+   "oskus": "tähelepanu: leia ese 2 tunnuse järgi (punane + raamat + täht L) segajate vahel",
+   "andmed": {
+    "segajad": [
+     "punane pall",
+     "punane kast",
+     "sinine raamat",
+     "punane müts",
+     "roheline raamat",
+     "punane kruus"
+    ]
+   },
+   "tasu": {
+    "mundid": 1,
+    "klotsid": {
+     "klaas": 1
+    },
+    "ese": "lohemuna"
+   }
+  }
+ ],
+ "tulekul": [
+  {
+   "id": "kaal",
+   "kes": "kaupmees Vaekojas",
+   "ala": "math",
+   "mis": "vaekausid tasakaalu (rohkem/vähem)",
+   "klotsid": {
+    "kivi": 2
+   }
+  },
+  {
+   "id": "tornikell",
+   "kes": "linnapea Leopold",
+   "ala": "math",
+   "mis": "kell õigeks enne, kui see lööb",
+   "klotsid": {
+    "katusekivi": 2
+   }
+  },
+  {
+   "id": "turg_myyk",
+   "kes": "Vana Kilpkonn",
+   "ala": "math",
+   "mis": "müüb oma saaki, annab raha tagasi (R1–R3)",
+   "klotsid": {
+    "klaas": 1
+   }
+  },
+  {
+   "id": "peidetud_tahed",
+   "kes": "linnuse valvur",
+   "ala": "read",
+   "mis": "tähed vallikraavi äärest tähestiku järjekorras",
+   "klotsid": {
+    "kivi": 2
+   }
+  },
+  {
+   "id": "kiik",
+   "kes": "lapsed mänguväljakul",
+   "ala": "tunded",
+   "mis": "tüli kiige pärast → järjekord, koos kiikumine",
+   "klotsid": {
+    "puit": 2
+   }
+  },
+  {
+   "id": "oravad",
+   "kes": "pargivaht",
+   "ala": "world",
+   "mis": "loenda oravaid, märka aastaaega",
+   "klotsid": {
+    "puit": 2
+   }
+  },
+  {
+   "id": "katus",
+   "kes": "katusemeister Vaekoja juures",
+   "ala": "logic",
+   "mis": "laob katusekive mustri järgi (järjestus)",
+   "klotsid": {
+    "katusekivi": 3
+   }
+  }
+ ],
+ "kiitus": [
+  {
+   "kes": "klotsu",
+   "tekst": "Õige! Väga hästi.",
+   "ekraan": "ÕIGE! VÄGA HÄSTI.",
+   "voti": "Õige! Väga hästi."
+  },
+  {
+   "kes": "klotsu",
+   "tekst": "Just nii!",
+   "ekraan": "JUST NII!",
+   "voti": "Just nii!"
+  },
+  {
+   "kes": "klotsu",
+   "tekst": "Tubli, et proovisid uuesti!",
+   "ekraan": "TUBLI, ET PROOVISID UUESTI!",
+   "voti": "Tubli, et proovisid uuesti!"
+  },
+  {
+   "kes": "klotsu",
+   "tekst": "Proovime veel kord. Sa saad hakkama.",
+   "ekraan": "PROOVIME VEEL KORD. SA SAAD HAKKAMA.",
+   "voti": "Proovime veel kord. Sa saad hakkama."
+  }
+ ]
+}

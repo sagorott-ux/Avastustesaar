@@ -1,0 +1,40 @@
+{
+ "versioon": 1,
+ "allikas": "Claude 05.12 (O-299): peidetud asjad – lohemunad, kaardikillud, aare; lohepoeg nuusutab. Hääled Voice/index_leiud",
+ "read": {
+  "peitu": "Täna on linna peidetud uued asjad. Otsi neid!",
+  "nina": "Kui ei leia, vajuta ninale. Lohepoeg aitab nuusutada.",
+  "nuusk": "Lohepoeg nuusutab. Sealt poolt lõhnab!",
+  "muna": "Leidsid lohemuna! Viime selle pessa. Homme koorub!",
+  "kild": "Leidsid kaardikillu!",
+  "kild_n": [
+   "Veel kolm killu.",
+   "Veel kaks killu.",
+   "Veel üks kild!"
+  ],
+  "koik": "Said kõik tänased asjad kätte! Tubli!",
+  "kaart": "Neli killu on koos. See on aardekaart!",
+  "kaart2": "Rist näitab, kus aare on. Lähme otsima!",
+  "otsi": "Järgi helendavaid jälgi. Aare on lähedal.",
+  "aare": "Aardekirst! Vaatame, mis seal sees on.",
+  "aare2": "Kuldne muna ja kümme münti! Homme koorub kuldmunast keegi eriline.",
+  "kooris": "Vaata! Öösel koorus munast keegi.",
+  "elukas": [
+   "Munast koorus Tuluke! Ta jääb linna elama.",
+   "Munast koorus Mullike! Ta jääb linna elama.",
+   "Munast koorus Sammalik! Ta jääb linna elama.",
+   "Munast koorus Päikseke! Ta jääb linna elama.",
+   "Munast koorus Lillake! Ta jääb linna elama.",
+   "Munast koorus Laineke! Ta jääb linna elama.",
+   "Munast koorus Pilveke! Ta jääb linna elama.",
+   "Kuldmunast koorus Kullake! Ta on väga eriline."
+  ],
+  "oskus_tuli": "Lohepoeg õppis tuld puhuma! Nüüd saab ta jääd sulatada.",
+  "oskus_katus": "Lohepoeg õppis hüppama ja lendama! Nüüd jõuab ta madalatele katustele.",
+  "oskus_ujub": "Lohepoeg õppis ujuma! Nüüd toob ta vette peidetud asjad kätte.",
+  "jaas": "See asi on jäässe külmunud. Lohepoeg, puhu tuld!",
+  "sulas": "Jää sulas ära! Nüüd saad selle võtta.",
+  "katusel": "Asi on katusel. Lohepoeg aitab sind üles!",
+  "vees": "Asi on vees. Lohepoeg ujub sinna!"
+ }
+}

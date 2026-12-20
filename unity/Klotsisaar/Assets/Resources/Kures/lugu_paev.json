@@ -1,0 +1,29 @@
+{
+ "versioon": 1,
+ "allikas": "Claude 05.12 (O-298); Ott 05.12: lehe toob postiljon Tuuli, mängupäev = päris päev; hääled Voice/index_paev (p000…)",
+ "hommik": ["@tuuli:Tere hommikust! Värske linnaleht!", "@tuuli:Vaata, mis linnas juhtus!"],
+ "lopp": "Lähme aitama!",
+ "ohtu": ["Lohepoeg haigutab. Täna oli tore päev.", "Homme juhtub midagi uut. Kuula!"],
+ "uudised": [
+  {"id": "kell_seisab", "palve": "tornikell", "e": "🔔", "pealkiri": "RAEKOJA KELL JÄI SEISMA", "lause": "Raekoja kell jäi öösel seisma. Keegi ei tea, mis kell on!", "vihje": "Raekoja tornis tiksub midagi imelikult."},
+  {"id": "kell_vales", "palve": "tornikell", "e": "🔔", "pealkiri": "KELL LÖÖB VALESTI", "lause": "Tornikell lõi keset ööd kolmteist korda!", "vihje": "Kellalööja Ken ei saanud täna magada."},
+  {"id": "kaal_kass", "palve": "kaal", "e": "⚖️", "pealkiri": "KASS ON RASKEM KUI LEHM?", "lause": "Vaekoja kaal näitab, et kass on raskem kui lehm!", "vihje": "Vaekojas kõlkus öösel midagi."},
+  {"id": "kaal_kivid", "palve": "kaal", "e": "⚖️", "pealkiri": "KAALUKIVID SEGAMINI", "lause": "Vaekoja kaalukivid on kõik segamini läinud.", "vihje": "Hoiu otsib homme abilist."},
+  {"id": "lett_uus", "palve": "turg_myyk", "e": "🐢", "pealkiri": "TURUL AVATAKSE LETT", "lause": "Kilpkonn avab turul uue leti. Ostjaid on palju!", "vihje": "Turul räägitakse millestki uuest."},
+  {"id": "lett_mundid", "palve": "turg_myyk", "e": "🪙", "pealkiri": "MÜNDID VEERESID LAIALI", "lause": "Kilpkonna mündikott kukkus ja mündid veeresid laiali.", "vihje": "Turul kõliseb homme midagi."},
+  {"id": "tahed_kukkusid", "palve": "peidetud_tahed", "e": "🌠", "pealkiri": "LINNUSE KOHAL KUKKUSID TÄHED", "lause": "Öösel nähti, kuidas linnuse kohale kukkusid tähed.", "vihje": "Linnuse kohal vilkus öösel valgus."},
+  {"id": "tahed_peidus", "palve": "peidetud_tahed", "e": "⭐", "pealkiri": "KUSTAV OTSIB TÄHTI", "lause": "Valvur Kustav kaotas oma kuldsed tähed ära.", "vihje": "Kustav vaatab homme kõik nurgad läbi."},
+  {"id": "kiik_tyli", "palve": "kiik", "e": "🛝", "pealkiri": "TÜLI KIIGE PÄRAST", "lause": "Pargis on suur tüli. Kõik tahavad korraga kiikuda!", "vihje": "Mänguväljakul on homme palju lapsi."},
+  {"id": "kiik_kriuksub", "palve": "kiik", "e": "🛝", "pealkiri": "KIIK KRIUKSUB", "lause": "Pargi kiik kriuksub nii valjult, et linnud lendasid ära.", "vihje": "Pargis kriuksub midagi."},
+  {"id": "oravad_pahklid", "palve": "oravad", "e": "🐿️", "pealkiri": "ORAVAD KAOTASID PÄHKLID", "lause": "Pargi oravad unustasid, kuhu nad pähklid peitsid.", "vihje": "Oravad sagivad pargis ärevalt."},
+  {"id": "oravad_kylm", "palve": "oravad", "e": "🌰", "pealkiri": "ORAVAD KOGUVAD TALVEKS", "lause": "Oravad koguvad talveks varusid, aga neil on abi vaja.", "vihje": "Salme räägib homme oravatest."},
+  {"id": "katus_torm", "palve": "katus", "e": "🌬️", "pealkiri": "TORM VIIS KATUSEKIVID", "lause": "Öine torm viis ühe maja katuselt kivid.", "vihje": "Tuul tõuseb öösel."},
+  {"id": "katus_lind", "palve": "katus", "e": "🐦", "pealkiri": "LIND ON KATUSEL LÕKSUS", "lause": "Katusel on auk ja selles istub üks hirmunud lind.", "vihje": "Ehitaja Tõnu pakib homme tööriistu."},
+  {"id": "kiri_imelik", "palve": "tuuli_kiri", "e": "✉️", "pealkiri": "SALAPÄRANE KIRI", "lause": "Ma leidsin kirja, millel pole nime peal!", "vihje": "Postkastis sahiseb midagi."},
+  {"id": "kiri_palju", "palve": "tuuli_kiri", "e": "📮", "pealkiri": "KIRJADE MÄGI", "lause": "Mul on täna nii palju kirju, et kott ei lähe kinni!", "vihje": "Tuuli kott on homme väga raske."},
+  {"id": "saiad_ahi", "palve": "muhv_saiad", "e": "🍞", "pealkiri": "PAGARI AHI KUSTUS", "lause": "Muhvi pagariahi kustus öösel ja saiad jäid toored.", "vihje": "Pagariäris lõhnab homme hästi."},
+  {"id": "saiad_tellimus", "palve": "muhv_saiad", "e": "🍞", "pealkiri": "SUUR SAIATELLIMUS", "lause": "Muhv sai suure tellimuse: sada saia hommikuks!", "vihje": "Muhv küpsetab terve öö."},
+  {"id": "raamat_kadus", "palve": "leeni_raamat", "e": "📚", "pealkiri": "RAAMAT KADUS", "lause": "Raamatukogust on kadunud kõige paksem raamat.", "vihje": "Raamatukogus sosistab keegi."},
+  {"id": "raamat_tuul", "palve": "leeni_raamat", "e": "📖", "pealkiri": "RAAMATU LEHED LENDASID", "lause": "Tuul viis raamatukogu aknast raamatu lehed tänavale.", "vihje": "Leeni otsib homme abilist."}
+ ]
+}

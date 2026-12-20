@@ -1,0 +1,435 @@
+{
+ "versioon": 1,
+ "allikas": "tools/saar/kuressaare/lugu/retked.py",
+ "otsused": [
+  "O-280",
+  "O-281"
+ ],
+ "ulesandeid": {
+  "min": 3,
+  "max": 6,
+  "markus": "arv keskendumise järgi (kord1 valem), õppemootor valib"
+ },
+ "kes": {
+  "klotsu": {
+   "nimi": "Klotsu / jutustaja",
+   "loom": "",
+   "kola": "pro"
+  },
+  "sammal": {
+   "nimi": "Sammalmõmm (tammiku olend)",
+   "loom": "samblast kerakene, tõrumüts",
+   "kola": "rb:3:0.97"
+  },
+  "tuuleke": {
+   "nimi": "Tuuleke (Angla)",
+   "loom": "väike tuulevaim, sabaks lint",
+   "kola": "rb:7:1.06"
+  },
+  "kivi": {
+   "nimi": "Taevakivi (Kaali)",
+   "loom": "ümar kivikoll, tähetäpid",
+   "kola": "rb:-5:0.92"
+  },
+  "karbik": {
+   "nimi": "Karbik (Panga)",
+   "loom": "vana merekarp, kivist",
+   "kola": "rb:-2:0.95:f"
+  },
+  "udu": {
+   "nimi": "Udutuk (Sõrve)",
+   "loom": "udupilveke silmadega",
+   "kola": "rb:5:1.0"
+  },
+  "hyljes": {
+   "nimi": "Hülgepoeg Hõbe (Vilsandi)",
+   "loom": "valge kohev hülgepoeg",
+   "kola": "rb:8:1.05"
+  },
+  "loheema": {
+   "nimi": "Lohe-ema (Abruka)",
+   "loom": "suur kuldsete sulgedega lohe",
+   "kola": "rb:-6:0.9:f"
+  }
+ },
+ "retked": [
+  {
+   "id": "tammik",
+   "koht": "LOODE TAMMIK",
+   "soiduk": "jalgsi",
+   "avaneb": "pärast linnuse saladuse 5. peatükki",
+   "rahunemine": "hingamine",
+   "leid": "tõrud (puit ×4)",
+   "kleebis": "tamm",
+   "read": [
+    {
+     "kes": "klotsu",
+     "tekst": "See on Loode tammik. Siin kasvavad väga vanad tammed.",
+     "ekraan": "SEE ON LOODE TAMMIK. SIIN KASVAVAD VÄGA VANAD TAMMED.",
+     "voti": "See on Loode tammik. Siin kasvavad väga vanad tammed.",
+     "markus": "saabumine, linnulaul"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Vaata maha. Siin on loomade jäljed. Kelle omad need on?",
+     "ekraan": "VAATA MAHA. SIIN ON LOOMADE JÄLJED. KELLE OMAD NEED ON?",
+     "voti": "Vaata maha. Siin on loomade jäljed. Kelle omad need on?",
+     "markus": "jäljed: rebane, siil, metskits"
+    },
+    {
+     "kes": "sammal",
+     "tekst": "Ai-ai! Keegi astus mu samblast kodu peale!",
+     "ekraan": "AI-AI! KEEGI ASTUS MU SAMBLAST KODU PEALE!",
+     "voti": "@sammal:Ai-ai! Keegi astus mu samblast kodu peale!",
+     "markus": "Sammalmõmm on pahane, sammal sasitud"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Sammalmõmm on pahane. Ta kodu sai katki.",
+     "ekraan": "SAMMALMÕMM ON PAHANE. TA KODU SAI KATKI.",
+     "voti": "Sammalmõmm on pahane. Ta kodu sai katki.",
+     "markus": "tunde nimetamine"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Hingame koos. Hinga sisse. Hinga välja.",
+     "ekraan": "HINGAME KOOS. HINGA SISSE. HINGA VÄLJA.",
+     "voti": "Hingame koos. Hinga sisse. Hinga välja.",
+     "markus": "hingamine"
+    },
+    {
+     "kes": "sammal",
+     "tekst": "Aitäh. Kas aitad mul sammalt tagasi siluda?",
+     "ekraan": "AITÄH. KAS AITAD MUL SAMMALT TAGASI SILUDA?",
+     "voti": "@sammal:Aitäh. Kas aitad mul sammalt tagasi siluda?",
+     "markus": "laps silub sõrmega sammalt"
+    },
+    {
+     "kes": "sammal",
+     "tekst": "Nüüd on mu kodu jälle ilus. Võta need tõrud, sõber!",
+     "ekraan": "NÜÜD ON MU KODU JÄLLE ILUS. VÕTA NEED TÕRUD, SÕBER!",
+     "voti": "@sammal:Nüüd on mu kodu jälle ilus. Võta need tõrud, sõber!",
+     "markus": "leid; 6 ülesannet tammiku kohtades"
+    }
+   ]
+  },
+  {
+   "id": "angla",
+   "koht": "ANGLA TUULEVESKID",
+   "soiduk": "rattaga",
+   "avaneb": "pärast tammikut",
+   "rahunemine": "loendamine",
+   "leid": "jahu Muhvile + puit ×6",
+   "kleebis": "tuuleveskid",
+   "read": [
+    {
+     "kes": "klotsu",
+     "tekst": "Angla mäel seisab viis tuuleveskit. Loe need üle!",
+     "ekraan": "ANGLA MÄEL SEISAB VIIS TUULEVESKIT. LOE NEED ÜLE!",
+     "voti": "Angla mäel seisab viis tuuleveskit. Loe need üle!",
+     "markus": "loendamine"
+    },
+    {
+     "kes": "tuuleke",
+     "tekst": "Huuu! Ma puhun ja puhun, aga tiivad ei liigu!",
+     "ekraan": "HUUU! MA PUHUN JA PUHUN, AGA TIIVAD EI LIIGU!",
+     "voti": "@tuuleke:Huuu! Ma puhun ja puhun, aga tiivad ei liigu!",
+     "markus": "Tuuleke on kurb ja pahane, tiivad kinni"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Tuuleke on pettunud. Loeme koos viieni ja mõtleme siis.",
+     "ekraan": "TUULEKE ON PETTUNUD. LOEME KOOS VIIENI JA MÕTLEME SIIS.",
+     "voti": "Tuuleke on pettunud. Loeme koos viieni ja mõtleme siis.",
+     "markus": "loendamine 1–5"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Veski peab olema tuule poole. Keerame veskit!",
+     "ekraan": "VESKI PEAB OLEMA TUULE POOLE. KEERAME VESKIT!",
+     "voti": "Veski peab olema tuule poole. Keerame veskit!",
+     "markus": "laps keerab veskit, tuulelipp näitab suunda"
+    },
+    {
+     "kes": "tuuleke",
+     "tekst": "Tiivad käivad! Ma ei teadnud, et veskit saab keerata.",
+     "ekraan": "TIIVAD KÄIVAD! MA EI TEADNUD, ET VESKIT SAAB KEERATA.",
+     "voti": "@tuuleke:Tiivad käivad! Ma ei teadnud, et veskit saab keerata.",
+     "markus": ""
+    },
+    {
+     "kes": "tuuleke",
+     "tekst": "Võta see jahu Muhvile. Ta küpsetab sulle midagi head!",
+     "ekraan": "VÕTA SEE JAHU MUHVILE. TA KÜPSETAB SULLE MIDAGI HEAD!",
+     "voti": "@tuuleke:Võta see jahu Muhvile. Ta küpsetab sulle midagi head!",
+     "markus": "leid"
+    }
+   ]
+  },
+  {
+   "id": "kaali",
+   "koht": "KAALI KRAATER",
+   "soiduk": "rattaga",
+   "avaneb": "pärast Anglat",
+   "rahunemine": "turvaline koht",
+   "leid": "meteoriidikild (klaas ×3)",
+   "kleebis": "kraater",
+   "read": [
+    {
+     "kes": "klotsu",
+     "tekst": "Väga ammu kukkus siia taevast suur kivi. Vaata, kui sügav auk!",
+     "ekraan": "VÄGA AMMU KUKKUS SIIA TAEVAST SUUR KIVI. VAATA, KUI SÜGAV AUK!",
+     "voti": "Väga ammu kukkus siia taevast suur kivi. Vaata, kui sügav auk!",
+     "markus": "kraatri serv"
+    },
+    {
+     "kes": "kivi",
+     "tekst": "Mina kukkusin siia taevast. Ja keegi ei tule mulle külla.",
+     "ekraan": "MINA KUKKUSIN SIIA TAEVAST. JA KEEGI EI TULE MULLE KÜLLA.",
+     "voti": "@kivi:Mina kukkusin siia taevast. Ja keegi ei tule mulle külla.",
+     "markus": "Taevakivi on üksildane ja kurb"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Taevakivi on üksi ja kurb. Teeme talle hubase koha.",
+     "ekraan": "TAEVAKIVI ON ÜKSI JA KURB. TEEME TALLE HUBASE KOHA.",
+     "voti": "Taevakivi on üksi ja kurb. Teeme talle hubase koha.",
+     "markus": "turvaline koht: laps paneb kivi ümber lilled"
+    },
+    {
+     "kes": "kivi",
+     "tekst": "Siin on hea olla. Kas sa tuled veel?",
+     "ekraan": "SIIN ON HEA OLLA. KAS SA TULED VEEL?",
+     "voti": "@kivi:Siin on hea olla. Kas sa tuled veel?",
+     "markus": ""
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Muidugi! Sõbrad tulevad uuesti külla.",
+     "ekraan": "MUIDUGI! SÕBRAD TULEVAD UUESTI KÜLLA.",
+     "voti": "Muidugi! Sõbrad tulevad uuesti külla.",
+     "markus": "Taevakivi naeratab, tähetäpid helgivad"
+    },
+    {
+     "kes": "kivi",
+     "tekst": "Võta see kild. See on päris taevast.",
+     "ekraan": "VÕTA SEE KILD. SEE ON PÄRIS TAEVAST.",
+     "voti": "@kivi:Võta see kild. See on päris taevast.",
+     "markus": "leid"
+    }
+   ]
+  },
+  {
+   "id": "panga",
+   "koht": "PANGA PANK",
+   "soiduk": "lohega",
+   "avaneb": "lohe järk 3",
+   "rahunemine": "rääkimine",
+   "leid": "kivistis (kivi ×6)",
+   "kleebis": "pank",
+   "read": [
+    {
+     "kes": "klotsu",
+     "tekst": "See on Panga pank, kõrge kivisein mere ääres.",
+     "ekraan": "SEE ON PANGA PANK, KÕRGE KIVISEIN MERE ÄÄRES.",
+     "voti": "See on Panga pank, kõrge kivisein mere ääres.",
+     "markus": "lend panga kohal, tuul"
+    },
+    {
+     "kes": "karbik",
+     "tekst": "Mine ära! Lained loksuvad mu peale ja ma ei saa magada!",
+     "ekraan": "MINE ÄRA! LAINED LOKSUVAD MU PEALE JA MA EI SAA MAGADA!",
+     "voti": "@karbik:Mine ära! Lained loksuvad mu peale ja ma ei saa magada!",
+     "markus": "Karbik on tige"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Karbik on tige. Küsime, mis juhtus.",
+     "ekraan": "KARBIK ON TIGE. KÜSIME, MIS JUHTUS.",
+     "voti": "Karbik on tige. Küsime, mis juhtus.",
+     "markus": "rääkimine: laps valib küsimuse"
+    },
+    {
+     "kes": "karbik",
+     "tekst": "Ma olen siin kivis olnud nii kaua. Mul on igav ja väsinud.",
+     "ekraan": "MA OLEN SIIN KIVIS OLNUD NII KAUA. MUL ON IGAV JA VÄSINUD.",
+     "voti": "@karbik:Ma olen siin kivis olnud nii kaua. Mul on igav ja väsinud.",
+     "markus": "tõeline põhjus"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Kui me räägime, saab teine aru, mis tal tegelikult viga on.",
+     "ekraan": "KUI ME RÄÄGIME, SAAB TEINE ARU, MIS TAL TEGELIKULT VIGA ON.",
+     "voti": "Kui me räägime, saab teine aru, mis tal tegelikult viga on.",
+     "markus": ""
+    },
+    {
+     "kes": "karbik",
+     "tekst": "Aitäh, et kuulasid. Võta minu sõbra kivist kest.",
+     "ekraan": "AITÄH, ET KUULASID. VÕTA MINU SÕBRA KIVIST KEST.",
+     "voti": "@karbik:Aitäh, et kuulasid. Võta minu sõbra kivist kest.",
+     "markus": "leid"
+    }
+   ]
+  },
+  {
+   "id": "sorve",
+   "koht": "SÕRVE TULETORN",
+   "soiduk": "paadiga",
+   "avaneb": "pärast Pangat",
+   "rahunemine": "lähedus",
+   "leid": "tuletorni klaas (klaas ×4)",
+   "kleebis": "tuletorn",
+   "read": [
+    {
+     "kes": "klotsu",
+     "tekst": "See on Sõrve tuletorn. Tema tuli näitab laevadele teed.",
+     "ekraan": "SEE ON SÕRVE TULETORN. TEMA TULI NÄITAB LAEVADELE TEED.",
+     "voti": "See on Sõrve tuletorn. Tema tuli näitab laevadele teed.",
+     "markus": "õhtu, meri"
+    },
+    {
+     "kes": "udu",
+     "tekst": "Mul on hirm. Pimedas ei leia ma enam koju.",
+     "ekraan": "MUL ON HIRM. PIMEDAS EI LEIA MA ENAM KOJU.",
+     "voti": "@udu:Mul on hirm. Pimedas ei leia ma enam koju.",
+     "markus": "Udutuk on hirmul, udu laiub"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Udutuk kardab. Ole tema kõrval, siis ei ole ta üksi.",
+     "ekraan": "UDUTUK KARDAB. OLE TEMA KÕRVAL, SIIS EI OLE TA ÜKSI.",
+     "voti": "Udutuk kardab. Ole tema kõrval, siis ei ole ta üksi.",
+     "markus": "lähedus: laps hoiab Udutukku"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Süütame tuletorni tule. Vilguta mustrit: pikk, lühike, lühike!",
+     "ekraan": "SÜÜTAME TULETORNI TULE. VILGUTA MUSTRIT: PIKK, LÜHIKE, LÜHIKE!",
+     "voti": "Süütame tuletorni tule. Vilguta mustrit: pikk, lühike, lühike!",
+     "markus": "mustriülesanne"
+    },
+    {
+     "kes": "udu",
+     "tekst": "Ma näen valgust! Nüüd leian ma koju.",
+     "ekraan": "MA NÄEN VALGUST! NÜÜD LEIAN MA KOJU.",
+     "voti": "@udu:Ma näen valgust! Nüüd leian ma koju.",
+     "markus": "udu hajub, taevas tähed"
+    },
+    {
+     "kes": "udu",
+     "tekst": "Võta see klaasitükk. See helendab nagu tuletorn.",
+     "ekraan": "VÕTA SEE KLAASITÜKK. SEE HELENDAB NAGU TULETORN.",
+     "voti": "@udu:Võta see klaasitükk. See helendab nagu tuletorn.",
+     "markus": "leid"
+    }
+   ]
+  },
+  {
+   "id": "vilsandi",
+   "koht": "VILSANDI",
+   "soiduk": "paadiga",
+   "avaneb": "pärast Sõrvet",
+   "rahunemine": "hingamine ja otsimine",
+   "leid": "merekarbid (katusekivi ×4)",
+   "kleebis": "hylged",
+   "read": [
+    {
+     "kes": "klotsu",
+     "tekst": "Vilsandi kividel puhkavad hülged. Loenda neid!",
+     "ekraan": "VILSANDI KIVIDEL PUHKAVAD HÜLGED. LOENDA NEID!",
+     "voti": "Vilsandi kividel puhkavad hülged. Loenda neid!",
+     "markus": "loendamine"
+    },
+    {
+     "kes": "hyljes",
+     "tekst": "Kus mu ema on? Ma ei leia teda!",
+     "ekraan": "KUS MU EMA ON? MA EI LEIA TEDA!",
+     "voti": "@hyljes:Kus mu ema on? Ma ei leia teda!",
+     "markus": "Hõbe on hirmul ja nutab"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Hõbe on hirmul. Hingame enne koos, siis otsime.",
+     "ekraan": "HÕBE ON HIRMUL. HINGAME ENNE KOOS, SIIS OTSIME.",
+     "voti": "Hõbe on hirmul. Hingame enne koos, siis otsime.",
+     "markus": "hingamine"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Hõbeda ema on suur ja hall ning tal on täpid seljal.",
+     "ekraan": "HÕBEDA EMA ON SUUR JA HALL NING TAL ON TÄPID SELJAL.",
+     "voti": "Hõbeda ema on suur ja hall ning tal on täpid seljal.",
+     "markus": "tähelepanu: leia õige hüljes tunnuste järgi"
+    },
+    {
+     "kes": "hyljes",
+     "tekst": "Emme! Aitäh, et aitasid mind!",
+     "ekraan": "EMME! AITÄH, ET AITASID MIND!",
+     "voti": "@hyljes:Emme! Aitäh, et aitasid mind!",
+     "markus": "hülged ujuvad koos, pritsmed"
+    },
+    {
+     "kes": "hyljes",
+     "tekst": "Võta need karbid. Nad on ilusad nagu katusekivid.",
+     "ekraan": "VÕTA NEED KARBID. NAD ON ILUSAD NAGU KATUSEKIVID.",
+     "voti": "@hyljes:Võta need karbid. Nad on ilusad nagu katusekivid.",
+     "markus": "leid"
+    }
+   ]
+  },
+  {
+   "id": "abruka",
+   "koht": "ABRUKA",
+   "soiduk": "lohega",
+   "avaneb": "kõik retked tehtud + lohe järk 4 (8 raamatut)",
+   "rahunemine": "rõõm ja tänu",
+   "leid": "lohe-ema sulg (kroon lohe tornile)",
+   "kleebis": null,
+   "read": [
+    {
+     "kes": "klotsu",
+     "tekst": "Abruka saar! Siin elab lohe-ema.",
+     "ekraan": "ABRUKA SAAR! SIIN ELAB LOHE-EMA.",
+     "voti": "Abruka saar! Siin elab lohe-ema.",
+     "markus": "lend üle mere, Abruka lehtmets"
+    },
+    {
+     "kes": "loheema",
+     "tekst": "Mu poeg! Kui suureks sa oled kasvanud!",
+     "ekraan": "MU POEG! KUI SUUREKS SA OLED KASVANUD!",
+     "voti": "@loheema:Mu poeg! Kui suureks sa oled kasvanud!",
+     "markus": "lohe-ema laskub, lohepoeg lendab tema juurde"
+    },
+    {
+     "kes": "loheema",
+     "tekst": "Sina hoidsid mu poega ja lugesid talle lugusid. Aitäh sulle!",
+     "ekraan": "SINA HOIDSID MU POEGA JA LUGESID TALLE LUGUSID. AITÄH SULLE!",
+     "voti": "@loheema:Sina hoidsid mu poega ja lugesid talle lugusid. Aitäh sulle!",
+     "markus": "ema kummardab lapse poole"
+    },
+    {
+     "kes": "klotsu",
+     "tekst": "Lohepoeg on nii rõõmus. Rõõmu tasub jagada.",
+     "ekraan": "LOHEPOEG ON NII RÕÕMUS. RÕÕMU TASUB JAGADA.",
+     "voti": "Lohepoeg on nii rõõmus. Rõõmu tasub jagada.",
+     "markus": "rõõm ja tänu"
+    },
+    {
+     "kes": "loheema",
+     "tekst": "Mu poeg võib sinuga jääda. Tulge mulle tihti külla!",
+     "ekraan": "MU POEG VÕIB SINUGA JÄÄDA. TULGE MULLE TIHTI KÜLLA!",
+     "voti": "@loheema:Mu poeg võib sinuga jääda. Tulge mulle tihti külla!",
+     "markus": "lohepoeg jääb lapse juurde"
+    },
+    {
+     "kes": "loheema",
+     "tekst": "Võta see kuldne sulg. Pane see oma lohe tornile.",
+     "ekraan": "VÕTA SEE KULDNE SULG. PANE SEE OMA LOHE TORNILE.",
+     "voti": "@loheema:Võta see kuldne sulg. Pane see oma lohe tornile.",
+     "markus": "leid; Abrukal uus palvete tahvel"
+    }
+   ]
+  }
+ ]
+}
