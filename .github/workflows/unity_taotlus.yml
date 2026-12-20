@@ -1,0 +1,28 @@
+name: Unity litsentsi taotlus
+# Teeb Unity Personal litsentsi taotlusfaili (.alf). Käivitus: muuda unity/Klotsisaar/.litsents ja push (või Run workflow).
+# Fail pannakse privaatsesse hoidlasse Avastustesaar-varad (litsents/) ja artefaktiks. Siis: .alf → https://license.unity3d.com/manual
+# → allalaetud .ulf faili sisu = saladus UNITY_LICENSE.
+on:
+  workflow_dispatch:
+  push:
+    paths: ['unity/Klotsisaar/.litsents']
+permissions:
+  contents: read
+jobs:
+  taotlus:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: game-ci/unity-request-activation-file@v2
+        id: req
+        with: { unityVersion: 6000.3.28f1 }
+      - uses: actions/upload-artifact@v4
+        with: { name: alf, path: '${{ steps.req.outputs.filePath }}', retention-days: 2 }
+      - name: Fail privaatsesse hoidlasse
+        env: { GH_TOKEN: '${{ secrets.VARAD_TOKEN }}', F: '${{ steps.req.outputs.filePath }}' }
+        run: |
+          [ -n "$GH_TOKEN" ] || { echo "::warning::VARAD_TOKEN puudub"; exit 0; }
+          U="repos/sagorott-ux/Avastustesaar-varad/contents/litsents/$(basename "$F")"
+          SHA=$(gh api "$U" --jq .sha 2>/dev/null || true)
+          ARGS=(-f message="Unity taotlusfail" -f content="$(base64 -w0 "$F")"); [ -n "$SHA" ] && ARGS+=(-f sha="$SHA")
+          gh api -X PUT "$U" "${ARGS[@]}" > /dev/null; echo "pandud: litsents/$(basename "$F")"
