@@ -42,9 +42,9 @@ jobs:
         run: |
           for p in linux android pildid; do if grep -qiw $p unity/Klotsisaar/.ehitus; then echo "$p=1" >> $GITHUB_OUTPUT; else echo "$p=0" >> $GITHUB_OUTPUT; fi; done
       - id: k
-        env: { L: '${{ secrets.UNITY_LICENSE }}', V: '${{ secrets.VARAD_TOKEN }}' }
+        env: { L: '${{ secrets.UNITY_LICENSE }}', V: '${{ secrets.VARAD_TOKEN }}', E: '${{ secrets.UNITY_EMAIL }}', P: '${{ secrets.UNITY_PASSWORD }}' }
         run: |
-          if [ -z "$L" ]; then echo "::warning::Saladus UNITY_LICENSE puudub – Unity ehitus jääb vahele."; echo "lic=0" >> $GITHUB_OUTPUT
+          if [ -z "$L" ] && { [ -z "$E" ] || [ -z "$P" ]; }; then echo "::warning::Unity litsents (UNITY_LICENSE või UNITY_EMAIL+UNITY_PASSWORD) puudub – ehitus jääb vahele."; echo "lic=0" >> $GITHUB_OUTPUT
           elif [ -z "$V" ]; then echo "::warning::Saladus VARAD_TOKEN puudub – hääled ja mudelid on privaatses hoidlas, ehitus jääb vahele."; echo "lic=0" >> $GITHUB_OUTPUT
           else echo "lic=1" >> $GITHUB_OUTPUT; fi
       - name: Alguse märk privaatsesse hoidlasse (ainult pildiproov)
