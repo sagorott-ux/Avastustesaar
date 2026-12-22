@@ -334,7 +334,7 @@ namespace Klotsi
             Houses = Hooned.Count;
             for (int t = 0; t < Teed.Count; t++) for (int s = 0; s + 1 < Teed[t].p.Length; s++) { var m = (Teed[t].p[s] + Teed[t].p[s + 1]) * .5f; cRoad[Ch(m.x, m.y)].Add(new Vector2Int(t, s)); }
             for (int n = 0; n < Sillad.Count; n++) cSild[Ch(Sillad[n].p.x, Sillad[n].p.y)].Add(n);
-            Buckets(); ValjakuMoobel(); GenLaternad(); GenAiad();
+            Buckets(); AedPuhasta(); ValjakuMoobel(); GenLaternad(); GenAiad();
             for (int n = 0; n < Detailid.Count; n++) { var dd = Detailid[n]; var pp = dd.line != null ? dd.line[0] : dd.p; cDet[Ch(pp.x, pp.y)].Add(n); }
             Scatter(); AutoTakist(); if (!Env.Hide("seinad")) SeinTakist(); // O-313
             for (int b = 0; b < farGo.Length; b++) FarBlock(b);
@@ -650,6 +650,41 @@ namespace Klotsi
             Buckets(); dir = Vector2.right; w = 7; tee = null; float bd = 6; var l = rb[Bz(q.y) * bnx + Bx(q.x)]; if (l == null) return false;
             foreach (var rs in l) { var t = Teed[rs.x]; if (!Soidutee(t)) continue; float dd = SegDist(q, t.p[rs.y], t.p[rs.y + 1]); if (dd < bd) { bd = dd; dir = (t.p[rs.y + 1] - t.p[rs.y]).normalized; w = t.w; tee = t; } }
             return tee != null;
+        }
+        /// O-350: punkt asub asfaltsõidutee sõidurajal (marg = kui palju sõidutee servast sissepoole loeb)
+        bool AsfaltTeel(Vector2 q, float marg)
+        {
+            Buckets(); var l = rb[Bz(q.y) * bnx + Bx(q.x)]; if (l == null) return false;
+            foreach (var rs in l) { var t = Teed[rs.x]; if (!Soidutee(t) || Kate(t) != K_ASFALT) continue; if (SegDist(q, t.p[rs.y], t.p[rs.y + 1]) < t.w * .5f - marg) return true; }
+            return false;
+        }
+        /// O-350 (Ott 18.12 „aiad vales asendis“): tavalised aiad/hekid/müürid (liik < 8, käsitsi tehtud eriaiad jäävad) ei lähe läbi hoonete ega asfaltsõidutee:
+        /// joon lõigatakse tükkideks, hoone või sõidutee peale jääv osa jäetakse ära (värav/vahe). Lüliti -khide aed350.
+        void AedPuhasta()
+        {
+            if (Env.Hide("aed350")) return;
+            var uus = new List<Det>(); int loigatud = 0;
+            foreach (var d in Detailid)
+            {
+                if (d.k != 5 || d.line == null || d.line.Length < 2 || d.a >= 8 || (d.line[0] - new Vector2(-442.9f, -415.5f)).sqrMagnitude < 9) { uus.Add(d); continue; }
+                var runs = new List<List<Vector2>>(); var cur = new List<Vector2>(); Vector2 prev = Vector2.zero; bool prevGood = false, bad = false;
+                for (int i = 0; i + 1 < d.line.Length; i++)
+                {
+                    Vector2 a = d.line[i], b = d.line[i + 1]; int n = Mathf.Max(1, Mathf.CeilToInt((b - a).magnitude / .5f));
+                    for (int s = (i == 0 ? 0 : 1); s <= n; s++)
+                    {
+                        var q = Vector2.Lerp(a, b, s / (float)n); bool good = HouseAt(q.x, q.y, 0) == null && !AsfaltTeel(q, .3f);
+                        if (!good) bad = true;
+                        if (good) { if (!prevGood) cur.Add(q); else if (s == n) cur.Add(q); }
+                        else if (prevGood) { cur.Add(prev); if (cur.Count >= 2) runs.Add(cur); cur = new List<Vector2>(); }
+                        prev = q; prevGood = good;
+                    }
+                }
+                if (prevGood && cur.Count >= 1) { if (cur[cur.Count - 1] != prev) cur.Add(prev); if (cur.Count >= 2) runs.Add(cur); }
+                if (!bad) { uus.Add(d); continue; }
+                loigatud++; foreach (var r in runs) { float L = 0; for (int i = 0; i + 1 < r.Count; i++) L += (r[i + 1] - r[i]).magnitude; if (L >= 1f) uus.Add(new Det { k = 5, line = r.ToArray(), a = d.a }); }
+            }
+            Detailid.Clear(); Detailid.AddRange(uus); Debug.Log("[K] aedu loigatud hoonete/sõidutee kohalt: " + loigatud);
         }
         /// O-348: lähim punkt tee joonel (sebra keskpunkt kinnitatakse sõidutee peale) ja kaugus sellest
         static Vector2 TeeJalg(Tee t, Vector2 q, out float dist)
@@ -2224,7 +2259,7 @@ namespace Klotsi
                 case 6:
                     {   // sebra: valged triibud tee suunas üle tee
                         var u = new Vector3(Mathf.Cos(d.a), 0, Mathf.Sin(d.a)); float y = g + .075f; int nS = 3;
-                        if (!Env.Hide("sebra313")) { Vector2 sd; float sw; Tee st; if (SoiduteeSuund(d.p, out sd, out sw, out st)) { float jd; var jp = TeeJalg(st, d.p, out jd); if (jd > st.w * .5f + 1.5f) break; /* O-348: sebra ei ole sõidutee peal → ei joonistata platsile */ c = new Vector3(jp.x, g, jp.y); u = new Vector3(sd.x, 0, sd.y); nS = Mathf.Clamp(Mathf.RoundToInt(sw * .5f - .6f), 2, 6); } }
+                        if (!Env.Hide("sebra313")) { Vector2 sd; float sw; Tee st; if (SoiduteeSuund(d.p, out sd, out sw, out st)) { float jd; var jp = TeeJalg(st, d.p, out jd); if (jd > st.w * .5f + 1.5f) break; /* O-348: sebra ei ole sõidutee peal → ei joonistata platsile */ c = new Vector3(jp.x, g, jp.y); u = new Vector3(sd.x, 0, sd.y); nS = Mathf.Clamp(Mathf.RoundToInt(sw * .5f - .6f), 2, 6); } if (!Env.Hide("sebra350")) { var c2 = new Vector2(c.x, c.z); var ud = new Vector2(u.x, u.z); bool ok = false; /* O-350: triibud peavad jääma tervelt asfaldile (kate vahetuse kohas nihutame piki teed või jätame ära) */ foreach (var sh in new[] { 0f, .7f, -.7f, 1.4f, -1.4f, 2.1f, -2.1f, 2.8f, -2.8f, 3.5f, -3.5f, 4.5f, -4.5f }) { var cc = c2 + ud * sh; if (AsfaltTeel(cc, 0) && AsfaltTeel(cc + ud * 1.7f, 0) && AsfaltTeel(cc - ud * 1.7f, 0)) { c2 = cc; ok = true; break; } } if (!ok) break; c = new Vector3(c2.x, g, c2.y); } }
                         var w = new Vector3(-u.z, 0, u.x);
                         for (int i = -nS; i <= nS; i++)
                         {

@@ -8,8 +8,10 @@ Uuendatud 20.12.2026. Ainult tehniline; privaatsus vt CLAUDE.md.
 | Väekoja uksed/plaadid platsil | parandatud (O-349: fassaadi esikülg ainult platsi poole), pildiga kontrollitud |
 | Aknad räästa all, seina piires | parandatud koodis (`FotoAknad`: seina ulatus + räästas), pildiga kinnitamata |
 | Värvitoonid (soojad, küllastunud) | `Varvikas` küllastus ×1,5 (×1,25 oli märkamatu, ×1,65 liiga punane), pildiga kinnitamata |
-| Ülekäigurajad (sebra) | VALES: triibud asfaldi asemel sillutisel; `TeeJalg` nihutab teele, aga pilt ei muutunud – uuri |
-| Aiad | VALES asendis – uurimata |
+| Ülekäigurajad (sebra) | 22.12 koodis (O-350, KONTROLLIMATA): triibud peavad tervelt asfaldile (`AsfaltTeel`), kate vahetuse kohas nihutatakse piki teed ≤4,5 m, muidu jäetakse ära. Põhjus: OSM-i ülekäik on Lasteaia/Kauba ristmikul, kus asfalt läheb sillutiseks; triibud jäid sillutisele. Lüliti `-khide sebra350` |
+| Aiad | 22.12 koodis (O-350, KONTROLLIMATA): tavalised aiad (liik <8) lõigatakse hoonete ja asfaltsõidutee kohalt (`AedPuhasta`; andmetes oli 12 aeda osaliselt hoones/teel, nt liik 2 nr 25 pooleldi hoones). Käsitsi eriaiad ei muutu. Lüliti `-khide aed350` |
+| Pingid väljakul | Ott 22.12: keskväljaku pingid = erinevatest moodulitest murdunud pikk rida. Mudelid tulevad Tripo lõimest (pink_madal, pink_seljatugi, pink_blokk, pink_taimekast, pink_nurk); paigutust teha alles pärast mudeleid |
+| Ehitus uues hoidlas | BLOKK: puudub UNITY_LICENSE (Unity_lic.ulf) ja ANDROID_DEBUG_KEYSTORE; ootab MSI-d / teist arvutit / 1.01 vana hoidlat. Kompileerimata ja pildiga kontrollimata |
 | Mapillary | API töötab sessioonist (`graph.mapillary.com`, token ainult sessiooni saladuses) |
 
 ## Töövoog
