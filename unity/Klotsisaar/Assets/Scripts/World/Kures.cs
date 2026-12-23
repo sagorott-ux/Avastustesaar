@@ -338,7 +338,7 @@ namespace Klotsi
             for (int n = 0; n < Detailid.Count; n++) { var dd = Detailid[n]; var pp = dd.line != null ? dd.line[0] : dd.p; cDet[Ch(pp.x, pp.y)].Add(n); }
             Scatter(); AutoTakist(); if (!Env.Hide("seinad")) SeinTakist(); // O-313
             for (int b = 0; b < farGo.Length; b++) FarBlock(b);
-            Merepohi();
+            Merepohi(); LiiklusAlgus();
             // algus: Raekoja plats (raekoja ja vaekoja vahel), vaade põhja poole
             Spawn = FindFree(new Vector2(-22, 30)); SpawnYaw = 200;
             UpdateLod(Spawn, true);
@@ -2484,6 +2484,7 @@ namespace Klotsi
         readonly List<int> queue = new List<int>(); IEnumerator job; int jobCi = -1; Vector3 lastCam;
         void Update()
         {
+            LiiklusKaader();
             if (Time.unscaledTime >= nextT) { nextT = Time.unscaledTime + .2f; var c = CamRig.I != null && CamRig.I.Cam != null ? CamRig.I.Cam.transform.position : Spawn; UpdateLod(c, false); }
             var sw = System.Diagnostics.Stopwatch.StartNew();
             while (sw.Elapsed.TotalMilliseconds < BUDGET_MS)
