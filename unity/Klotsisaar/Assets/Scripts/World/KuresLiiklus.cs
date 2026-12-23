@@ -13,7 +13,14 @@ namespace Klotsi
     public partial class Kures
     {
         /// üks sõidukiliik liikluses; kaal = suhteline sagedus, pikkus = m (pikivahe), kiirus = kordaja
-        public class LgLiik { public string id; public float kaal = 1, pikkus = 4.5f, kiirus = 1; public int mall = -1; public System.Func<Color32, GameObject> mudel; public Color32[] varvid; }
+        public class LgLiik
+        {
+            public string id; public float kaal = 1, pikkus = 4.5f, kiirus = 1; public int mall = -1; public System.Func<Color32, GameObject> mudel; public Color32[] varvid;
+            /// valmismudeli sobitus importimisel: yaw = mitu kraadi pöörata, et ees oleks +X (Tripo GLB: tavaliselt 90 või -90); sobita = skaleeri pikkusele `pikkus` ja pane jalam y = 0, keskpunkt 0
+            public float yaw; public bool sobita = true;
+            /// kui mudelis pole „kere“/body/paint-materjali (Tripo annab ühe materjali): värvi kogu materjal (valge kere × värv; tume klaas/rattad jäävad tumedaks)
+            public bool toonKogu = true;
+        }
         /// praegused KuresAuto mallid (0 luukpära, 1 sedaan, 2 universaal, 3 linnamaastur, 4 kaubik); osakaalud nagu parkivatel
         public static readonly List<LgLiik> LiiklusLiigid = new List<LgLiik> {
             new LgLiik { id = "luukpara", kaal = .34f, mall = 0, pikkus = 4.2f }, new LgLiik { id = "universaal", kaal = .24f, mall = 2, pikkus = 4.6f },
@@ -83,7 +90,7 @@ namespace Klotsi
             var c = new LgAuto { liik = liik, pik = liik.pikkus, go = new GameObject("auto_" + liik.id) };
             c.go.transform.SetParent(lgRoot, false);
             GameObject mud = liik.mudel != null ? liik.mudel(raw) : null;
-            if (mud != null) { mud.transform.SetParent(c.go.transform, false); LgVarvi(mud, raw); c.peen = mud; }
+            if (mud != null) { mud.transform.SetParent(c.go.transform, false); if (liik.sobita) LgSobita(mud, liik.pikkus, liik.yaw); LgVarvi(mud, raw, liik.toonKogu); c.peen = mud; }
             else if (liik.mall >= 0)
             {
                 var l = new List<KuresAuto.Koht> { new KuresAuto.Koht { p = Vector3.zero, a = 0, liik = liik.mall, col = col } }; int t1;
@@ -93,16 +100,29 @@ namespace Klotsi
             c.go.SetActive(false); return c;
         }
 
-        /// kerevärv valmismudelile (Tripo GLB): materjal, mille nimes on „kere“, „body“ või „paint“, saab auto värvi (sRGB); muud osad (klaas, rattad, tuled) jäävad.
-        /// Sama mudel eri värvides = üks mudel + värvipalett `LgLiik.varvid`. Mudelis peab kere olema eraldi materjal, heleda/neutraalse põhitooniga (ilma sissepõletatud värvita).
-        public static void LgVarvi(GameObject go, Color32 col)
+        /// valmismudeli (Tripo GLB) sobitus: pööra (yaw), skaleeri pikkusele (m, mööda X) ja pane jalam y = 0, keskpunkt x = z = 0 (c.go on selle ajal alguspunktis)
+        static void LgSobita(GameObject m, float pikkus, float yaw)
         {
-            foreach (var r in go.GetComponentsInChildren<Renderer>())
+            m.transform.localRotation = Quaternion.Euler(0, yaw, 0) * m.transform.localRotation;
+            var rs = m.GetComponentsInChildren<Renderer>(); if (rs.Length == 0) return; var b = rs[0].bounds; foreach (var r in rs) b.Encapsulate(r.bounds);
+            if (b.size.x > .01f) m.transform.localScale *= pikkus / b.size.x;
+            b = rs[0].bounds; foreach (var r in rs) b.Encapsulate(r.bounds);
+            m.transform.position -= new Vector3(b.center.x, b.min.y, b.center.z);
+        }
+
+        /// kerevärv valmismudelile: materjal, mille nimes on „kere“, „body“ või „paint“, saab auto värvi (sRGB), muud osad jäävad. Kui sellist materjali pole ja koguTooniga,
+        /// korrutatakse värviga kõik materjalid (sobib valge kerega ühe materjaliga mudelile). Sama mudel eri värvides = üks mudel + värvipalett `LgLiik.varvid`.
+        public static void LgVarvi(GameObject go, Color32 col, bool koguTooniga = true)
+        {
+            var rs = go.GetComponentsInChildren<Renderer>(); bool leitud = false;
+            foreach (var r in rs) foreach (var m in r.sharedMaterials) { if (m == null) continue; string n = m.name.ToLowerInvariant(); if (n.Contains("kere") || n.Contains("body") || n.Contains("paint")) leitud = true; }
+            if (!leitud && !koguTooniga) return;
+            foreach (var r in rs)
             {
                 var ms = r.sharedMaterials; bool muudetud = false;
                 for (int i = 0; i < ms.Length; i++)
                 {
-                    var m = ms[i]; if (m == null) continue; string n = m.name.ToLowerInvariant(); if (!(n.Contains("kere") || n.Contains("body") || n.Contains("paint"))) continue;
+                    var m = ms[i]; if (m == null) continue; string n = m.name.ToLowerInvariant(); if (leitud && !(n.Contains("kere") || n.Contains("body") || n.Contains("paint"))) continue;
                     var mm = new Material(m); if (mm.HasProperty("_BaseColor")) mm.SetColor("_BaseColor", col); if (mm.HasProperty("_Color")) mm.SetColor("_Color", col); ms[i] = mm; muudetud = true;
                 }
                 if (muudetud) r.sharedMaterials = ms;
