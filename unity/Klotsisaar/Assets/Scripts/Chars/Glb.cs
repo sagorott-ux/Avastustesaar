@@ -156,6 +156,38 @@ namespace Klotsi
             texCache[ti] = t; return t;
         }
 
+        readonly Dictionary<uint, Texture2D> kereCache = new Dictionary<uint, Texture2D>(); int kereTi = -2;
+        /// valmis auto (Tripo): sõlme „kere“ tekstuur värvitud – heledad, vähese küllastusega pikslid (värvitav plekk) korrutatakse värviga, tume klaas ja punased tuled jäävad.
+        /// 512 px (mip 1), pakitud; vahemälu värvi kaupa. Tagastab null, kui sõlme/tekstuuri pole (siis jääb kere heledaks).
+        public Texture2D KereTekstuur(Color32 col)
+        {
+            uint key = ((uint)col.r << 16) | ((uint)col.g << 8) | col.b; Texture2D r; if (kereCache.TryGetValue(key, out r)) return r;
+            if (kereTi == -2)
+            {
+                kereTi = -1; var mats = Json.L(J, "materials"); var meshes = Json.L(J, "meshes");
+                for (int i = 0; i < nodes.Count && mats != null && meshes != null; i++)
+                {
+                    if (Json.S(nodes[i], "name") != "kere") continue; int mi = Json.I(nodes[i], "mesh"); if (mi < 0) break;
+                    var prs = Json.L(meshes[mi], "primitives"); if (prs == null || prs.Count == 0) break; int mt = Json.I(prs[0], "material"); if (mt < 0) break;
+                    var bct = Json.O(Json.O(mats[mt], "pbrMetallicRoughness"), "baseColorTexture"); if (bct != null) kereTi = Json.I(bct, "index"); break;
+                }
+            }
+            if (kereTi < 0) return null;
+            var texs = Json.L(J, "textures"); int src = Json.I(texs[kereTi], "source"); var img = Json.L(J, "images")[src]; var bv = Json.L(J, "bufferViews")[Json.I(img, "bufferView")];
+            int off = Json.I(bv, "byteOffset", 0), len = Json.I(bv, "byteLength"); var bytes = new byte[len]; Buffer.BlockCopy(bin, off, bytes, 0, len);
+            var t = new Texture2D(2, 2, TextureFormat.RGBA32, true); t.LoadImage(bytes, false);
+            int lv = t.mipmapCount > 1 ? 1 : 0; int w = Mathf.Max(1, t.width >> lv), h = Mathf.Max(1, t.height >> lv); var px = t.GetPixels32(lv); UnityEngine.Object.Destroy(t);
+            float cr = col.r / 255f, cg = col.g / 255f, cb = col.b / 255f;
+            for (int i = 0; i < px.Length; i++)
+            {
+                var p = px[i]; float mx = Mathf.Max(p.r, Mathf.Max(p.g, p.b)) / 255f, mn = Mathf.Min(p.r, Mathf.Min(p.g, p.b)) / 255f; float sat = mx > .001f ? (mx - mn) / mx : 0;
+                float a = Mathf.Clamp01((mx - .30f) / .18f), b2 = Mathf.Clamp01((sat - .12f) / .16f); float wgt = a * a * (3 - 2 * a) * (1 - b2 * b2 * (3 - 2 * b2));
+                px[i] = new Color32((byte)(p.r * (1 - wgt + wgt * cr)), (byte)(p.g * (1 - wgt + wgt * cg)), (byte)(p.b * (1 - wgt + wgt * cb)), 255);
+            }
+            var o = new Texture2D(w, h, TextureFormat.RGBA32, true); o.SetPixels32(px); o.wrapMode = TextureWrapMode.Repeat; o.filterMode = FilterMode.Bilinear; o.Apply(true, false); o.Compress(false); o.Apply(false, true);
+            kereCache[key] = o; return o;
+        }
+
         /// tint: (atlase lahter (x,y ülevalt), värv) – nagu svDnTint seik3dino.js
         Material Mat(int mi, List<KeyValuePair<Vector2Int, Color>> tint, Dictionary<string, Color> recolor)
         {

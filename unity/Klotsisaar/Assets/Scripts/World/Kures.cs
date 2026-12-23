@@ -2254,7 +2254,7 @@ namespace Klotsi
                     {   // parkiv auto: kere + kabiin (klaas) + 4 ratast; värv tüüpilistest autovärvidest
                         if (HouseAt(d.p.x, d.p.y, .3f) != null) break;
                         if (autoL == null) break; float ah = Hs((int)(d.p.x * 7 + d.p.y * 13), 5); // KuresAuto.cs: luukpära 34 %, universaal 24 %, linnamaastur 20 %, sedaan 14 %, kaubik 8 %
-                        autoL.Add(new KuresAuto.Koht { p = c + Vector3.up * .05f, a = d.a, liik = d.L >= 12 ? 4 : ah < .34f ? 0 : ah < .58f ? 2 : ah < .78f ? 3 : ah < .92f ? 1 : 4, col = d.L >= 12 ? (int)d.L == 13 ? new Color32(0, 80, 72, 255) : new Color32(128, 130, 132, 255) : Toon(Lin(AUTOD[(int)d.L % AUTOD.Length]), .74f) }); break;
+                        autoL.Add(new KuresAuto.Koht { raw = d.L >= 12 ? default(Color32) : AUTOD[(int)d.L % AUTOD.Length], glb = d.L < 12, p = c + Vector3.up * .05f, a = d.a, liik = d.L >= 12 ? 4 : ah < .34f ? 0 : ah < .58f ? 2 : ah < .78f ? 3 : ah < .92f ? 1 : 4, col = d.L >= 12 ? (int)d.L == 13 ? new Color32(0, 80, 72, 255) : new Color32(128, 130, 132, 255) : Toon(Lin(AUTOD[(int)d.L % AUTOD.Length]), .74f) }); break;
                     }
                 case 6:
                     {   // sebra: valged triibud tee suunas üle tee
@@ -2407,6 +2407,7 @@ namespace Klotsi
             if (lmb != null && lmb.v.Count > 0) { nearTris[ci] += lmb.Tris; Tris += lmb.Tris; }
             if (fmb != null && fmb.v.Count > 0) { if (mb.v.Count == 0) mb.Quad(Vector3.zero, Vector3.zero, Vector3.zero, Vector3.zero, Vector3.up, KC.Krohv6, VALGE); nearTris[ci] += fmb.Tris; Tris += fmb.Tris; }
             if (mb.v.Count > 0) { nearGo[ci] = mb.Go("tykk_" + ci, transform); nearGo[ci].SetActive(false); Chunks++; yield return null; if (fmb != null && fmb.v.Count > 0) { var fg = fmb.Go("foto", nearGo[ci].transform); fg.GetComponent<MeshRenderer>().sharedMaterial = fotoMat; yield return null; } if (lmb != null && lmb.v.Count > 0) { var lg = lmb.Go("lehed", nearGo[ci].transform); var lr = lg.GetComponent<MeshRenderer>(); lr.sharedMaterial = lehtMat; lr.shadowCastingMode = ShadowCastingMode.Off; yield return null; } foreach (var di in cDet[ci]) if (Detailid[di].k == 4) SiltTekst(nearGo[ci].transform, Detailid[di]); else if (Detailid[di].k == 12) RkTekst(nearGo[ci].transform, Detailid[di]); else if (Detailid[di].k == 33) KiriSeinal(nearGo[ci].transform, Detailid[di]); }
+            if (al != null && al.Count > 0) pkL[ci] = al; // parkivad autod: lähedal valmismudelid (KuresLiiklus.ParkKaader)
             if (al != null && al.Count > 0 && nearGo[ci] != null)
             {   // autod: oma läikiv materjal; peen võrk ainult lähimates tükkides (UpdateLod → AutoAste)
                 int t0, t1; KuresAuto.Vork("autoK", nearGo[ci].transform, al, 1, out t1).SetActive(false); yield return null; KuresAuto.Vork("autoP", nearGo[ci].transform, al, 0, out t1).SetActive(false); yield return null; KuresAuto.Vork("autoX", nearGo[ci].transform, al, 2, out t0); nearTris[ci] += t0; Tris += t0; AutoAste(ci, lastCam);
@@ -2474,10 +2475,11 @@ namespace Klotsi
         }
         void AutoAste(int ci, Vector3 cam)
         {
-            var g = nearGo[ci].transform; var p = g.Find("autoP"); if (p == null) return; var b = p.GetComponent<MeshFilter>().sharedMesh.bounds; var x = g.Find("autoX").gameObject; float d2 = b.SqrDistance(cam); bool on = d2 < (p.gameObject.activeSelf ? 36 * 36 : 30 * 30), kg = d2 > (x.activeSelf ? 90 * 90 : 100 * 100); if (p.gameObject.activeSelf != on) p.gameObject.SetActive(on); if (x.activeSelf != kg) x.SetActive(kg); var k = g.Find("autoK").gameObject; if (k.activeSelf != (!on && !kg)) k.SetActive(!on && !kg);
+            var g = nearGo[ci].transform; var p = g.Find("autoP"); if (p == null) return; var b = p.GetComponent<MeshFilter>().sharedMesh.bounds; var x = g.Find("autoX").gameObject; float d2 = b.SqrDistance(cam); bool pg = ParkGlb(ci); bool on = d2 < (p.gameObject.activeSelf ? 36 * 36 : 30 * 30) && !pg, kg = d2 > (x.activeSelf ? 90 * 90 : 100 * 100); if (p.gameObject.activeSelf != on) p.gameObject.SetActive(on); if (x.activeSelf != kg) x.SetActive(kg); var k = g.Find("autoK").gameObject; if (k.activeSelf != (!on && !kg && !pg)) k.SetActive(!on && !kg && !pg);
         }
         void Drop(int ci)
         {
+            ParkVabasta(ci);
             if (nearGo[ci] != null) { var mf = nearGo[ci].GetComponent<MeshFilter>(); if (mf != null) Destroy(mf.sharedMesh); foreach (Transform tc in nearGo[ci].transform) if (tc.name == "foto" || tc.name == "lehed" || tc.name == "autoK" || tc.name == "autoP" || tc.name == "autoX") { var m2 = tc.GetComponent<MeshFilter>(); if (m2 != null) Destroy(m2.sharedMesh); } /* 02.12 lapse võrk lekkis */ Destroy(nearGo[ci]); nearGo[ci] = null; Chunks--; }
             Tris -= nearTris[ci]; nearTris[ci] = 0; st[ci] = 0;
         }

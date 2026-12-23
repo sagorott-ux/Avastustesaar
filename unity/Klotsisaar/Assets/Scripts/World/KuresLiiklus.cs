@@ -20,6 +20,8 @@ namespace Klotsi
             public float yaw; public bool sobita = true;
             /// kui mudelis pole „kere“/body/paint-materjali (Tripo annab ühe materjali): värvi kogu materjal (valge kere × värv; tume klaas/rattad jäävad tumedaks)
             public bool toonKogu = true;
+            /// Tripo automudel: ressursi tunnus (nt „p10“) → Resources/Glb/Auto_<id>_tripo (LOD0: kere, osad, ratas_ees_1/2, ratas_taga_1/2 → _veere → _mesh) ja Auto_<id>_l1_tripo (LOD1: kere + osad); pikkus 1,0, ees +X (failis)
+            public string glb;
         }
         /// praegused KuresAuto mallid (0 luukpära, 1 sedaan, 2 universaal, 3 linnamaastur, 4 kaubik); osakaalud nagu parkivatel
         public static readonly List<LgLiik> LiiklusLiigid = new List<LgLiik> {
@@ -34,6 +36,7 @@ namespace Klotsi
         class LgAuto
         {
             public GameObject go, peen, kauge; public LgLiik liik; public int a, b, nb, kl, nkl; public float u, L, v, vMax, lane, w, nw, seisT, vaim, pik; public Vector2 dir, edir, xz; public bool aktiivne;
+            public Transform[] rv, rs; public float spin, steer, yaw0, rR; public bool yawOk; // rattad: veere (Z), pööra (Y)
         }
         bool lgOn; readonly List<Vector2> lgN = new List<Vector2>(); readonly List<List<LgKant>> lgK = new List<List<LgKant>>(); readonly List<int> lgDeg = new List<int>(); readonly List<LgAuto> lgA = new List<LgAuto>();
         Transform lgRoot; readonly System.Random lgR = new System.Random(2312); float lgT; int lgKaader;
@@ -51,6 +54,7 @@ namespace Klotsi
         void LiiklusAlgus()
         {
             if (Env.Hide("liiklus") || KuresAuto.Mat() == null) return;
+            GlbAutod();
             var key = new Dictionary<long, int>();
             System.Func<Vector2, int> node = q =>
             {
@@ -77,9 +81,9 @@ namespace Klotsi
 
         LgLiik LgVaeli()
         {
-            float sum = 0; foreach (var l in LiiklusLiigid) if (l.kaal > 0 && (l.mudel != null || l.mall >= 0)) sum += l.kaal;
+            float sum = 0; foreach (var l in LiiklusLiigid) if (l.kaal > 0 && (l.mudel != null || l.mall >= 0 || l.glb != null)) sum += l.kaal;
             float x = (float)lgR.NextDouble() * Mathf.Max(sum, .0001f); LgLiik viimane = null;
-            foreach (var l in LiiklusLiigid) { if (l.kaal <= 0 || (l.mudel == null && l.mall < 0)) continue; viimane = l; x -= l.kaal; if (x <= 0) return l; }
+            foreach (var l in LiiklusLiigid) { if (l.kaal <= 0 || (l.mudel == null && l.mall < 0 && l.glb == null)) continue; viimane = l; x -= l.kaal; if (x <= 0) return l; }
             return viimane;
         }
 
@@ -89,8 +93,14 @@ namespace Klotsi
             var pal = liik.varvid != null && liik.varvid.Length > 0 ? liik.varvid : AUTOD; var raw = pal[lgR.Next(pal.Length)]; var col = Toon(Lin(raw), .74f);
             var c = new LgAuto { liik = liik, pik = liik.pikkus, go = new GameObject("auto_" + liik.id) };
             c.go.transform.SetParent(lgRoot, false);
-            GameObject mud = liik.mudel != null ? liik.mudel(raw) : null;
-            if (mud != null) { mud.transform.SetParent(c.go.transform, false); if (liik.sobita) LgSobita(mud, liik.pikkus, liik.yaw); LgVarvi(mud, raw, liik.toonKogu); c.peen = mud; }
+            GameObject mud = liik.mudel != null ? liik.mudel(raw) : null; Material km;
+            if (liik.glb != null)
+            {   // Tripo automudel: LOD0 (rattad veerevad, esirattad pöörduvad) + LOD1; kere värv tekstuuris
+                c.peen = LgInst(liik, false, raw, c.go.transform, out km); c.kauge = LgInst(liik, true, raw, c.go.transform, out km);
+                if (c.peen == null) { Destroy(c.go); return null; }
+                if (c.kauge != null) c.kauge.SetActive(false); LgRattadLeia(c);
+            }
+            else if (mud != null) { mud.transform.SetParent(c.go.transform, false); if (liik.sobita) LgSobita(mud, liik.pikkus, liik.yaw); LgVarvi(mud, raw, liik.toonKogu); c.peen = mud; }
             else if (liik.mall >= 0)
             {
                 var l = new List<KuresAuto.Koht> { new KuresAuto.Koht { p = Vector3.zero, a = 0, liik = liik.mall, col = col } }; int t1;
@@ -98,6 +108,120 @@ namespace Klotsi
             }
             else { Destroy(c.go); return null; }
             c.go.SetActive(false); return c;
+        }
+
+        // ---------- Tripo automudelid (23.12, O-351): sõitvad ja parkivad autod; kõik kontrollimata (pole ehitust) ----------
+        /// id, pikkus m (hinnang tüübi järgi), osakaal liikluses (Eesti levinuimad tavaautod enim, kaubikud/luksus/elektri vähem; vahetada saab ilma koodita tabelist)
+        static readonly string AUTO_TABEL = "p10:4.7:.4 p12:3.9:1 p13:4.6:.8 p14:4.5:.6 p15:4.5:1 p16:4.7:1 p17:4.9:.5 p18:4.2:1 p19:4.5:1 p20:4.95:.4 p22:4.9:.4 p23:4.6:.5 p24:5.0:.25 p25:4.75:.4 p26:4.7:.4 p27:4.5:.7 p28:4.9:.3 p29:5.0:.3 p30:6.0:.15 p31:5.3:.2 "
+            + "p33:4.2:1 p34:4.6:1 p35:4.7:1 p36:4.6:1 p37:4.7:1 p38:4.6:.6 p39:4.8:.5 p40:4.4:.7 p41:4.6:.9 p42:4.8:.5 p43:3.9:.6 p44:4.0:1 p45:4.5:.6 p46:4.6:.7 p47:4.6:.6 p48:4.4:1 p49:4.7:.9 p50:4.6:1 p51:4.6:.9 p52:4.4:.9 p53:4.5:.9 p54:4.4:.35 p55:5.0:.15 p56:5.3:.15 p57:6.0:.12 p58:6.5:.08 "
+            + "p59:4.33:.8 p60:4.72:.8 p61:4.78:.8 p62:4.98:.3 p63:4.47:.8 p64:4.84:.8 p65:4.86:.6 p66:4.8:.8 p67:4.93:.8 p68:4.92:.8 p69:4.7:.8 p70:4.93:.7 p71:4.43:.8";
+        bool pkOn;
+        readonly Dictionary<string, GameObject> lgMalli = new Dictionary<string, GameObject>(); GameObject lgMalliRoot;
+
+        /// registreerib Resources/Glb/Auto_lista.txt-s olevad mudelid; kui neid on ≥10, jäävad vanad kastiautod ära (parkivatel ka)
+        void GlbAutod()
+        {
+            if (Env.Hide("autoglb")) return; var ta = Resources.Load<TextAsset>("Glb/Auto_lista"); if (ta == null) return;
+            var on = new HashSet<string>(ta.text.Split(new[] { '\n', '\r', ' ', ',' }, System.StringSplitOptions.RemoveEmptyEntries)); int n = 0; var uued = new List<LgLiik>();
+            foreach (var e in AUTO_TABEL.Split(' '))
+            {
+                var q = e.Split(':'); if (q.Length < 3 || !on.Contains(q[0])) continue;
+                float pk = float.Parse(q[1], System.Globalization.CultureInfo.InvariantCulture), kl = float.Parse(q[2], System.Globalization.CultureInfo.InvariantCulture);
+                uued.Add(new LgLiik { id = "glb_" + q[0], glb = q[0], pikkus = pk, kaal = kl, kiirus = pk > 5.5f ? .85f : pk > 4.95f ? .92f : 1f }); n++;
+            }
+            if (n < 10) return;
+            foreach (var l in LiiklusLiigid) if (l.glb == null) l.kaal = 0; LiiklusLiigid.AddRange(uued); pkOn = true; Debug.Log("[K] automudeleid " + n);
+        }
+
+        /// üks Tripo auto: mall (üks kord, peidus) → koopia; pikkus, ees +X (failis) → Unity peegeldab x (Glb), seega pööra 180°; kere värv = värvitud kere tekstuur
+        GameObject LgInst(LgLiik liik, bool lod1, Color32 raw, Transform parent, out Material kereMat)
+        {
+            kereMat = null; string res = "Auto_" + liik.glb + (lod1 ? "_l1" : "") + "_tripo"; var g = Glb.Load(res, true); if (g == null) return null;
+            GameObject tpl;
+            if (!lgMalli.TryGetValue(res, out tpl))
+            {
+                if (lgMalliRoot == null) { lgMalliRoot = new GameObject("auto_mallid"); lgMalliRoot.transform.SetParent(transform, false); lgMalliRoot.SetActive(false); }
+                tpl = g.Spawn(lgMalliRoot.transform, res, 0); var an = tpl.GetComponent<GlbAnim>(); if (an != null) Destroy(an); lgMalli[res] = tpl;
+            }
+            var m = Instantiate(tpl, parent, false); m.name = lod1 ? "kauge" : "peen"; m.SetActive(true); m.transform.localScale = Vector3.one * liik.pikkus; m.transform.localRotation = Quaternion.Euler(0, 180, 0);
+            foreach (var t in m.GetComponentsInChildren<Transform>(true))
+            {
+                if (t.name != "kere") continue; var r = t.GetComponent<Renderer>(); if (r == null || r.sharedMaterial == null) break;
+                var mm = new Material(r.sharedMaterial); var tex = Env.Hide("autotekst") ? null : g.KereTekstuur(raw);
+                if (tex != null) { if (mm.HasProperty("_BaseMap")) mm.SetTexture("_BaseMap", tex); if (mm.HasProperty("_MainTex")) mm.SetTexture("_MainTex", tex); }
+                else { var cc = (Color)raw; if (mm.HasProperty("_BaseColor")) mm.SetColor("_BaseColor", cc); if (mm.HasProperty("_Color")) mm.SetColor("_Color", cc); } // varu: terve kere (ka klaas) värvi järgi
+                r.sharedMaterial = mm; kereMat = mm; break;
+            }
+            return m;
+        }
+
+        void LgRattadLeia(LgAuto c)
+        {
+            var rv = new List<Transform>(); var rs = new List<Transform>();
+            foreach (var t in c.peen.GetComponentsInChildren<Transform>(true))
+            {
+                if (!t.name.StartsWith("ratas_")) continue;
+                if (t.name.EndsWith("_veere")) rv.Add(t); else if (t.name.StartsWith("ratas_ees_") && !t.name.EndsWith("_mesh")) rs.Add(t);
+            }
+            if (rv.Count > 0) { c.rv = rv.ToArray(); c.rs = rs.ToArray(); c.rR = .0825f * c.pik; } // ratta raadius = 0,0825 × pikkus (mudeli pikkus 1,0)
+        }
+
+        /// rataste veeremine (kiirus / raadius) ja esirataste pööre sõidusuuna muutuse järgi (Ackermann ligikaudu: atan(teljevahe × pöördekiirus / tee))
+        void LgRattad(LgAuto c, float dt)
+        {
+            float yaw = c.go.transform.eulerAngles.y; float dy = c.yawOk ? Mathf.DeltaAngle(c.yaw0, yaw) : 0; c.yaw0 = yaw; c.yawOk = true;
+            float ds = c.v * dt; c.spin += ds / Mathf.Max(.05f, c.rR) * Mathf.Rad2Deg; if (c.spin > 36000) c.spin -= 36000;
+            float tgt = ds > .005f && Mathf.Abs(dy) < 40 ? Mathf.Clamp(Mathf.Atan(c.pik * .55f * dy * Mathf.Deg2Rad / ds) * Mathf.Rad2Deg, -32, 32) : 0;
+            c.steer = Mathf.Lerp(c.steer, tgt, 1 - Mathf.Exp(-10f * dt));
+            foreach (var t in c.rv) if (t != null) t.localRotation = Quaternion.Euler(0, 0, c.spin);
+            foreach (var t in c.rs) if (t != null) t.localRotation = Quaternion.Euler(0, c.steer, 0);
+        }
+
+        // ---------- parkivad autod: lähedal (<34 m) valmismudel LOD1, kaugemal (>46 m) vana võrk ----------
+        class PkS { public List<GameObject> go = new List<GameObject>(); public List<Material> mat = new List<Material>(); public List<KuresAuto.Koht> L; public int n, vaja; public bool valmis; }
+        readonly Dictionary<int, List<KuresAuto.Koht>> pkL = new Dictionary<int, List<KuresAuto.Koht>>(); readonly Dictionary<int, PkS> pkS = new Dictionary<int, PkS>();
+        Transform pkRoot; float pkT; int pkKokku; const int PK_MAX = 60;
+        /// true, kui tüki parkivad autod on parajasti valmismudelid (vana võrk peidus)
+        bool ParkGlb(int ci) { PkS s; return pkS.TryGetValue(ci, out s) && s.valmis; }
+        void ParkLoobu(int ci)
+        {
+            PkS s; if (!pkS.TryGetValue(ci, out s)) return;
+            foreach (var g in s.go) if (g != null) Destroy(g); foreach (var m in s.mat) if (m != null) Destroy(m);
+            pkKokku -= s.vaja; pkS.Remove(ci);
+        }
+        void ParkVabasta(int ci) { ParkLoobu(ci); pkL.Remove(ci); }
+        LgLiik LgPark(Vector3 p)
+        {
+            float sum = 0; foreach (var l in LiiklusLiigid) if (l.glb != null) sum += l.kaal; if (sum <= 0) return null;
+            float x = Hs((int)(p.x * 7 + p.z * 13), 9) * sum; LgLiik v = null; foreach (var l in LiiklusLiigid) { if (l.glb == null) continue; v = l; x -= l.kaal; if (x <= 0) break; }
+            return v;
+        }
+        void ParkKaader(Vector3 cam)
+        {
+            pkT -= Time.deltaTime; if (pkT > 0 || nearGo == null) return; pkT = .25f; int budget = 2; var rm = new List<int>();
+            foreach (var kv in pkS)
+            {
+                var g = nearGo[kv.Key]; if (g == null) { rm.Add(kv.Key); continue; } var p = g.transform.Find("autoP"); if (p == null) continue;
+                if (p.GetComponent<MeshFilter>().sharedMesh.bounds.SqrDistance(cam) > 46 * 46) rm.Add(kv.Key);
+            }
+            foreach (var ci in rm) ParkLoobu(ci);
+            foreach (var kv in pkL)
+            {
+                if (budget <= 0) break; int ci = kv.Key; if (nearGo[ci] == null || !nearGo[ci].activeSelf) continue; PkS s; pkS.TryGetValue(ci, out s); if (s != null && s.valmis) continue;
+                var p = nearGo[ci].transform.Find("autoP"); if (p == null || p.GetComponent<MeshFilter>().sharedMesh.bounds.SqrDistance(cam) > 34 * 34) continue;
+                if (s == null)
+                {
+                    int vaja = 0; foreach (var k in kv.Value) if (k.glb) vaja++; if (vaja == 0 || pkKokku + vaja > PK_MAX) continue;
+                    s = new PkS { L = kv.Value, vaja = vaja }; pkS[ci] = s; pkKokku += vaja; if (pkRoot == null) { pkRoot = new GameObject("pargitud").transform; pkRoot.SetParent(transform, false); }
+                }
+                while (budget > 0 && s.n < s.L.Count)
+                {
+                    var k = s.L[s.n++]; if (!k.glb) continue; var liik = LgPark(k.p); if (liik == null) continue; budget--;
+                    var h = new GameObject("park"); h.transform.SetParent(pkRoot, false); h.transform.position = k.p; h.transform.rotation = Quaternion.LookRotation(new Vector3(-Mathf.Sin(k.a), 0, Mathf.Cos(k.a)), Vector3.up); // kohalik +X = k.a suund
+                    Material km; var m = LgInst(liik, true, k.raw, h.transform, out km); s.go.Add(h); if (km != null) s.mat.Add(km); if (m == null) { Destroy(h); s.go.Remove(h); }
+                }
+                if (s.n >= s.L.Count) { s.valmis = true; AutoAste(ci, cam); }
+            }
         }
 
         /// valmismudeli (Tripo GLB) sobitus: pööra (yaw), skaleeri pikkusele (m, mööda X) ja pane jalam y = 0, keskpunkt x = z = 0 (c.go on selle ajal alguspunktis)
@@ -192,6 +316,7 @@ namespace Klotsi
 
         void LiiklusKaader()
         {
+            if (pkOn) ParkKaader(CamRig.I != null && CamRig.I.Cam != null ? CamRig.I.Cam.transform.position : Spawn);
             if (!lgOn) return; float dt = Mathf.Min(Time.deltaTime, .1f); lgKaader++;
             Vector3 cam3 = CamRig.I != null && CamRig.I.Cam != null ? CamRig.I.Cam.transform.position : Spawn; var cam = new Vector2(cam3.x, cam3.z);
             if (lgA.Count < LG_N && lgKaader % 4 == 0) { var uus = LgLoo(); if (uus != null) lgA.Add(uus); } // ühe auto kaupa, et käivitus ei hangi
@@ -218,6 +343,7 @@ namespace Klotsi
                 float k = 1 - Mathf.Exp(-10f * dt); c.xz = Vector2.Lerp(c.xz, tgt, k); c.dir = Vector2.Lerp(c.dir, c.edir, 1 - Mathf.Exp(-7f * dt)).normalized;
                 float y = Ground(new Vector3(c.xz.x, 0, c.xz.y)) + .05f; var tr = c.go.transform; tr.position = new Vector3(c.xz.x, y, c.xz.y);
                 tr.rotation = Quaternion.LookRotation(new Vector3(-c.dir.y, 0, c.dir.x), Vector3.up); // KuresAuto: kohalik +X = sõidusuund
+                if (c.rv != null && c.peen != null && c.peen.activeInHierarchy) LgRattad(c, dt);
                 float dist = (c.xz - cam).magnitude; bool nah = dist < 230; if (c.go.activeSelf != nah) c.go.SetActive(nah);
                 bool peen = dist < 50 && peeneid < 10; if (peen) peeneid++;
                 if (c.kauge != null) { if (c.peen.activeSelf != peen) c.peen.SetActive(peen); if (c.kauge.activeSelf == peen) c.kauge.SetActive(!peen); }

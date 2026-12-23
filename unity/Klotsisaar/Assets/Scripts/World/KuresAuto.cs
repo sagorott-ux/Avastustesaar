@@ -8,7 +8,7 @@ namespace Klotsi
     /// rattakoopad, ümarad viie kodaraga rattad, kaldus klaasid, piidad, tuled, peeglid, uksevahed. Üks mall tüübi ja astme kohta, tükis kõik autod ühes võrgus.
     public static class KuresAuto
     {
-        public struct Koht { public Vector3 p; public float a; public int liik; public Color32 col; }
+        public struct Koht { public Vector3 p; public float a; public int liik; public Color32 col; public Color32 raw; public bool glb; /* glb: lähedal asendatakse valmismudeliga (KuresLiiklus.ParkKaader), raw = kerevärv enne varjutust */ }
         class Mall { public List<Vector3> v = new List<Vector3>(), n = new List<Vector3>(); public List<Color> c = new List<Color>(); public List<float> g = new List<float>(); public List<int> t = new List<int>(); }
         class Tyyp
         {

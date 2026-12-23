@@ -28,3 +28,11 @@ Uuendatud 20.12.2026. Ainult tehniline; privaatsus vt CLAUDE.md.
 - Sebra ja aiad Mapillary fotode järgi (enne uuri debug-vaadetega, kus joon tegelikult on).
 - Uued Tripo tegelased/loomad/soengud (privaatses hoidlas) sidumine mängu.
 - Purskkaev, lipud, platsi detailid.
+
+## Tripo automudelid (23.12, kontrollimata – pole ehitust)
+- 59 autot (`p10`…`p71`), failid privaatses hoidlas `Avastustesaar-varad` → `Assets/Resources/Glb/Auto_<id>_tripo.bytes` (LOD0 ≤4 700 kolm.) ja `Auto_<id>_l1_tripo.bytes` (LOD1 ~1 250), nimekiri `Auto_lista.txt`. Pikkus failis 1,0, ees +X (Glb-lugeja peegeldab x → mudel pööratakse 180°), sõlmed `kere`, `osad`, `ratas_ees_1/2`, `ratas_taga_1/2` → `_veere` (Z) → `_mesh`.
+- Kood `KuresLiiklus.cs`: `GlbAutod` (tabel `AUTO_TABEL` id:pikkus m:osakaal; vanad kastiautod kaal 0, kui ≥10 mudelit), `LgInst` (mall + koopia, kere tekstuur `Glb.KereTekstuur(värv)`: ainult heledad vähese küllastusega pikslid saavad värvi, klaas/tuled jäävad; 512 px, vahemälu värvi kaupa), `LgRattad` (veeremine = tee / raadius, esirataste pööre sõidusuuna muutusest), LOD0 < 50 m (max 10), LOD1 kaugemal.
+- Parkivad: `ParkKaader` – tükis, mille parkivate autode võrk on < 34 m, tulevad LOD1 mudelid (max 60 korraga, 2 tk / 0,25 s), vana võrk peidus (`AutoAste` + `ParkGlb`), > 46 m tagasi. Valik asukoha räsiga (`LgPark`). Bussid (`d.L ≥ 12`) jäävad vanaks.
+- Lülitid: `-khide autoglb` (kõik vanaks), `-khide autotekst` (kere värv terve kere korrutusega).
+- Mõõtmata/ohud: kere tekstuuri värvimise viivitus (~30 ms uue värvi kohta), mälu (Glb vahemälu hoiab iga kasutatud mudeli baidid), kere „heleduse“ künnised, rataste pöörlemise suund, esirataste pööre, pikkused on Tripo hinnangud. Esimene ehitus: vaata `[K] automudeleid` logi, FPS ja pilte.
+
