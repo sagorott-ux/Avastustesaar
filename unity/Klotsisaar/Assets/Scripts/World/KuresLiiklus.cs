@@ -79,11 +79,11 @@ namespace Klotsi
         LgAuto LgLoo()
         {
             var liik = LgVaeli(); if (liik == null) return null;
-            var pal = liik.varvid != null && liik.varvid.Length > 0 ? liik.varvid : AUTOD; var col = Toon(Lin(pal[lgR.Next(pal.Length)]), .74f);
+            var pal = liik.varvid != null && liik.varvid.Length > 0 ? liik.varvid : AUTOD; var raw = pal[lgR.Next(pal.Length)]; var col = Toon(Lin(raw), .74f);
             var c = new LgAuto { liik = liik, pik = liik.pikkus, go = new GameObject("auto_" + liik.id) };
             c.go.transform.SetParent(lgRoot, false);
-            GameObject mud = liik.mudel != null ? liik.mudel(col) : null;
-            if (mud != null) { mud.transform.SetParent(c.go.transform, false); c.peen = mud; }
+            GameObject mud = liik.mudel != null ? liik.mudel(raw) : null;
+            if (mud != null) { mud.transform.SetParent(c.go.transform, false); LgVarvi(mud, raw); c.peen = mud; }
             else if (liik.mall >= 0)
             {
                 var l = new List<KuresAuto.Koht> { new KuresAuto.Koht { p = Vector3.zero, a = 0, liik = liik.mall, col = col } }; int t1;
@@ -91,6 +91,22 @@ namespace Klotsi
             }
             else { Destroy(c.go); return null; }
             c.go.SetActive(false); return c;
+        }
+
+        /// kerevärv valmismudelile (Tripo GLB): materjal, mille nimes on „kere“, „body“ või „paint“, saab auto värvi (sRGB); muud osad (klaas, rattad, tuled) jäävad.
+        /// Sama mudel eri värvides = üks mudel + värvipalett `LgLiik.varvid`. Mudelis peab kere olema eraldi materjal, heleda/neutraalse põhitooniga (ilma sissepõletatud värvita).
+        public static void LgVarvi(GameObject go, Color32 col)
+        {
+            foreach (var r in go.GetComponentsInChildren<Renderer>())
+            {
+                var ms = r.sharedMaterials; bool muudetud = false;
+                for (int i = 0; i < ms.Length; i++)
+                {
+                    var m = ms[i]; if (m == null) continue; string n = m.name.ToLowerInvariant(); if (!(n.Contains("kere") || n.Contains("body") || n.Contains("paint"))) continue;
+                    var mm = new Material(m); if (mm.HasProperty("_BaseColor")) mm.SetColor("_BaseColor", col); if (mm.HasProperty("_Color")) mm.SetColor("_Color", col); ms[i] = mm; muudetud = true;
+                }
+                if (muudetud) r.sharedMaterials = ms;
+            }
         }
 
         /// järgmine tipp valitakse ette (eesõiguse ja pöörde jaoks)
